@@ -1,6 +1,54 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_mxdamoaqlsm1ir",
+      "date": "2026-12-07T15:11:24.539Z",
+      "entries": [
+        {
+          "name": "ABHISHEK",
+          "investedCoins": 2000,
+          "finalCoins": 0,
+          "netVal": -1000
+        },
+        {
+          "name": "AKSHAY",
+          "investedCoins": 3000,
+          "finalCoins": 3500,
+          "netVal": 250
+        },
+        {
+          "name": "ALOK",
+          "investedCoins": 7000,
+          "finalCoins": 0,
+          "netVal": -3500
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 3000,
+          "finalCoins": 3000,
+          "netVal": 0
+        },
+        {
+          "name": "MOHINI",
+          "investedCoins": 2000,
+          "finalCoins": 5270,
+          "netVal": 1635
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 1000,
+          "finalCoins": 6500,
+          "netVal": 2750
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 2000,
+          "finalCoins": 1730,
+          "netVal": -135
+        }
+      ]
+    },
+    {
       "sessionId": "S_mvz98bdnkla4tn",
       "date": "2026-11-02T15:31:38.688Z",
       "entries": [
@@ -2547,42 +2595,56 @@
   ],
   "activePlayers": [
     {
-      "id": 1793623683230,
-      "name": "AKSHAY",
-      "buyIns": 1,
-      "buyInCoins": 1000,
-      "cashOutCoins": 6150
-    },
-    {
-      "id": 1793623692960,
-      "name": "RAVI",
-      "buyIns": 6,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    },
-    {
-      "id": 1793623697763,
-      "name": "SONAK",
-      "buyIns": 6,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    },
-    {
-      "id": 1793623711610,
-      "name": "SANDEEP",
-      "buyIns": 1,
-      "buyInCoins": 1000,
-      "cashOutCoins": 4620
-    },
-    {
-      "id": 1793624056493,
-      "name": "RAM",
+      "id": 1796649341573,
+      "name": "ABHISHEK",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 5230
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796649345609,
+      "name": "AKSHAY",
+      "buyIns": 3,
+      "buyInCoins": 1000,
+      "cashOutCoins": 3500
+    },
+    {
+      "id": 1796649351292,
+      "name": "ALOK",
+      "buyIns": 7,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796649354358,
+      "name": "RISHI",
+      "buyIns": 3,
+      "buyInCoins": 1000,
+      "cashOutCoins": 3000
+    },
+    {
+      "id": 1796649357463,
+      "name": "MOHINI",
+      "buyIns": 2,
+      "buyInCoins": 1000,
+      "cashOutCoins": 5270
+    },
+    {
+      "id": 1796649361004,
+      "name": "HARI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 6500
+    },
+    {
+      "id": 1796649364005,
+      "name": "KUNAL",
+      "buyIns": 2,
+      "buyInCoins": 1000,
+      "cashOutCoins": 1730
     }
   ],
-  "activeSessionId": "S_mvz98bdnkla4tn",
+  "activeSessionId": "S_mxdamoaqlsm1ir",
   "activeHost": null,
   "settings": {
     "coinCount": "2",
@@ -2600,6 +2662,361 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796656284539_6rn0",
+      "time": "2026-12-07 20:41:24",
+      "text": "Updated existing session in database. • by Device-R065"
+    },
+    {
+      "id": "L_1796656268003_0xtp",
+      "time": "2026-12-07 20:41:08",
+      "text": "Saved session to database. • by Device-R065"
+    },
+    {
+      "id": "L_1796656120206_7khf",
+      "time": "2026-12-07 20:38:40",
+      "text": "Settlement: KUNAL pays AKSHAY ₹135.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656120205_b1q0",
+      "time": "2026-12-07 20:38:40",
+      "text": "Settlement: ABHISHEK pays AKSHAY ₹115.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656120204_1qmb",
+      "time": "2026-12-07 20:38:40",
+      "text": "Settlement: ABHISHEK pays MOHINI ₹885.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656120202_e7ks",
+      "time": "2026-12-07 20:38:40",
+      "text": "Settlement: ALOK pays MOHINI ₹750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656120201_btyc",
+      "time": "2026-12-07 20:38:40",
+      "text": "Settlement: ALOK pays HARI ₹2750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656120198_6ow6",
+      "time": "2026-12-07 20:38:40",
+      "text": "Settlement calculated (5 transfers). • by Device-R065"
+    },
+    {
+      "id": "L_1796656118314_2m6l",
+      "time": "2026-12-07 20:38:38",
+      "text": "Set final coins for MOHINI: 5270 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796656113206_2u5g",
+      "time": "2026-12-07 20:38:33",
+      "text": "Set final coins for RISHI: 3000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796656073378_liiq",
+      "time": "2026-12-07 20:37:53",
+      "text": "Settlement: KUNAL pays RISHI ₹75.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656073377_fg7a",
+      "time": "2026-12-07 20:37:53",
+      "text": "Settlement: KUNAL pays AKSHAY ₹60.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656073375_4t5t",
+      "time": "2026-12-07 20:37:53",
+      "text": "Settlement: ABHISHEK pays AKSHAY ₹190.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656073374_j1c5",
+      "time": "2026-12-07 20:37:53",
+      "text": "Settlement: ABHISHEK pays MOHINI ₹810.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656073372_527t",
+      "time": "2026-12-07 20:37:53",
+      "text": "Settlement: ALOK pays MOHINI ₹750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656073370_hkf8",
+      "time": "2026-12-07 20:37:53",
+      "text": "Settlement: ALOK pays HARI ₹2750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656073366_w8th",
+      "time": "2026-12-07 20:37:53",
+      "text": "Settlement calculated (6 transfers). • by Device-R065"
+    },
+    {
+      "id": "L_1796656072920_agfq",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: KUNAL pays RISHI ₹75.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072919_g1m7",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: KUNAL pays AKSHAY ₹60.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072918_oj3d",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: ABHISHEK pays AKSHAY ₹190.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072916_xxnb",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: ABHISHEK pays MOHINI ₹810.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072914_wpu8",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: ALOK pays MOHINI ₹750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072913_a90h",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: ALOK pays HARI ₹2750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072911_zbo5",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement calculated (6 transfers). • by Device-R065"
+    },
+    {
+      "id": "L_1796656072216_6qni",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: KUNAL pays RISHI ₹75.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072215_4q2z",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: KUNAL pays AKSHAY ₹60.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072213_teb2",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: ABHISHEK pays AKSHAY ₹190.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072212_2s6k",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: ABHISHEK pays MOHINI ₹810.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072209_4sog",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: ALOK pays MOHINI ₹750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072207_281j",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement: ALOK pays HARI ₹2750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656072203_snxb",
+      "time": "2026-12-07 20:37:52",
+      "text": "Settlement calculated (6 transfers). • by Device-R065"
+    },
+    {
+      "id": "L_1796656064950_024c",
+      "time": "2026-12-07 20:37:44",
+      "text": "Settlement: KUNAL pays RISHI ₹75.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656064948_hm5k",
+      "time": "2026-12-07 20:37:44",
+      "text": "Settlement: KUNAL pays AKSHAY ₹60.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656064947_xkmu",
+      "time": "2026-12-07 20:37:44",
+      "text": "Settlement: ABHISHEK pays AKSHAY ₹190.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656064946_o1bc",
+      "time": "2026-12-07 20:37:44",
+      "text": "Settlement: ABHISHEK pays MOHINI ₹810.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656064944_19cu",
+      "time": "2026-12-07 20:37:44",
+      "text": "Settlement: ALOK pays MOHINI ₹750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656064943_asi7",
+      "time": "2026-12-07 20:37:44",
+      "text": "Settlement: ALOK pays HARI ₹2750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796656064940_yv2p",
+      "time": "2026-12-07 20:37:44",
+      "text": "Settlement calculated (6 transfers). • by Device-R065"
+    },
+    {
+      "id": "L_1796656061656_rkyq",
+      "time": "2026-12-07 20:37:41",
+      "text": "Set final coins for MOHINI: 5120 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796656036123_p7ax",
+      "time": "2026-12-07 20:37:16",
+      "text": "Set final coins for RISHI: 3150 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796656031073_rj4r",
+      "time": "2026-12-07 20:37:11",
+      "text": "Set final coins for ALOK: 0 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796656024673_28h0",
+      "time": "2026-12-07 20:37:04",
+      "text": "Set final coins for KUNAL: 1730 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796655976441_mqz2",
+      "time": "2026-12-07 20:36:16",
+      "text": "Set final coins for HARI: 6500 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796654694632_m88g",
+      "time": "2026-12-07 20:14:54",
+      "text": "Buy-in increased for ALOK: count = 7. • by Device-R065"
+    },
+    {
+      "id": "L_1796654675807_3dt6",
+      "time": "2026-12-07 20:14:35",
+      "text": "Buy-in increased for ALOK: count = 6. • by Device-R065"
+    },
+    {
+      "id": "L_1796654138672_x58m",
+      "time": "2026-12-07 20:05:38",
+      "text": "Set final coins for ABHISHEK: 0 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796653300949_3wjl",
+      "time": "2026-12-07 19:51:40",
+      "text": "Buy-in increased for MOHINI: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1796653126217_xjc3",
+      "time": "2026-12-07 19:48:46",
+      "text": "Set final coins for AKSHAY: 3500 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796652991384_zcel",
+      "time": "2026-12-07 19:46:31",
+      "text": "Buy-in increased for ALOK: count = 5. • by Device-R065"
+    },
+    {
+      "id": "L_1796652202374_cmrj",
+      "time": "2026-12-07 19:33:22",
+      "text": "Buy-in increased for ALOK: count = 4. • by Device-R065"
+    },
+    {
+      "id": "L_1796650978096_g91f",
+      "time": "2026-12-07 19:12:58",
+      "text": "Buy-in increased for ALOK: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1796650132328_axgc",
+      "time": "2026-12-07 18:58:52",
+      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1796650114986_tz1x",
+      "time": "2026-12-07 18:58:34",
+      "text": "Buy-in increased for AKSHAY: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1796649899870_8zkg",
+      "time": "2026-12-07 18:54:59",
+      "text": "Buy-in increased for ALOK: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1796649402287_b3s9",
+      "time": "2026-12-07 18:46:42",
+      "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1796649400992_a9vm",
+      "time": "2026-12-07 18:46:40",
+      "text": "Buy-in increased for KUNAL: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1796649393130_fjy4",
+      "time": "2026-12-07 18:46:33",
+      "text": "Buy-in increased for ABHISHEK: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1796649390546_g4i9",
+      "time": "2026-12-07 18:46:30",
+      "text": "Buy-in increased for AKSHAY: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1796649364005_m9tb",
+      "time": "2026-12-07 18:46:04",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796649361005_8o90",
+      "time": "2026-12-07 18:46:01",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796649357464_z1re",
+      "time": "2026-12-07 18:45:57",
+      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796649354358_s7y7",
+      "time": "2026-12-07 18:45:54",
+      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796649351293_26mq",
+      "time": "2026-12-07 18:45:51",
+      "text": "Added \"ALOK\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796649345609_nfxj",
+      "time": "2026-12-07 18:45:45",
+      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796649341573_3p9z",
+      "time": "2026-12-07 18:45:41",
+      "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796649341570_d4nl",
+      "time": "2026-12-07 18:45:41",
+      "text": "Started new session and claimed host. • by Device-R065"
+    },
+    {
+      "id": "L_1796649178296_vzx3",
+      "time": "2026-12-07 18:42:58",
+      "text": "Cleared active session dashboard. • by Device-R065"
+    },
+    {
+      "id": "L_1796649171276_blg3",
+      "time": "2026-12-07 18:42:51",
+      "text": "Stopped hosting. • by Device-R065"
+    },
+    {
+      "id": "L_1796649166858_rrsr",
+      "time": "2026-12-07 18:42:46",
+      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796649166855_nmtg",
+      "time": "2026-12-07 18:42:46",
+      "text": "Started new session and claimed host. • by Device-R065"
+    },
+    {
+      "id": "L_1796649140651_emwh",
+      "time": "2026-12-07 18:42:20",
+      "text": "Cleared active session dashboard. • by Device-R065"
+    },
     {
       "id": "L_1793633505773_3hd9",
       "time": "2026-11-02 21:01:45",
@@ -4244,361 +4661,6 @@
       "id": "L_1792667579399_8az4",
       "time": "2026-10-22 16:42:59",
       "text": "Buy-in increased for ALOK: count = 7. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792666781455_xpy9",
-      "time": "2026-10-22 16:29:41",
-      "text": "Buy-in increased for RAVI: count = 7. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792665970238_3slh",
-      "time": "2026-10-22 16:16:10",
-      "text": "Buy-in increased for ALOK: count = 6. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792665764075_3fub",
-      "time": "2026-10-22 16:12:44",
-      "text": "Buy-in increased for AKSHAY: count = 2. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792665276050_6dok",
-      "time": "2026-10-22 16:04:36",
-      "text": "Buy-in increased for ALOK: count = 5. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792664546407_5lyc",
-      "time": "2026-10-22 15:52:26",
-      "text": "Buy-in increased for ALOK: count = 4. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792664128808_p7sk",
-      "time": "2026-10-22 15:45:28",
-      "text": "Buy-in increased for RAVI: count = 6. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792663219078_f26u",
-      "time": "2026-10-22 15:30:19",
-      "text": "Buy-in decreased for RAVI: count = 5. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792663216395_tss0",
-      "time": "2026-10-22 15:30:16",
-      "text": "Buy-in increased for RAVI: count = 6. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792663210778_mdvk",
-      "time": "2026-10-22 15:30:10",
-      "text": "Buy-in increased for RAVI: count = 5. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792662401682_qyvv",
-      "time": "2026-10-22 15:16:41",
-      "text": "Buy-in increased for ALOK: count = 3. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792660982595_g6yr",
-      "time": "2026-10-22 14:53:02",
-      "text": "Buy-in increased for RAVI: count = 4. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792660524514_5a8q",
-      "time": "2026-10-22 14:45:24",
-      "text": "Buy-in increased for ALOK: count = 2. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792660420050_ox0t",
-      "time": "2026-10-22 14:43:40",
-      "text": "Buy-in decreased for ALOK: count = 1. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792660411142_o5lz",
-      "time": "2026-10-22 14:43:31",
-      "text": "Buy-in increased for ALOK: count = 2. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792660088449_8ztv",
-      "time": "2026-10-22 14:38:08",
-      "text": "Buy-in increased for MOHINI: count = 2. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792659875727_355q",
-      "time": "2026-10-22 14:34:35",
-      "text": "Added \"ALOK\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792656501227_kblg",
-      "time": "2026-10-22 13:38:21",
-      "text": "Buy-in increased for RAVI: count = 3. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792656028340_7m3n",
-      "time": "2026-10-22 13:30:28",
-      "text": "Buy-in increased for RISHI: count = 2. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792656026257_uu2n",
-      "time": "2026-10-22 13:30:26",
-      "text": "Buy-in increased for RAVI: count = 2. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792656022748_j8zd",
-      "time": "2026-10-22 13:30:22",
-      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792656019525_y2tl",
-      "time": "2026-10-22 13:30:19",
-      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792656016332_shjt",
-      "time": "2026-10-22 13:30:16",
-      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792656012599_5lcy",
-      "time": "2026-10-22 13:30:12",
-      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792656009357_nv8r",
-      "time": "2026-10-22 13:30:09",
-      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792656005178_r6ac",
-      "time": "2026-10-22 13:30:05",
-      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792656005175_398a",
-      "time": "2026-10-22 13:30:05",
-      "text": "Started new session and claimed host. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792655997082_7dcy",
-      "time": "2026-10-22 13:29:57",
-      "text": "Settlement: all balances are zero — no transfers needed. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792655986585_qcj1",
-      "time": "2026-10-22 13:29:46",
-      "text": "Cleared active session dashboard. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592226878_pirm",
-      "time": "2026-10-21 19:47:06",
-      "text": "Pushed live state to GitHub repo. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592222300_ip7t",
-      "time": "2026-10-21 19:47:02",
-      "text": "Published session — hosting released automatically. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592220776_ebbi",
-      "time": "2026-10-21 19:47:00",
-      "text": "Pushed live state to GitHub repo. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592216605_y9uz",
-      "time": "2026-10-21 19:46:56",
-      "text": "Saved session to database. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592116990_akse",
-      "time": "2026-10-21 19:45:16",
-      "text": "Settlement: RISHI pays AKSHAY ₹975.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592116989_7dvj",
-      "time": "2026-10-21 19:45:16",
-      "text": "Settlement: MOHINI pays AKSHAY ₹150.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592116988_itl5",
-      "time": "2026-10-21 19:45:16",
-      "text": "Settlement: MOHINI pays KUNAL ₹850.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592116986_3aba",
-      "time": "2026-10-21 19:45:16",
-      "text": "Settlement: HARI pays KUNAL ₹450.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592116985_hqrw",
-      "time": "2026-10-21 19:45:16",
-      "text": "Settlement: HARI pays GAGAN ₹2030.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592116983_23kl",
-      "time": "2026-10-21 19:45:16",
-      "text": "Settlement calculated (5 transfers). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592114108_tsv2",
-      "time": "2026-10-21 19:45:14",
-      "text": "Set final coins for RISHI: 1050 coins. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592104454_l781",
-      "time": "2026-10-21 19:45:04",
-      "text": "Set final coins for KUNAL: 4600 coins. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592099585_nz04",
-      "time": "2026-10-21 19:44:59",
-      "text": "Set final coins for HARI: 1040 coins. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592062097_wtpd",
-      "time": "2026-10-21 19:44:22",
-      "text": "Set final coins for GAGAN: 5060 coins. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592056634_hwqi",
-      "time": "2026-10-21 19:44:16",
-      "text": "Set final coins for MOHINI: 0 coins. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592049105_m5m0",
-      "time": "2026-10-21 19:44:09",
-      "text": "Set final coins for RISHI: 1060 coins. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592046809_zrud",
-      "time": "2026-10-21 19:44:06",
-      "text": "Set final coins for AKSHAY: 3250 coins. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792592040476_ac8x",
-      "time": "2026-10-21 19:44:00",
-      "text": "Set final coins for HARI: 950 coins. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792591455221_42hg",
-      "time": "2026-10-21 19:34:15",
-      "text": "Buy-in increased for HARI: count = 6. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792591095242_s48p",
-      "time": "2026-10-21 19:28:15",
-      "text": "Buy-in increased for HARI: count = 5. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792590516779_h08n",
-      "time": "2026-10-21 19:18:36",
-      "text": "Buy-in increased for HARI: count = 4. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792590418742_3k1n",
-      "time": "2026-10-21 19:16:58",
-      "text": "Buy-in increased for RISHI: count = 3. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792589838178_8gry",
-      "time": "2026-10-21 19:07:18",
-      "text": "Buy-in increased for KUNAL: count = 2. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792589836760_h0cj",
-      "time": "2026-10-21 19:07:16",
-      "text": "Buy-in increased for MOHINI: count = 2. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588423170_55sb",
-      "time": "2026-10-21 18:43:43",
-      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588317177_g61t",
-      "time": "2026-10-21 18:41:57",
-      "text": "Buy-in increased for HARI: count = 3. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588081898_s4nx",
-      "time": "2026-10-21 18:38:01",
-      "text": "Buy-in increased for HARI: count = 2. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588035456_ww6h",
-      "time": "2026-10-21 18:37:15",
-      "text": "Buy-in increased for RISHI: count = 2. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588033852_223z",
-      "time": "2026-10-21 18:37:13",
-      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588030677_a9i1",
-      "time": "2026-10-21 18:37:10",
-      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588019810_kyc5",
-      "time": "2026-10-21 18:36:59",
-      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588016477_bt6v",
-      "time": "2026-10-21 18:36:56",
-      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588013257_vd7g",
-      "time": "2026-10-21 18:36:53",
-      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588013255_31fq",
-      "time": "2026-10-21 18:36:53",
-      "text": "Started new session and claimed host. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792588002531_zlll",
-      "time": "2026-10-21 18:36:42",
-      "text": "Cleared active session dashboard. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792569418630_tssw",
-      "time": "2026-10-21 13:26:58",
-      "text": "Random picker chose GAGAN. • by Device-M21K"
-    },
-    {
-      "id": "L_1792569418462_4bmi",
-      "time": "2026-10-21 13:26:58",
-      "text": "Random picker chose AKSHAY. • by Device-M21K"
-    },
-    {
-      "id": "L_1792569418311_jjmv",
-      "time": "2026-10-21 13:26:58",
-      "text": "Random picker chose MOHINI. • by Device-M21K"
-    },
-    {
-      "id": "L_1792569418155_y5gy",
-      "time": "2026-10-21 13:26:58",
-      "text": "Random picker chose HARI. • by Device-M21K"
-    },
-    {
-      "id": "L_1792569410370_1uvh",
-      "time": "2026-10-21 13:26:50",
-      "text": "Manual refresh synchronized with GitHub. • by Device-M21K"
-    },
-    {
-      "id": "L_1792506967194_xhbs",
-      "time": "2026-10-20 20:06:07",
-      "text": "Pushed live state to GitHub repo. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792506963977_wnzy",
-      "time": "2026-10-20 20:06:03",
-      "text": "Published session — hosting released automatically. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792506962579_ro9i",
-      "time": "2026-10-20 20:06:02",
-      "text": "Pushed live state to GitHub repo. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
