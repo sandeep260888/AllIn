@@ -2599,12 +2599,12 @@
       "name": "AKSHAY",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 4000
     },
     {
       "id": 1796733876896,
       "name": "RISHI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2632,7 +2632,7 @@
     {
       "id": 1796734875052,
       "name": "SANDEEP",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2641,7 +2641,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-08T13:32:14.802Z"
+    "heartbeatAt": "2026-12-08T14:22:17.600Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2659,6 +2659,26 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796739728143_6q50",
+      "time": "2026-12-08 19:52:08",
+      "text": "Set final coins for AKSHAY: 4000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796739726767_wjr6",
+      "time": "2026-12-08 19:52:06",
+      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
+    },
+    {
+      "id": "L_1796738678935_a6cr",
+      "time": "2026-12-08 19:34:38",
+      "text": "Buy-in increased for SANDEEP: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1796738670456_qg1l",
+      "time": "2026-12-08 19:34:30",
+      "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1796736718743_wllt",
       "time": "2026-12-08 19:01:58",
@@ -4638,26 +4658,6 @@
       "id": "L_1792671734312_cji4",
       "time": "2026-10-22 17:52:14",
       "text": "Buy-in increased for AKSHAY: count = 3. • by Ravi"
-    },
-    {
-      "id": "L_1792671112722_mrsd",
-      "time": "2026-10-22 17:41:52",
-      "text": "Set final coins for HARI: 7000 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792671105177_2l49",
-      "time": "2026-10-22 17:41:45",
-      "text": "Manual refresh synchronized with GitHub. • by Ravi"
-    },
-    {
-      "id": "L_1792671100994_492z",
-      "time": "2026-10-22 17:41:40",
-      "text": "Set final coins for HARI: 7000 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792671085672_9127",
-      "time": "2026-10-22 17:41:25",
-      "text": "Cleared active session dashboard. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
