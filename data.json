@@ -2625,7 +2625,7 @@
     {
       "id": 1796733938401,
       "name": "KUNAL",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2634,7 +2634,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-08T12:45:54.119Z"
+    "heartbeatAt": "2026-12-08T12:48:22.620Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2652,6 +2652,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796734086013_lors",
+      "time": "2026-12-08 18:18:06",
+      "text": "Buy-in increased for KUNAL: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1796733938401_e944",
       "time": "2026-12-08 18:15:38",
@@ -4645,11 +4650,6 @@
     {
       "id": "L_1792670829105_ppbd",
       "time": "2026-10-22 17:37:09",
-      "text": "Stopped hosting. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792670813222_0rsv",
-      "time": "2026-10-22 17:36:53",
       "text": "Stopped hosting. • by Hari's Macbook"
     }
   ],
