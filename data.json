@@ -1,6 +1,48 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_mxeoyht29syp3z",
+      "date": "2026-12-08T15:16:09.320Z",
+      "entries": [
+        {
+          "name": "AKSHAY",
+          "investedCoins": 3000,
+          "finalCoins": 4000,
+          "netVal": 500
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 3000,
+          "finalCoins": 5000,
+          "netVal": 1000
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 2000,
+          "finalCoins": 0,
+          "netVal": -1000
+        },
+        {
+          "name": "MOHINI",
+          "investedCoins": 3000,
+          "finalCoins": 7000,
+          "netVal": 2000
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 5000,
+          "finalCoins": 0,
+          "netVal": -2500
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 2000,
+          "finalCoins": 2000,
+          "netVal": 0
+        }
+      ]
+    },
+    {
       "sessionId": "S_mxdamoaqlsm1ir",
       "date": "2026-12-07T15:11:24.539Z",
       "entries": [
@@ -2606,7 +2648,7 @@
       "name": "RISHI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 5000
     },
     {
       "id": 1796733880171,
@@ -2620,7 +2662,7 @@
       "name": "MOHINI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 7000
     },
     {
       "id": 1796733938401,
@@ -2634,14 +2676,14 @@
       "name": "SANDEEP",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2000
     }
   ],
   "activeSessionId": "S_mxeoyht29syp3z",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-08T15:15:15.419Z"
+    "heartbeatAt": "2026-12-08T15:16:10.032Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2659,6 +2701,56 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796742969320_rzqm",
+      "time": "2026-12-08 20:46:09",
+      "text": "Saved session to database. • by Device-R065"
+    },
+    {
+      "id": "L_1796742957106_1pgx",
+      "time": "2026-12-08 20:45:57",
+      "text": "Settlement: KUNAL pays AKSHAY ₹500.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796742957105_pp84",
+      "time": "2026-12-08 20:45:57",
+      "text": "Settlement: KUNAL pays MOHINI ₹2000.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796742957105_dp02",
+      "time": "2026-12-08 20:45:57",
+      "text": "Settlement: HARI pays RISHI ₹1000.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796742957103_z73b",
+      "time": "2026-12-08 20:45:57",
+      "text": "Settlement calculated (3 transfers). • by Device-R065"
+    },
+    {
+      "id": "L_1796742954936_0p2f",
+      "time": "2026-12-08 20:45:54",
+      "text": "Set final coins for SANDEEP: 2000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796742951637_90il",
+      "time": "2026-12-08 20:45:51",
+      "text": "Set final coins for MOHINI: 7000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796742940863_23cu",
+      "time": "2026-12-08 20:45:40",
+      "text": "Set final coins for RISHI: 5000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796742934404_87vv",
+      "time": "2026-12-08 20:45:34",
+      "text": "Set final coins for KUNAL: 0 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796742923688_52b1",
+      "time": "2026-12-08 20:45:23",
+      "text": "Set final coins for RISHI: 5060 coins. • by Device-R065"
+    },
     {
       "id": "L_1796742898736_vu28",
       "time": "2026-12-08 20:44:58",
@@ -4608,56 +4700,6 @@
       "id": "L_1792677258677_41pk",
       "time": "2026-10-22 19:24:18",
       "text": "Set final coins for HARI: 6700 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792677255227_bk1r",
-      "time": "2026-10-22 19:24:15",
-      "text": "Set final coins for AKSHAY: 9200 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792677241147_i72k",
-      "time": "2026-10-22 19:24:01",
-      "text": "Set final coins for RAVI: 1770 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792677224364_rvak",
-      "time": "2026-10-22 19:23:44",
-      "text": "Set final coins for SONAK: 3030 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792677216409_tk12",
-      "time": "2026-10-22 19:23:36",
-      "text": "Set final coins for RISHI: 4400 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792677203704_zrt2",
-      "time": "2026-10-22 19:23:23",
-      "text": "Set final coins for ALOK: 1000 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792677194975_vs4j",
-      "time": "2026-10-22 19:23:14",
-      "text": "Set final coins for AKSHAY: 9500 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792677188868_tcnz",
-      "time": "2026-10-22 19:23:08",
-      "text": "Set final coins for GAGAN: 3200 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792676892559_705v",
-      "time": "2026-10-22 19:18:12",
-      "text": "Buy-in increased for ALOK: count = 15. • by Ravi"
-    },
-    {
-      "id": "L_1792674834423_3xbp",
-      "time": "2026-10-22 18:43:54",
-      "text": "Buy-in increased for ALOK: count = 14. • by Ravi"
-    },
-    {
-      "id": "L_1792674834137_4wct",
-      "time": "2026-10-22 18:43:54",
-      "text": "Buy-in increased for ALOK: count = 13. • by Ravi"
     }
   ],
   "knownRoster": [
