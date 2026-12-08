@@ -2641,7 +2641,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-08T14:51:20.735Z"
+    "heartbeatAt": "2026-12-08T15:15:15.419Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2659,6 +2659,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796742898736_vu28",
+      "time": "2026-12-08 20:44:58",
+      "text": "Set final coins for HARI: 0 coins. • by Device-R065"
+    },
     {
       "id": "L_1796741464843_ej5g",
       "time": "2026-12-08 20:21:04",
@@ -4653,11 +4658,6 @@
       "id": "L_1792674834137_4wct",
       "time": "2026-10-22 18:43:54",
       "text": "Buy-in increased for ALOK: count = 13. • by Ravi"
-    },
-    {
-      "id": "L_1792674357207_sicm",
-      "time": "2026-10-22 18:35:57",
-      "text": "Set final coins for MOHINI: 3700 coins. • by Ravi"
     }
   ],
   "knownRoster": [
