@@ -2621,13 +2621,20 @@
       "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1796733938401,
+      "name": "KUNAL",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_mxeoyht29syp3z",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-08T12:45:13.103Z"
+    "heartbeatAt": "2026-12-08T12:45:54.119Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2645,6 +2652,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796733938401_e944",
+      "time": "2026-12-08 18:15:38",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1796733896538_6tgq",
       "time": "2026-12-08 18:14:56",
@@ -4638,11 +4650,6 @@
     {
       "id": "L_1792670813222_0rsv",
       "time": "2026-10-22 17:36:53",
-      "text": "Stopped hosting. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792670756971_okkd",
-      "time": "2026-10-22 17:35:56",
       "text": "Stopped hosting. • by Hari's Macbook"
     }
   ],
