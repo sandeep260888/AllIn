@@ -2618,7 +2618,7 @@
     {
       "id": 1796733891771,
       "name": "MOHINI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2634,7 +2634,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-08T12:48:22.620Z"
+    "heartbeatAt": "2026-12-08T12:55:51.692Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2652,6 +2652,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796734535125_3o4c",
+      "time": "2026-12-08 18:25:35",
+      "text": "Buy-in increased for MOHINI: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1796734086013_lors",
       "time": "2026-12-08 18:18:06",
@@ -4645,11 +4650,6 @@
     {
       "id": "L_1792670867554_tjmw",
       "time": "2026-10-22 17:37:47",
-      "text": "Stopped hosting. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792670829105_ppbd",
-      "time": "2026-10-22 17:37:09",
       "text": "Stopped hosting. • by Hari's Macbook"
     }
   ],
