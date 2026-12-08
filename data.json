@@ -2611,7 +2611,7 @@
     {
       "id": 1796733880171,
       "name": "HARI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2641,7 +2641,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-08T14:28:40.585Z"
+    "heartbeatAt": "2026-12-08T14:51:20.735Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2659,6 +2659,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796741464843_ej5g",
+      "time": "2026-12-08 20:21:04",
+      "text": "Buy-in increased for HARI: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1796740104861_cols",
       "time": "2026-12-08 19:58:24",
@@ -4653,11 +4658,6 @@
       "id": "L_1792674357207_sicm",
       "time": "2026-10-22 18:35:57",
       "text": "Set final coins for MOHINI: 3700 coins. • by Ravi"
-    },
-    {
-      "id": "L_1792673190763_xty2",
-      "time": "2026-10-22 18:16:30",
-      "text": "Added \"SONAK\" with 1 buy-in (1000c). • by Ravi"
     }
   ],
   "knownRoster": [
