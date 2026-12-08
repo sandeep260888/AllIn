@@ -2597,7 +2597,7 @@
     {
       "id": 1796733873831,
       "name": "AKSHAY",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2641,7 +2641,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-08T13:08:23.911Z"
+    "heartbeatAt": "2026-12-08T13:25:17.446Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2659,6 +2659,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796736300893_xi3f",
+      "time": "2026-12-08 18:55:00",
+      "text": "Buy-in increased for AKSHAY: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1796735288318_088c",
       "time": "2026-12-08 18:38:08",
@@ -4653,11 +4658,6 @@
       "id": "L_1792671014480_ms8e",
       "time": "2026-10-22 17:40:14",
       "text": "Stopped hosting. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792671004868_tmof",
-      "time": "2026-10-22 17:40:04",
-      "text": "Manual refresh synchronized with GitHub. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
