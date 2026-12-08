@@ -2641,7 +2641,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-08T14:22:24.669Z"
+    "heartbeatAt": "2026-12-08T14:26:23.314Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2659,6 +2659,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796739967757_mlyh",
+      "time": "2026-12-08 19:56:07",
+      "text": "Set final coins for KUNAL: 0 coins. • by Device-R065"
+    },
     {
       "id": "L_1796739728143_6q50",
       "time": "2026-12-08 19:52:08",
@@ -4653,11 +4658,6 @@
       "id": "L_1792671734604_fbvx",
       "time": "2026-10-22 17:52:14",
       "text": "Buy-in increased for AKSHAY: count = 4. • by Ravi"
-    },
-    {
-      "id": "L_1792671734312_cji4",
-      "time": "2026-10-22 17:52:14",
-      "text": "Buy-in increased for AKSHAY: count = 3. • by Ravi"
     }
   ],
   "knownRoster": [
