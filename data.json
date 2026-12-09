@@ -2653,7 +2653,7 @@
     {
       "id": 1796820215474,
       "name": "RISHI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2690,7 +2690,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-09T14:21:14.783Z"
+    "heartbeatAt": "2026-12-09T14:21:49.621Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2708,6 +2708,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796826093910_r5zw",
+      "time": "2026-12-09 19:51:33",
+      "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1796825760325_mwn2",
       "time": "2026-12-09 19:46:00",
@@ -4702,11 +4707,6 @@
       "id": "L_1792746158107_migm",
       "time": "2026-10-23 14:32:38",
       "text": "Buy-in increased for RAM: count = 6. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792745863506_vv1w",
-      "time": "2026-10-23 14:27:43",
-      "text": "Buy-in increased for RAM: count = 5. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
