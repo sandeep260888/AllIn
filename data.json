@@ -2674,7 +2674,7 @@
     {
       "id": 1796820234902,
       "name": "SANDEEP",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2683,7 +2683,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-09T12:50:09.892Z"
+    "heartbeatAt": "2026-12-09T12:53:01.090Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2701,6 +2701,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796820764815_71jd",
+      "time": "2026-12-09 18:22:44",
+      "text": "Buy-in increased for SANDEEP: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1796820594240_7ymw",
       "time": "2026-12-09 18:19:54",
@@ -4695,11 +4700,6 @@
       "id": "L_1792743367068_ydxa",
       "time": "2026-10-23 13:46:07",
       "text": "Added \"RAM\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792743367066_yjt0",
-      "time": "2026-10-23 13:46:07",
-      "text": "Started new session and claimed host. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
