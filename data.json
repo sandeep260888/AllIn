@@ -2667,7 +2667,7 @@
     {
       "id": 1796820226140,
       "name": "HARI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2683,7 +2683,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-09T12:53:01.090Z"
+    "heartbeatAt": "2026-12-09T12:57:58.327Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2701,6 +2701,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796821062715_sci4",
+      "time": "2026-12-09 18:27:42",
+      "text": "Buy-in increased for HARI: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1796820764815_71jd",
       "time": "2026-12-09 18:22:44",
@@ -4695,11 +4700,6 @@
       "id": "L_1792743370658_t2v6",
       "time": "2026-10-23 13:46:10",
       "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792743367068_ydxa",
-      "time": "2026-10-23 13:46:07",
-      "text": "Added \"RAM\" with 1 buy-in (1000c). • by Hari's Macbook"
     }
   ],
   "knownRoster": [
