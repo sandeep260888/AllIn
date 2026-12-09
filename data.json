@@ -2677,13 +2677,20 @@
       "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1796822218467,
+      "name": "KUNAL",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_mxg4cuhim9z270",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-09T13:16:54.625Z"
+    "heartbeatAt": "2026-12-09T13:30:55.303Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2701,6 +2708,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796822218467_r4f0",
+      "time": "2026-12-09 18:46:58",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1796821879785_uiae",
       "time": "2026-12-09 18:41:19",
@@ -4695,11 +4707,6 @@
       "id": "L_1792743380883_9bk2",
       "time": "2026-10-23 13:46:20",
       "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792743377958_r0xh",
-      "time": "2026-10-23 13:46:17",
-      "text": "Added \"ALOK\" with 1 buy-in (1000c). • by Hari's Macbook"
     }
   ],
   "knownRoster": [
