@@ -2637,53 +2637,53 @@
   ],
   "activePlayers": [
     {
-      "id": 1796733873831,
+      "id": 1796820203865,
       "name": "AKSHAY",
-      "buyIns": 3,
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 4000
+      "cashOutCoins": 0
     },
     {
-      "id": 1796733876896,
+      "id": 1796820208324,
+      "name": "ABHISHEK",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796820215474,
       "name": "RISHI",
-      "buyIns": 3,
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 5000
+      "cashOutCoins": 0
     },
     {
-      "id": 1796733880171,
+      "id": 1796820218804,
+      "name": "RAVI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796820226140,
       "name": "HARI",
-      "buyIns": 2,
+      "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
-      "id": 1796733891771,
-      "name": "MOHINI",
-      "buyIns": 3,
-      "buyInCoins": 1000,
-      "cashOutCoins": 7000
-    },
-    {
-      "id": 1796733938401,
-      "name": "KUNAL",
-      "buyIns": 5,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    },
-    {
-      "id": 1796734875052,
+      "id": 1796820234902,
       "name": "SANDEEP",
-      "buyIns": 2,
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 2000
+      "cashOutCoins": 0
     }
   ],
-  "activeSessionId": "S_mxeoyht29syp3z",
+  "activeSessionId": "S_mxg4cuhim9z270",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-08T15:16:10.039Z"
+    "heartbeatAt": "2026-12-09T12:44:11.513Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2701,6 +2701,66 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796820234902_8m5q",
+      "time": "2026-12-09 18:13:54",
+      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796820226140_9eyl",
+      "time": "2026-12-09 18:13:46",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796820218804_0xsg",
+      "time": "2026-12-09 18:13:38",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796820215474_8xde",
+      "time": "2026-12-09 18:13:35",
+      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796820208324_q7b5",
+      "time": "2026-12-09 18:13:28",
+      "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796820203865_tawo",
+      "time": "2026-12-09 18:13:23",
+      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796820203862_29gx",
+      "time": "2026-12-09 18:13:23",
+      "text": "Started new session and claimed host. • by Device-R065"
+    },
+    {
+      "id": "L_1796820198536_owud",
+      "time": "2026-12-09 18:13:18",
+      "text": "Cleared active session dashboard. • by Device-R065"
+    },
+    {
+      "id": "L_1796742978287_yihu",
+      "time": "2026-12-08 20:46:18",
+      "text": "Random picker chose SANDEEP. • by Device-R065"
+    },
+    {
+      "id": "L_1796742978062_p1r0",
+      "time": "2026-12-08 20:46:18",
+      "text": "Random picker chose KUNAL. • by Device-R065"
+    },
+    {
+      "id": "L_1796742973696_644k",
+      "time": "2026-12-08 20:46:13",
+      "text": "Published session — hosting released automatically. • by Device-R065"
+    },
+    {
+      "id": "L_1796742972376_n491",
+      "time": "2026-12-08 20:46:12",
+      "text": "Pushed live state to GitHub repo. • by Device-R065"
+    },
     {
       "id": "L_1796742969320_rzqm",
       "time": "2026-12-08 20:46:09",
@@ -4640,66 +4700,6 @@
       "id": "L_1792743361334_puns",
       "time": "2026-10-23 13:46:01",
       "text": "Cleared active session dashboard. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792678041732_wxr1",
-      "time": "2026-10-22 19:37:21",
-      "text": "Manual refresh synchronized with GitHub. • by Device-M21K"
-    },
-    {
-      "id": "L_1792677353584_y49a",
-      "time": "2026-10-22 19:25:53",
-      "text": "Pushed live state to GitHub repo. • by Ravi"
-    },
-    {
-      "id": "L_1792677350714_0jkv",
-      "time": "2026-10-22 19:25:50",
-      "text": "Saved session to database. • by Ravi"
-    },
-    {
-      "id": "L_1792677270084_o7qj",
-      "time": "2026-10-22 19:24:30",
-      "text": "Settlement: RAVI pays MOHINI ₹850.00 • by Ravi"
-    },
-    {
-      "id": "L_1792677270082_iz5h",
-      "time": "2026-10-22 19:24:30",
-      "text": "Settlement: RAVI pays SONAK ₹1015.00 • by Ravi"
-    },
-    {
-      "id": "L_1792677270080_0f30",
-      "time": "2026-10-22 19:24:30",
-      "text": "Settlement: RAVI pays GAGAN ₹750.00 • by Ravi"
-    },
-    {
-      "id": "L_1792677270078_k8dj",
-      "time": "2026-10-22 19:24:30",
-      "text": "Settlement: ALOK pays GAGAN ₹350.00 • by Ravi"
-    },
-    {
-      "id": "L_1792677270074_hhdt",
-      "time": "2026-10-22 19:24:30",
-      "text": "Settlement: ALOK pays RISHI ₹1200.00 • by Ravi"
-    },
-    {
-      "id": "L_1792677270072_42n7",
-      "time": "2026-10-22 19:24:30",
-      "text": "Settlement: ALOK pays AKSHAY ₹2600.00 • by Ravi"
-    },
-    {
-      "id": "L_1792677270068_dlm2",
-      "time": "2026-10-22 19:24:30",
-      "text": "Settlement: ALOK pays HARI ₹2850.00 • by Ravi"
-    },
-    {
-      "id": "L_1792677270063_g7sl",
-      "time": "2026-10-22 19:24:30",
-      "text": "Settlement calculated (7 transfers). • by Ravi"
-    },
-    {
-      "id": "L_1792677258677_41pk",
-      "time": "2026-10-22 19:24:18",
-      "text": "Set final coins for HARI: 6700 coins. • by Ravi"
     }
   ],
   "knownRoster": [
