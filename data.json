@@ -2667,7 +2667,7 @@
     {
       "id": 1796820226140,
       "name": "HARI",
-      "buyIns": 6,
+      "buyIns": 8,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2690,7 +2690,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-09T14:45:06.325Z"
+    "heartbeatAt": "2026-12-09T15:19:49.764Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2708,6 +2708,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796829585880_pjsj",
+      "time": "2026-12-09 20:49:45",
+      "text": "Buy-in increased for HARI: count = 8. • by Device-R065"
+    },
+    {
+      "id": "L_1796828214532_o63b",
+      "time": "2026-12-09 20:26:54",
+      "text": "Buy-in increased for HARI: count = 7. • by Device-R065"
+    },
     {
       "id": "L_1796827490690_u5os",
       "time": "2026-12-09 20:14:50",
@@ -4697,16 +4707,6 @@
       "id": "L_1792749200992_um4e",
       "time": "2026-10-23 15:23:20",
       "text": "Buy-in increased for RAM: count = 7. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792747332391_u9y0",
-      "time": "2026-10-23 14:52:12",
-      "text": "Buy-in increased for ALOK: count = 4. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792747331980_9c77",
-      "time": "2026-10-23 14:52:11",
-      "text": "Buy-in increased for ALOK: count = 3. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
