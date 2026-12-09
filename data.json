@@ -2653,7 +2653,7 @@
     {
       "id": 1796820215474,
       "name": "RISHI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2690,7 +2690,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-09T13:57:44.174Z"
+    "heartbeatAt": "2026-12-09T14:06:09.126Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2708,6 +2708,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796825155591_5hf1",
+      "time": "2026-12-09 19:35:55",
+      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1796825154654_zx0u",
+      "time": "2026-12-09 19:35:54",
+      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
+    },
     {
       "id": "L_1796824653853_yi6g",
       "time": "2026-12-09 19:27:33",
@@ -4697,16 +4707,6 @@
       "id": "L_1792744100942_kr56",
       "time": "2026-10-23 13:58:20",
       "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792743845046_a8hw",
-      "time": "2026-10-23 13:54:05",
-      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792743388812_cu0b",
-      "time": "2026-10-23 13:46:28",
-      "text": "Buy-in increased for ALOK: count = 2. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
