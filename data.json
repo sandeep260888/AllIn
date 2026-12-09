@@ -2676,7 +2676,7 @@
       "name": "SANDEEP",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2
     },
     {
       "id": 1796822218467,
@@ -2690,7 +2690,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-09T15:19:49.764Z"
+    "heartbeatAt": "2026-12-09T15:28:49.772Z"
   },
   "settings": {
     "coinCount": "2",
