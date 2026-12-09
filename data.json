@@ -2681,7 +2681,7 @@
     {
       "id": 1796822218467,
       "name": "KUNAL",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2690,7 +2690,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-09T14:21:49.621Z"
+    "heartbeatAt": "2026-12-09T14:45:06.325Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2708,6 +2708,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796827490690_u5os",
+      "time": "2026-12-09 20:14:50",
+      "text": "Buy-in increased for KUNAL: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1796826093910_r5zw",
       "time": "2026-12-09 19:51:33",
@@ -4702,11 +4707,6 @@
       "id": "L_1792747331980_9c77",
       "time": "2026-10-23 14:52:11",
       "text": "Buy-in increased for ALOK: count = 3. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792746158107_migm",
-      "time": "2026-10-23 14:32:38",
-      "text": "Buy-in increased for RAM: count = 6. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
