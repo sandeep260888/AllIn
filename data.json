@@ -2735,11 +2735,7 @@
     }
   ],
   "activeSessionId": "S_mxg4cuhim9z270",
-  "activeHost": {
-    "deviceId": "dev_19asr065",
-    "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-10T05:45:40.884Z"
-  },
+  "activeHost": null,
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -2756,6 +2752,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796881545407_l2yj",
+      "time": "2026-12-10 11:15:45",
+      "text": "Published session — hosting released automatically. • by Device-R065"
+    },
+    {
+      "id": "L_1796881544221_87us",
+      "time": "2026-12-10 11:15:44",
+      "text": "Pushed live state to GitHub repo. • by Device-R065"
+    },
     {
       "id": "L_1796881539100_0nmu",
       "time": "2026-12-10 11:15:39",
@@ -4745,16 +4751,6 @@
       "id": "L_1792754843873_vg68",
       "time": "2026-10-23 16:57:23",
       "text": "Buy-in increased for ALOK: count = 12. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792754843373_3vz1",
-      "time": "2026-10-23 16:57:23",
-      "text": "Buy-in increased for ALOK: count = 11. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792753780898_9w6a",
-      "time": "2026-10-23 16:39:40",
-      "text": "Buy-in increased for GAGAN: count = 4. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
