@@ -2683,9 +2683,56 @@
       ]
     }
   ],
-  "activePlayers": [],
-  "activeSessionId": null,
-  "activeHost": null,
+  "activePlayers": [
+    {
+      "id": 1796906705357,
+      "name": "HARI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796906711144,
+      "name": "MOHINI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796906716169,
+      "name": "KUNAL",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796906718570,
+      "name": "RISHI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796906721353,
+      "name": "RAVI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796906724094,
+      "name": "SANDEEP",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    }
+  ],
+  "activeSessionId": "S_mxhjuvgqlp74pq",
+  "activeHost": {
+    "deviceId": "dev_19asr065",
+    "deviceName": "Device-R065",
+    "heartbeatAt": "2026-12-10T12:45:40.663Z"
+  },
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -2702,6 +2749,46 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796906724095_bfme",
+      "time": "2026-12-10 18:15:24",
+      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796906721353_vhkz",
+      "time": "2026-12-10 18:15:21",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796906718570_p4p9",
+      "time": "2026-12-10 18:15:18",
+      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796906716169_hy01",
+      "time": "2026-12-10 18:15:16",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796906711145_r1ze",
+      "time": "2026-12-10 18:15:11",
+      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796906705357_y0bf",
+      "time": "2026-12-10 18:15:05",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796906705354_diku",
+      "time": "2026-12-10 18:15:05",
+      "text": "Started new session and claimed host. • by Device-R065"
+    },
+    {
+      "id": "L_1796906683669_8ytz",
+      "time": "2026-12-10 18:14:43",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
     {
       "id": "L_1796881551581_6m01",
       "time": "2026-12-10 11:15:51",
@@ -4661,46 +4748,6 @@
       "id": "L_1792760029975_mwvj",
       "time": "2026-10-23 18:23:49",
       "text": "Buy-in increased for SONAK: count = 4. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792758539067_vclo",
-      "time": "2026-10-23 17:58:59",
-      "text": "Buy-in increased for SONAK: count = 3. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792758529755_n2r1",
-      "time": "2026-10-23 17:58:49",
-      "text": "Buy-in increased for HARI: count = 5. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792757851717_xy83",
-      "time": "2026-10-23 17:47:31",
-      "text": "Buy-in increased for ALOK: count = 14. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792757851229_iexd",
-      "time": "2026-10-23 17:47:31",
-      "text": "Buy-in increased for ALOK: count = 13. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792757561597_3s6f",
-      "time": "2026-10-23 17:42:41",
-      "text": "Buy-in increased for HARI: count = 4. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792757561183_hy5x",
-      "time": "2026-10-23 17:42:41",
-      "text": "Buy-in increased for HARI: count = 3. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792755906373_4u6t",
-      "time": "2026-10-23 17:15:06",
-      "text": "Buy-in increased for RAM: count = 9. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792755749418_6rs3",
-      "time": "2026-10-23 17:12:29",
-      "text": "Buy-in increased for SONAK: count = 2. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
