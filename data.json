@@ -2728,11 +2728,7 @@
     }
   ],
   "activeSessionId": "S_mxhjuvgqlp74pq",
-  "activeHost": {
-    "deviceId": "dev_19asr065",
-    "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-10T12:45:40.663Z"
-  },
+  "activeHost": null,
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -2749,6 +2745,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796906792085_4vdz",
+      "time": "2026-12-10 18:16:32",
+      "text": "Auto-push failed: data.json does not match 22d76c15a01e8752db23c1fb3e52dfe21109fb50 • by Device-R065"
+    },
+    {
+      "id": "L_1796906779549_xozv",
+      "time": "2026-12-10 18:16:19",
+      "text": "Auto-push failed: data.json does not match 22d76c15a01e8752db23c1fb3e52dfe21109fb50 • by Device-R065"
+    },
+    {
+      "id": "L_1796906766563_76b4",
+      "time": "2026-12-10 18:16:06",
+      "text": "Auto-push failed: data.json does not match 22d76c15a01e8752db23c1fb3e52dfe21109fb50 • by Device-R065"
+    },
     {
       "id": "L_1796906724095_bfme",
       "time": "2026-12-10 18:15:24",
@@ -4733,21 +4744,6 @@
       "id": "L_1792760265800_apwg",
       "time": "2026-10-23 18:27:45",
       "text": "Buy-in decreased for ALOK: count = 15. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792760257404_udkj",
-      "time": "2026-10-23 18:27:37",
-      "text": "Buy-in increased for ALOK: count = 16. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792760256838_cc5c",
-      "time": "2026-10-23 18:27:36",
-      "text": "Buy-in increased for ALOK: count = 15. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792760029975_mwvj",
-      "time": "2026-10-23 18:23:49",
-      "text": "Buy-in increased for SONAK: count = 4. • by Hari's Macbook"
     }
   ],
   "knownRoster": [
