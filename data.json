@@ -1,6 +1,48 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_mxhjuvgqlp74pq",
+      "date": "2026-12-10T15:38:22.001Z",
+      "entries": [
+        {
+          "name": "HARI",
+          "investedCoins": 1000,
+          "finalCoins": 4500,
+          "netVal": 1750
+        },
+        {
+          "name": "MOHINI",
+          "investedCoins": 2000,
+          "finalCoins": 3900,
+          "netVal": 950
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 1000,
+          "finalCoins": 2120,
+          "netVal": 560
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 7000,
+          "finalCoins": 700,
+          "netVal": -3150
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 5000,
+          "finalCoins": 2330,
+          "netVal": -1335
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 2000,
+          "finalCoins": 4450,
+          "netVal": 1225
+        }
+      ]
+    },
+    {
       "sessionId": "S_mxg4cuhim9z270",
       "date": "2026-12-10T05:45:39.100Z",
       "entries": [
@@ -2696,7 +2738,7 @@
       "name": "MOHINI",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 4000
+      "cashOutCoins": 3900
     },
     {
       "id": 1796906716169,
@@ -2745,6 +2787,51 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796917102001_t5nk",
+      "time": "2026-12-10 21:08:22",
+      "text": "Saved session to database. • by Device-R065"
+    },
+    {
+      "id": "L_1796917093488_qtvw",
+      "time": "2026-12-10 21:08:13",
+      "text": "Settlement: RAVI pays KUNAL ₹560.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796917093486_5cc1",
+      "time": "2026-12-10 21:08:13",
+      "text": "Settlement: RAVI pays MOHINI ₹775.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796917093485_p31t",
+      "time": "2026-12-10 21:08:13",
+      "text": "Settlement: RISHI pays MOHINI ₹175.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796917093483_msd2",
+      "time": "2026-12-10 21:08:13",
+      "text": "Settlement: RISHI pays SANDEEP ₹1225.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796917093481_i7os",
+      "time": "2026-12-10 21:08:13",
+      "text": "Settlement: RISHI pays HARI ₹1750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796917093479_eopp",
+      "time": "2026-12-10 21:08:13",
+      "text": "Settlement calculated (5 transfers). • by Device-R065"
+    },
+    {
+      "id": "L_1796917091337_rhj1",
+      "time": "2026-12-10 21:08:11",
+      "text": "Set final coins for MOHINI: 3900 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796917081649_oocq",
+      "time": "2026-12-10 21:08:01",
+      "text": "Set final coins for MOHINI: 3 coins. • by Device-R065"
+    },
     {
       "id": "L_1796917062512_sz52",
       "time": "2026-12-10 21:07:42",
@@ -4699,51 +4786,6 @@
       "id": "L_1792769386257_vdvb",
       "time": "2026-10-23 20:59:46",
       "text": "Manual refresh synchronized with GitHub. • by Device-M21K"
-    },
-    {
-      "id": "L_1792768035615_l6kd",
-      "time": "2026-10-23 20:37:15",
-      "text": "Pushed live state to GitHub repo. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792768033578_riyo",
-      "time": "2026-10-23 20:37:13",
-      "text": "Saved session to database. • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792768005404_pno3",
-      "time": "2026-10-23 20:36:45",
-      "text": "Settlement: SONAK pays SANDEEP ₹1925.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792768005403_lftb",
-      "time": "2026-10-23 20:36:45",
-      "text": "Settlement: SONAK pays GAGAN ₹1575.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792768005402_vn2x",
-      "time": "2026-10-23 20:36:45",
-      "text": "Settlement: RAM pays GAGAN ₹1130.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792768005401_zblv",
-      "time": "2026-10-23 20:36:45",
-      "text": "Settlement: RAM pays RISHI ₹3370.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792768005401_mdcw",
-      "time": "2026-10-23 20:36:45",
-      "text": "Settlement: ALOK pays RISHI ₹185.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792768005399_qf7w",
-      "time": "2026-10-23 20:36:45",
-      "text": "Settlement: ALOK pays RAVI ₹3935.00 • by Hari's Macbook"
-    },
-    {
-      "id": "L_1792768005399_mkpj",
-      "time": "2026-10-23 20:36:45",
-      "text": "Settlement: ALOK pays AKSHAY ₹4880.00 • by Hari's Macbook"
     }
   ],
   "knownRoster": [
