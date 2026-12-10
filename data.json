@@ -2,7 +2,7 @@
   "savedSessions": [
     {
       "sessionId": "S_mxhjuvgqlp74pq",
-      "date": "2026-12-10T15:38:22.001Z",
+      "date": "2026-12-10T15:39:56.310Z",
       "entries": [
         {
           "name": "HARI",
@@ -31,14 +31,14 @@
         {
           "name": "RAVI",
           "investedCoins": 5000,
-          "finalCoins": 2330,
-          "netVal": -1335
+          "finalCoins": 2240,
+          "netVal": -1380
         },
         {
           "name": "SANDEEP",
           "investedCoins": 2000,
-          "finalCoins": 4450,
-          "netVal": 1225
+          "finalCoins": 4540,
+          "netVal": 1270
         }
       ]
     },
@@ -2759,14 +2759,14 @@
       "name": "RAVI",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 2330
+      "cashOutCoins": 2240
     },
     {
       "id": 1796906724094,
       "name": "SANDEEP",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 4450
+      "cashOutCoins": 4540
     }
   ],
   "activeSessionId": "S_mxhjuvgqlp74pq",
@@ -2787,6 +2787,126 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796917196310_u3d2",
+      "time": "2026-12-10 21:09:56",
+      "text": "Saved session to database. • by Device-R065"
+    },
+    {
+      "id": "L_1796917191082_8cq7",
+      "time": "2026-12-10 21:09:51",
+      "text": "Settlement: RAVI pays KUNAL ₹560.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796917191081_wp2h",
+      "time": "2026-12-10 21:09:51",
+      "text": "Settlement: RAVI pays MOHINI ₹820.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796917191081_bbsv",
+      "time": "2026-12-10 21:09:51",
+      "text": "Settlement: RISHI pays MOHINI ₹130.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796917191080_6089",
+      "time": "2026-12-10 21:09:51",
+      "text": "Settlement: RISHI pays SANDEEP ₹1270.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796917191079_pb3b",
+      "time": "2026-12-10 21:09:51",
+      "text": "Settlement: RISHI pays HARI ₹1750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1796917191078_feiy",
+      "time": "2026-12-10 21:09:51",
+      "text": "Settlement calculated (5 transfers). • by Device-R065"
+    },
+    {
+      "id": "L_1796917184866_htbh",
+      "time": "2026-12-10 21:09:44",
+      "text": "Set final coins for RAVI: 2240 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796917179437_b0t0",
+      "time": "2026-12-10 21:09:39",
+      "text": "Set final coins for KUNAL: 2120 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796917173891_qese",
+      "time": "2026-12-10 21:09:33",
+      "text": "Set final coins for SANDEEP: 4540 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796917168557_salz",
+      "time": "2026-12-10 21:09:28",
+      "text": "Set final coins for HARI: 4500 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796917165625_zaly",
+      "time": "2026-12-10 21:09:25",
+      "text": "Set final coins for MOHINI: 3900 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796917162658_s2nc",
+      "time": "2026-12-10 21:09:22",
+      "text": "Set final coins for RISHI: 700 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1796917156957_hr37",
+      "time": "2026-12-10 21:09:16",
+      "text": "Buy-in increased for RAVI: count = 5. • by Device-R065"
+    },
+    {
+      "id": "L_1796917156765_ao9a",
+      "time": "2026-12-10 21:09:16",
+      "text": "Buy-in increased for RAVI: count = 4. • by Device-R065"
+    },
+    {
+      "id": "L_1796917156574_pv4x",
+      "time": "2026-12-10 21:09:16",
+      "text": "Buy-in increased for RAVI: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1796917156373_4r48",
+      "time": "2026-12-10 21:09:16",
+      "text": "Buy-in increased for RAVI: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1796917154765_wyk1",
+      "time": "2026-12-10 21:09:14",
+      "text": "Buy-in increased for SANDEEP: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1796917152549_ht5g",
+      "time": "2026-12-10 21:09:12",
+      "text": "Buy-in increased for RISHI: count = 7. • by Device-R065"
+    },
+    {
+      "id": "L_1796917152041_j1r1",
+      "time": "2026-12-10 21:09:12",
+      "text": "Buy-in increased for RISHI: count = 6. • by Device-R065"
+    },
+    {
+      "id": "L_1796917151690_om7r",
+      "time": "2026-12-10 21:09:11",
+      "text": "Buy-in increased for RISHI: count = 5. • by Device-R065"
+    },
+    {
+      "id": "L_1796917151382_nsbs",
+      "time": "2026-12-10 21:09:11",
+      "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
+    },
+    {
+      "id": "L_1796917151132_395n",
+      "time": "2026-12-10 21:09:11",
+      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1796917130627_evru",
+      "time": "2026-12-10 21:08:50",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
     {
       "id": "L_1796917104705_jfor",
       "time": "2026-12-10 21:08:24",
@@ -4666,126 +4786,6 @@
       "id": "L_1793028218773_4y4z",
       "time": "2026-10-26 20:53:38",
       "text": "Buy-in increased for AKSHAY: count = 5. • by Hari iphone"
-    },
-    {
-      "id": "L_1793028017034_2izh",
-      "time": "2026-10-26 20:50:17",
-      "text": "Buy-in increased for AKSHAY: count = 4. • by Hari iphone"
-    },
-    {
-      "id": "L_1793027776062_ta4p",
-      "time": "2026-10-26 20:46:16",
-      "text": "Buy-in increased for RAVI: count = 4. • by Hari iphone"
-    },
-    {
-      "id": "L_1793027655134_oto2",
-      "time": "2026-10-26 20:44:15",
-      "text": "Buy-in increased for RAVI: count = 3. • by Hari iphone"
-    },
-    {
-      "id": "L_1793026810411_llp0",
-      "time": "2026-10-26 20:30:10",
-      "text": "Buy-in increased for AKSHAY: count = 3. • by Hari iphone"
-    },
-    {
-      "id": "L_1793026340871_roys",
-      "time": "2026-10-26 20:22:20",
-      "text": "Buy-in increased for RAVI: count = 2. • by Hari iphone"
-    },
-    {
-      "id": "L_1793024514552_44a2",
-      "time": "2026-10-26 19:51:54",
-      "text": "Buy-in increased for RISHI: count = 4. • by Hari iphone"
-    },
-    {
-      "id": "L_1793024176681_ygtw",
-      "time": "2026-10-26 19:46:16",
-      "text": "Added \"SONAK\" with 1 buy-in (1000c). • by Hari iphone"
-    },
-    {
-      "id": "L_1793024155381_0mvz",
-      "time": "2026-10-26 19:45:55",
-      "text": "Buy-in increased for AKSHAY: count = 2. • by Hari iphone"
-    },
-    {
-      "id": "L_1793023115686_cunc",
-      "time": "2026-10-26 19:28:35",
-      "text": "Buy-in increased for SANDEEP: count = 3. • by Hari iphone"
-    },
-    {
-      "id": "L_1793023113875_gwmz",
-      "time": "2026-10-26 19:28:33",
-      "text": "Buy-in increased for RISHI: count = 3. • by Hari iphone"
-    },
-    {
-      "id": "L_1793022752742_drn8",
-      "time": "2026-10-26 19:22:32",
-      "text": "Buy-in increased for SANDEEP: count = 2. • by Hari iphone"
-    },
-    {
-      "id": "L_1793022121874_kn32",
-      "time": "2026-10-26 19:12:01",
-      "text": "Buy-in increased for RISHI: count = 2. • by Hari iphone"
-    },
-    {
-      "id": "L_1793021423318_o96h",
-      "time": "2026-10-26 19:00:23",
-      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Hari iphone"
-    },
-    {
-      "id": "L_1793021393461_18wj",
-      "time": "2026-10-26 18:59:53",
-      "text": "Buy-in increased for HARI: count = 2. • by Hari iphone"
-    },
-    {
-      "id": "L_1793020984249_8rsu",
-      "time": "2026-10-26 18:53:04",
-      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Hari iphone"
-    },
-    {
-      "id": "L_1793020980904_2sj0",
-      "time": "2026-10-26 18:53:00",
-      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Hari iphone"
-    },
-    {
-      "id": "L_1793020976795_8hbb",
-      "time": "2026-10-26 18:52:56",
-      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Hari iphone"
-    },
-    {
-      "id": "L_1793020971651_a2xe",
-      "time": "2026-10-26 18:52:51",
-      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Hari iphone"
-    },
-    {
-      "id": "L_1793020971647_u5lp",
-      "time": "2026-10-26 18:52:51",
-      "text": "Started new session and claimed host. • by Hari iphone"
-    },
-    {
-      "id": "L_1793020955134_psec",
-      "time": "2026-10-26 18:52:35",
-      "text": "Cleared active session dashboard. • by Device-M21K"
-    },
-    {
-      "id": "L_1792769399339_3mb4",
-      "time": "2026-10-23 20:59:59",
-      "text": "Random picker chose RAM. • by Device-M21K"
-    },
-    {
-      "id": "L_1792769399157_1op2",
-      "time": "2026-10-23 20:59:59",
-      "text": "Random picker chose ALOK. • by Device-M21K"
-    },
-    {
-      "id": "L_1792769398973_2fwg",
-      "time": "2026-10-23 20:59:58",
-      "text": "Random picker chose SONAK. • by Device-M21K"
-    },
-    {
-      "id": "L_1792769398794_61gs",
-      "time": "2026-10-23 20:59:58",
-      "text": "Random picker chose RAVI. • by Device-M21K"
     }
   ],
   "knownRoster": [
