@@ -2725,51 +2725,8 @@
       ]
     }
   ],
-  "activePlayers": [
-    {
-      "id": 1796906705357,
-      "name": "HARI",
-      "buyIns": 1,
-      "buyInCoins": 1000,
-      "cashOutCoins": 4500
-    },
-    {
-      "id": 1796906711144,
-      "name": "MOHINI",
-      "buyIns": 2,
-      "buyInCoins": 1000,
-      "cashOutCoins": 3900
-    },
-    {
-      "id": 1796906716169,
-      "name": "KUNAL",
-      "buyIns": 1,
-      "buyInCoins": 1000,
-      "cashOutCoins": 2120
-    },
-    {
-      "id": 1796906718570,
-      "name": "RISHI",
-      "buyIns": 7,
-      "buyInCoins": 1000,
-      "cashOutCoins": 700
-    },
-    {
-      "id": 1796906721353,
-      "name": "RAVI",
-      "buyIns": 5,
-      "buyInCoins": 1000,
-      "cashOutCoins": 2240
-    },
-    {
-      "id": 1796906724094,
-      "name": "SANDEEP",
-      "buyIns": 2,
-      "buyInCoins": 1000,
-      "cashOutCoins": 4540
-    }
-  ],
-  "activeSessionId": "S_mxhjuvgqlp74pq",
+  "activePlayers": [],
+  "activeSessionId": null,
   "activeHost": null,
   "settings": {
     "coinCount": "2",
@@ -2787,6 +2744,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796993445490_ds4l",
+      "time": "2026-12-11 18:20:45",
+      "text": "Cleared active session dashboard. • by Device-R065"
+    },
+    {
+      "id": "L_1796993409095_3k0u",
+      "time": "2026-12-11 18:20:09",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
     {
       "id": "L_1796917211886_ml12",
       "time": "2026-12-10 21:10:11",
@@ -4776,16 +4743,6 @@
       "id": "L_1793038982913_57nb",
       "time": "2026-10-26 23:53:02",
       "text": "Buy-in increased for RAVI: count = 9. • by Hari iphone"
-    },
-    {
-      "id": "L_1793036714776_72ow",
-      "time": "2026-10-26 23:15:14",
-      "text": "Buy-in increased for AKSHAY: count = 6. • by Hari iphone"
-    },
-    {
-      "id": "L_1793036078667_qyh3",
-      "time": "2026-10-26 23:04:38",
-      "text": "Buy-in increased for RAVI: count = 8. • by Hari iphone"
     }
   ],
   "knownRoster": [
