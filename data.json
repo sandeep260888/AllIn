@@ -2771,14 +2771,21 @@
     {
       "id": 1796995182318,
       "name": "AKSHAY",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
       "id": 1796995365341,
       "name": "ABHISHEK",
-      "buyIns": 2,
+      "buyIns": 3,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796996925282,
+      "name": "SANDEEP",
+      "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2787,7 +2794,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-11T13:40:41.533Z"
+    "heartbeatAt": "2026-12-11T13:49:00.826Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2805,6 +2812,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796996925283_6j6s",
+      "time": "2026-12-11 19:18:45",
+      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796996920655_4m76",
+      "time": "2026-12-11 19:18:40",
+      "text": "Buy-in increased for ABHISHEK: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1796996918816_7tbb",
+      "time": "2026-12-11 19:18:38",
+      "text": "Buy-in increased for AKSHAY: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1796996425109_6wgd",
       "time": "2026-12-11 19:10:25",
@@ -4789,21 +4811,6 @@
       "id": "L_1793062983609_71a3",
       "time": "2026-10-27 06:33:03",
       "text": "Set final coins for SONAK: 0 coins. • by Hari iphone"
-    },
-    {
-      "id": "L_1793062979632_nt86",
-      "time": "2026-10-27 06:32:59",
-      "text": "Set final coins for RISHI: 15500 coins. • by Hari iphone"
-    },
-    {
-      "id": "L_1793062969595_e6vq",
-      "time": "2026-10-27 06:32:49",
-      "text": "Set final coins for AKSHAY: 14200 coins. • by Hari iphone"
-    },
-    {
-      "id": "L_1793062952858_xese",
-      "time": "2026-10-27 06:32:32",
-      "text": "Set final coins for RAVI: 1180 coins. • by Hari iphone"
     }
   ],
   "knownRoster": [
