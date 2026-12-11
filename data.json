@@ -2771,7 +2771,7 @@
     {
       "id": 1796995182318,
       "name": "AKSHAY",
-      "buyIns": 7,
+      "buyIns": 8,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2794,7 +2794,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-11T15:08:09.216Z"
+    "heartbeatAt": "2026-12-11T15:10:00.564Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2812,6 +2812,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797001784510_kmgi",
+      "time": "2026-12-11 20:39:44",
+      "text": "Buy-in increased for AKSHAY: count = 8. • by Device-R065"
+    },
     {
       "id": "L_1797001673115_nnsz",
       "time": "2026-12-11 20:37:53",
@@ -4806,11 +4811,6 @@
       "id": "L_1793113761761_biw7",
       "time": "2026-10-27 20:39:21",
       "text": "Random picker chose SONAK. • by Hari iphone"
-    },
-    {
-      "id": "L_1793113761531_layz",
-      "time": "2026-10-27 20:39:21",
-      "text": "Random picker chose SANDEEP. • by Hari iphone"
     }
   ],
   "knownRoster": [
