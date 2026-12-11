@@ -2771,7 +2771,7 @@
     {
       "id": 1796995182318,
       "name": "AKSHAY",
-      "buyIns": 4,
+      "buyIns": 6,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2794,7 +2794,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-11T14:39:31.096Z"
+    "heartbeatAt": "2026-12-11T14:49:20.432Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2812,6 +2812,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797000544119_bxxv",
+      "time": "2026-12-11 20:19:04",
+      "text": "Buy-in increased for AKSHAY: count = 6. • by Device-R065"
+    },
+    {
+      "id": "L_1797000542878_ld75",
+      "time": "2026-12-11 20:19:02",
+      "text": "Buy-in increased for AKSHAY: count = 5. • by Device-R065"
+    },
     {
       "id": "L_1796999955470_0wd9",
       "time": "2026-12-11 20:09:15",
@@ -4801,16 +4811,6 @@
       "id": "L_1793062998654_t0fs",
       "time": "2026-10-27 06:33:18",
       "text": "Settlement: SONAK pays SANDEEP ₹1000.00 • by Hari iphone"
-    },
-    {
-      "id": "L_1793062998652_pl8n",
-      "time": "2026-10-27 06:33:18",
-      "text": "Settlement: HARI pays SANDEEP ₹200.00 • by Hari iphone"
-    },
-    {
-      "id": "L_1793062998649_gift",
-      "time": "2026-10-27 06:33:18",
-      "text": "Settlement: HARI pays AKSHAY ₹1450.00 • by Hari iphone"
     }
   ],
   "knownRoster": [
