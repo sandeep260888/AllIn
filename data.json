@@ -2746,13 +2746,34 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1796993524125,
+      "name": "KUNAL",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796993528215,
+      "name": "MOHINI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1796993532019,
+      "name": "RAVI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_mxizilu2eucv1w",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-11T12:52:01.603Z"
+    "heartbeatAt": "2026-12-11T12:52:27.435Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2770,6 +2791,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796993532019_oq9q",
+      "time": "2026-12-11 18:22:12",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796993528215_5ta3",
+      "time": "2026-12-11 18:22:08",
+      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1796993524125_egzy",
+      "time": "2026-12-11 18:22:04",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1796993505742_8iwv",
       "time": "2026-12-11 18:21:45",
@@ -4754,21 +4790,6 @@
       "id": "L_1793043097031_pw93",
       "time": "2026-10-27 01:01:37",
       "text": "Buy-in increased for AKSHAY: count = 8. • by Hari iphone"
-    },
-    {
-      "id": "L_1793042792178_t3sk",
-      "time": "2026-10-27 00:56:32",
-      "text": "Buy-in increased for AKSHAY: count = 7. • by Hari iphone"
-    },
-    {
-      "id": "L_1793042421711_yi9u",
-      "time": "2026-10-27 00:50:21",
-      "text": "Buy-in increased for RAVI: count = 10. • by Hari iphone"
-    },
-    {
-      "id": "L_1793042307730_oe02",
-      "time": "2026-10-27 00:48:27",
-      "text": "Buy-in increased for SONAK: count = 2. • by Hari iphone"
     }
   ],
   "knownRoster": [
