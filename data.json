@@ -2750,7 +2750,7 @@
     {
       "id": 1796993524125,
       "name": "KUNAL",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2794,7 +2794,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-11T13:52:22.618Z"
+    "heartbeatAt": "2026-12-11T13:54:08.531Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2812,6 +2812,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796997233003_lcb8",
+      "time": "2026-12-11 19:23:53",
+      "text": "Buy-in increased for KUNAL: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1796997126507_hz3b",
       "time": "2026-12-11 19:22:06",
@@ -4806,11 +4811,6 @@
       "id": "L_1793062998637_a1qx",
       "time": "2026-10-27 06:33:18",
       "text": "Settlement calculated (5 transfers). • by Hari iphone"
-    },
-    {
-      "id": "L_1793062994560_ynxt",
-      "time": "2026-10-27 06:33:14",
-      "text": "Set final coins for SANDEEP: 8400 coins. • by Hari iphone"
     }
   ],
   "knownRoster": [
