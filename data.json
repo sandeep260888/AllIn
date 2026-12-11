@@ -2729,7 +2729,7 @@
     {
       "id": 1796993473037,
       "name": "ALOK",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2794,7 +2794,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-11T14:18:16.887Z"
+    "heartbeatAt": "2026-12-11T14:31:35.635Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2812,6 +2812,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796999480074_5xvh",
+      "time": "2026-12-11 20:01:20",
+      "text": "Buy-in increased for ALOK: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1796998681207_918u",
       "time": "2026-12-11 19:48:01",
@@ -4806,11 +4811,6 @@
       "id": "L_1793062998647_r0hu",
       "time": "2026-10-27 06:33:18",
       "text": "Settlement: RAVI pays AKSHAY ₹650.00 • by Hari iphone"
-    },
-    {
-      "id": "L_1793062998644_k6t7",
-      "time": "2026-10-27 06:33:18",
-      "text": "Settlement: RAVI pays RISHI ₹3750.00 • by Hari iphone"
     }
   ],
   "knownRoster": [
