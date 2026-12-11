@@ -2764,7 +2764,7 @@
     {
       "id": 1796993532019,
       "name": "RAVI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2787,7 +2787,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-11T13:36:04.394Z"
+    "heartbeatAt": "2026-12-11T13:36:20.369Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2805,6 +2805,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796996164813_t5uj",
+      "time": "2026-12-11 19:06:04",
+      "text": "Buy-in increased for RAVI: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1796995704541_nxsz",
       "time": "2026-12-11 18:58:24",
@@ -4799,11 +4804,6 @@
       "id": "L_1793057322867_mdxk",
       "time": "2026-10-27 04:58:42",
       "text": "Buy-in increased for HARI: count = 6. • by Hari iphone"
-    },
-    {
-      "id": "L_1793056898463_jqn2",
-      "time": "2026-10-27 04:51:38",
-      "text": "Buy-in increased for HARI: count = 5. • by Hari iphone"
     }
   ],
   "knownRoster": [
