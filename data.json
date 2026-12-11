@@ -2764,7 +2764,7 @@
     {
       "id": 1796993532019,
       "name": "RAVI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2778,7 +2778,7 @@
     {
       "id": 1796995365341,
       "name": "ABHISHEK",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2787,7 +2787,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-11T13:36:20.369Z"
+    "heartbeatAt": "2026-12-11T13:37:38.724Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2805,6 +2805,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796996243171_3ltk",
+      "time": "2026-12-11 19:07:23",
+      "text": "Buy-in increased for RAVI: count = 4. • by Device-R065"
+    },
+    {
+      "id": "L_1796996234338_mvjy",
+      "time": "2026-12-11 19:07:14",
+      "text": "Buy-in increased for ABHISHEK: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1796996164813_t5uj",
       "time": "2026-12-11 19:06:04",
@@ -4794,16 +4804,6 @@
       "id": "L_1793062924046_kh5b",
       "time": "2026-10-27 06:32:04",
       "text": "Set final coins for HARI: 2700 coins. • by Hari iphone"
-    },
-    {
-      "id": "L_1793060639659_932s",
-      "time": "2026-10-27 05:53:59",
-      "text": "Buy-in increased for RISHI: count = 8. • by Hari iphone"
-    },
-    {
-      "id": "L_1793057322867_mdxk",
-      "time": "2026-10-27 04:58:42",
-      "text": "Buy-in increased for HARI: count = 6. • by Hari iphone"
     }
   ],
   "knownRoster": [
