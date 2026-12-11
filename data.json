@@ -2791,11 +2791,7 @@
     }
   ],
   "activeSessionId": "S_mxizilu2eucv1w",
-  "activeHost": {
-    "deviceId": "dev_19asr065",
-    "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-11T15:37:02.471Z"
-  },
+  "activeHost": null,
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -2812,6 +2808,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797003479249_noeu",
+      "time": "2026-12-11 21:07:59",
+      "text": "Stopped hosting. • by Device-R065"
+    },
     {
       "id": "L_1797003406893_10tl",
       "time": "2026-12-11 21:06:46",
@@ -4806,11 +4807,6 @@
       "id": "L_1793113792414_10zb",
       "time": "2026-10-27 20:39:52",
       "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Hari iphone"
-    },
-    {
-      "id": "L_1793113789601_x31e",
-      "time": "2026-10-27 20:39:49",
-      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Hari iphone"
     }
   ],
   "knownRoster": [
