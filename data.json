@@ -2764,7 +2764,7 @@
     {
       "id": 1796993532019,
       "name": "RAVI",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2778,7 +2778,7 @@
     {
       "id": 1796995365341,
       "name": "ABHISHEK",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2794,7 +2794,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-11T13:49:00.826Z"
+    "heartbeatAt": "2026-12-11T13:52:22.618Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2812,6 +2812,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1796997126507_hz3b",
+      "time": "2026-12-11 19:22:06",
+      "text": "Buy-in increased for RAVI: count = 5. • by Device-R065"
+    },
+    {
+      "id": "L_1796997125408_4hfa",
+      "time": "2026-12-11 19:22:05",
+      "text": "Buy-in increased for ABHISHEK: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1796996925283_6j6s",
       "time": "2026-12-11 19:18:45",
@@ -4801,16 +4811,6 @@
       "id": "L_1793062994560_ynxt",
       "time": "2026-10-27 06:33:14",
       "text": "Set final coins for SANDEEP: 8400 coins. • by Hari iphone"
-    },
-    {
-      "id": "L_1793062989483_wjqa",
-      "time": "2026-10-27 06:33:09",
-      "text": "Set final coins for RAVI: 1200 coins. • by Hari iphone"
-    },
-    {
-      "id": "L_1793062983609_71a3",
-      "time": "2026-10-27 06:33:03",
-      "text": "Set final coins for SONAK: 0 coins. • by Hari iphone"
     }
   ],
   "knownRoster": [
