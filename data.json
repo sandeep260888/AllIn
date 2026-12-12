@@ -1,6 +1,66 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_mxizilu2eucv1w",
+      "date": "2026-12-12T03:48:26.483Z",
+      "entries": [
+        {
+          "name": "ALOK",
+          "investedCoins": 5000,
+          "finalCoins": 0,
+          "netVal": -2500
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 7000,
+          "finalCoins": 0,
+          "netVal": -3500
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 3000,
+          "finalCoins": 5000,
+          "netVal": 1000
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 2000,
+          "finalCoins": 3500,
+          "netVal": 750
+        },
+        {
+          "name": "MOHINI",
+          "investedCoins": 2000,
+          "finalCoins": 1360,
+          "netVal": -320
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 7000,
+          "finalCoins": 3080,
+          "netVal": -1960
+        },
+        {
+          "name": "AKSHAY",
+          "investedCoins": 8000,
+          "finalCoins": 10700,
+          "netVal": 1350
+        },
+        {
+          "name": "ABHISHEK",
+          "investedCoins": 4000,
+          "finalCoins": 1900,
+          "netVal": -1050
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 1000,
+          "finalCoins": 13460,
+          "netVal": 6230
+        }
+      ]
+    },
+    {
       "sessionId": "S_mxjbahzd6mj97f",
       "date": "2026-12-12T02:06:09.690Z",
       "entries": [
@@ -2763,42 +2823,70 @@
   ],
   "activePlayers": [
     {
-      "id": 1797013250191,
-      "name": "ABHISHEK",
-      "buyIns": 11,
-      "buyInCoins": 1000,
-      "cashOutCoins": 1330
-    },
-    {
-      "id": 1797013260465,
-      "name": "SANDEEP",
-      "buyIns": 3,
+      "id": 1796993473037,
+      "name": "ALOK",
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
-      "id": 1797013267586,
-      "name": "RAVI",
-      "buyIns": 15,
-      "buyInCoins": 1000,
-      "cashOutCoins": 2760
-    },
-    {
-      "id": 1797013271787,
+      "id": 1796993495276,
       "name": "RISHI",
-      "buyIns": 1,
+      "buyIns": 7,
       "buyInCoins": 1000,
-      "cashOutCoins": 17910
+      "cashOutCoins": 0
     },
     {
-      "id": 1797015954346,
+      "id": 1796993505742,
       "name": "HARI",
+      "buyIns": 3,
+      "buyInCoins": 1000,
+      "cashOutCoins": 5000
+    },
+    {
+      "id": 1796993524125,
+      "name": "KUNAL",
+      "buyIns": 2,
+      "buyInCoins": 1000,
+      "cashOutCoins": 3500
+    },
+    {
+      "id": 1796993528215,
+      "name": "MOHINI",
+      "buyIns": 2,
+      "buyInCoins": 1000,
+      "cashOutCoins": 1360
+    },
+    {
+      "id": 1796993532019,
+      "name": "RAVI",
+      "buyIns": 7,
+      "buyInCoins": 1000,
+      "cashOutCoins": 3080
+    },
+    {
+      "id": 1796995182318,
+      "name": "AKSHAY",
+      "buyIns": 8,
+      "buyInCoins": 1000,
+      "cashOutCoins": 10700
+    },
+    {
+      "id": 1796995365341,
+      "name": "ABHISHEK",
+      "buyIns": 4,
+      "buyInCoins": 1000,
+      "cashOutCoins": 1900
+    },
+    {
+      "id": 1796996925282,
+      "name": "SANDEEP",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 9000
+      "cashOutCoins": 13460
     }
   ],
-  "activeSessionId": "S_mxjbahzd6mj97f",
+  "activeSessionId": "S_mxizilu2eucv1w",
   "activeHost": null,
   "settings": {
     "coinCount": "2",
@@ -2816,6 +2904,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797047306483_5ivp",
+      "time": "2026-12-12 09:18:26",
+      "text": "Updated existing session in database. • by Device-Z3O6"
+    },
     {
       "id": "L_1797041169691_7vyi",
       "time": "2026-12-12 07:36:09",
@@ -3040,6 +3133,101 @@
       "id": "L_1797013214741_xux0",
       "time": "2026-12-11 23:50:14",
       "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
+    },
+    {
+      "id": "L_1797012369726_j0hb",
+      "time": "2026-12-11 23:36:09",
+      "text": "Saved session to database. • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007414133_ktfi",
+      "time": "2026-12-11 22:13:34",
+      "text": "Settlement: MOHINI pays KUNAL ₹320.00 • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007414132_yv7h",
+      "time": "2026-12-11 22:13:34",
+      "text": "Settlement: ABHISHEK pays KUNAL ₹430.00 • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007414130_2sob",
+      "time": "2026-12-11 22:13:34",
+      "text": "Settlement: ABHISHEK pays HARI ₹620.00 • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007414129_jpsf",
+      "time": "2026-12-11 22:13:34",
+      "text": "Settlement: RAVI pays HARI ₹380.00 • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007414128_srme",
+      "time": "2026-12-11 22:13:34",
+      "text": "Settlement: RAVI pays AKSHAY ₹1350.00 • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007414127_0maj",
+      "time": "2026-12-11 22:13:34",
+      "text": "Settlement: RAVI pays SANDEEP ₹230.00 • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007414126_3djv",
+      "time": "2026-12-11 22:13:34",
+      "text": "Settlement: ALOK pays SANDEEP ₹2500.00 • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007414124_6q13",
+      "time": "2026-12-11 22:13:34",
+      "text": "Settlement: RISHI pays SANDEEP ₹3500.00 • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007414121_rk3h",
+      "time": "2026-12-11 22:13:34",
+      "text": "Settlement calculated (8 transfers). • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007408872_sgfs",
+      "time": "2026-12-11 22:13:28",
+      "text": "Set final coins for SANDEEP: 13460 coins. • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007343603_wg62",
+      "time": "2026-12-11 22:12:23",
+      "text": "Set final coins for ABHISHEK: 1900 coins. • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007314069_1o7n",
+      "time": "2026-12-11 22:11:54",
+      "text": "Set final coins for RAVI: 3080 coins. • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797007286137_4kr0",
+      "time": "2026-12-11 22:11:26",
+      "text": "Set final coins for KUNAL: 3500 coins. • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797006705706_n0gj",
+      "time": "2026-12-11 22:01:45",
+      "text": "Buy-in increased for RISHI: count = 7. • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797004947926_roa5",
+      "time": "2026-12-11 21:32:27",
+      "text": "Buy-in increased for RAVI: count = 7. • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797004813194_wfso",
+      "time": "2026-12-11 21:30:13",
+      "text": "Buy-in increased for RISHI: count = 6. • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797004584947_svr3",
+      "time": "2026-12-11 21:26:24",
+      "text": "Set final coins for AKSHAY: 10700 coins. • by Device-Z3O6"
+    },
+    {
+      "id": "L_1797004573796_6moa",
+      "time": "2026-12-11 21:26:13",
+      "text": "Set final coins for AKSHAY: 1700 coins. • by Device-Z3O6"
     },
     {
       "id": "L_1797003479249_noeu",
@@ -4715,106 +4903,6 @@
       "id": "L_1793457072180_3gck",
       "time": "2026-10-31 20:01:12",
       "text": "Updated existing session in database. • by sandeep mac"
-    },
-    {
-      "id": "L_1793457066060_ymhl",
-      "time": "2026-10-31 20:01:06",
-      "text": "Auto-push failed: Resource not accessible by personal access token • by sandeep mac"
-    },
-    {
-      "id": "L_1793457054742_bqep",
-      "time": "2026-10-31 20:00:54",
-      "text": "Auto-push failed: Resource not accessible by personal access token • by sandeep mac"
-    },
-    {
-      "id": "L_1793457054722_ak7c",
-      "time": "2026-10-31 20:00:54",
-      "text": "Updated existing session in database. • by sandeep mac"
-    },
-    {
-      "id": "L_1793456993604_0l6q",
-      "time": "2026-10-31 19:59:53",
-      "text": "Updated existing session in database. • by sandeep mac"
-    },
-    {
-      "id": "L_1793456643639_xdr7",
-      "time": "2026-10-31 19:54:03",
-      "text": "Updated existing session in database. • by sandeep mac"
-    },
-    {
-      "id": "L_1793439272382_3jwt",
-      "time": "2026-10-31 15:04:32",
-      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
-    },
-    {
-      "id": "L_1793425440486_8xhj",
-      "time": "2026-10-31 11:14:00",
-      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
-    },
-    {
-      "id": "L_1793379307043_xpt2",
-      "time": "2026-10-30 22:25:07",
-      "text": "Saved session to database. • by sandeep mac"
-    },
-    {
-      "id": "L_1793379254073_wdwo",
-      "time": "2026-10-30 22:24:14",
-      "text": "Settlement: RAM pays AKSHAY ₹500.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793379254071_bvc1",
-      "time": "2026-10-30 22:24:14",
-      "text": "Settlement: HARI pays AKSHAY ₹885.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793379254068_vv2o",
-      "time": "2026-10-30 22:24:14",
-      "text": "Settlement: RAVI pays AKSHAY ₹1140.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793379254066_uux0",
-      "time": "2026-10-30 22:24:14",
-      "text": "Settlement: SHUBHAM pays SANDEEP ₹1500.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793379254064_08cj",
-      "time": "2026-10-30 22:24:14",
-      "text": "Settlement: SONAK pays SANDEEP ₹1500.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793379254059_9f0l",
-      "time": "2026-10-30 22:24:14",
-      "text": "Settlement calculated (5 transfers). • by sandeep mac"
-    },
-    {
-      "id": "L_1793379251647_wy97",
-      "time": "2026-10-30 22:24:11",
-      "text": "Set final coins for AKSHAY: 8050 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793379227196_93uu",
-      "time": "2026-10-30 22:23:47",
-      "text": "Set final coins for SANDEEP: 7000 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793379215996_hjup",
-      "time": "2026-10-30 22:23:35",
-      "text": "Set final coins for AKSHAY: 8110 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793379151765_j1qm",
-      "time": "2026-10-30 22:22:31",
-      "text": "Set final coins for AKSHAY: 8350 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793379120247_1faf",
-      "time": "2026-10-30 22:22:00",
-      "text": "Set final coins for AKSHAY: 8000 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793379056228_wmv2",
-      "time": "2026-10-30 22:20:56",
-      "text": "Settlement: RAM pays AKSHAY ₹500.00 • by sandeep mac"
     }
   ],
   "knownRoster": [
