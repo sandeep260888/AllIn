@@ -1,6 +1,42 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_mxjbahzd6mj97f",
+      "date": "2026-12-12T02:06:09.690Z",
+      "entries": [
+        {
+          "name": "ABHISHEK",
+          "investedCoins": 11000,
+          "finalCoins": 1330,
+          "netVal": -4835
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 3000,
+          "finalCoins": 0,
+          "netVal": -1500
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 15000,
+          "finalCoins": 2760,
+          "netVal": -6120
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 1000,
+          "finalCoins": 17910,
+          "netVal": 8455
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 1000,
+          "finalCoins": 9000,
+          "netVal": 4000
+        }
+      ]
+    },
+    {
       "sessionId": "S_mxhjuvgqlp74pq",
       "date": "2026-12-10T15:39:56.310Z",
       "entries": [
@@ -2781,6 +2817,16 @@
   },
   "logs": [
     {
+      "id": "L_1797041169691_7vyi",
+      "time": "2026-12-12 07:36:09",
+      "text": "Saved session to database. • by Rishi phone"
+    },
+    {
+      "id": "L_1797041121240_7e3n",
+      "time": "2026-12-12 07:35:21",
+      "text": "Pushed live state to GitHub repo. • by Rishi phone"
+    },
+    {
       "id": "L_1797040824140_l7rs",
       "time": "2026-12-12 07:30:24",
       "text": "Settlement: SANDEEP pays HARI ₹1500.00 • by Rishi phone"
@@ -4769,16 +4815,6 @@
       "id": "L_1793379056228_wmv2",
       "time": "2026-10-30 22:20:56",
       "text": "Settlement: RAM pays AKSHAY ₹500.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793379056224_c5bv",
-      "time": "2026-10-30 22:20:56",
-      "text": "Settlement: HARI pays AKSHAY ₹885.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793379056220_7s7q",
-      "time": "2026-10-30 22:20:56",
-      "text": "Settlement: RAVI pays AKSHAY ₹1040.00 • by sandeep mac"
     }
   ],
   "knownRoster": [
