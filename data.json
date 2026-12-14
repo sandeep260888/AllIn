@@ -2863,13 +2863,20 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1797256033114,
+      "name": "GAGAN",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_mxnao5b8ujpn3r",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T13:29:11.582Z"
+    "heartbeatAt": "2026-12-14T13:47:28.784Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2887,6 +2894,31 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797256039588_a6e2",
+      "time": "2026-12-14 19:17:19",
+      "text": "Random picker chose RISHI. • by Device-R065"
+    },
+    {
+      "id": "L_1797256039397_wfr9",
+      "time": "2026-12-14 19:17:19",
+      "text": "Random picker chose HARI. • by Device-R065"
+    },
+    {
+      "id": "L_1797256039189_l619",
+      "time": "2026-12-14 19:17:19",
+      "text": "Random picker chose GAGAN. • by Device-R065"
+    },
+    {
+      "id": "L_1797256039005_1gc3",
+      "time": "2026-12-14 19:17:19",
+      "text": "Random picker chose SANDEEP. • by Device-R065"
+    },
+    {
+      "id": "L_1797256033114_d2ly",
+      "time": "2026-12-14 19:17:13",
+      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1797254940941_ixk5",
       "time": "2026-12-14 18:59:00",
@@ -4861,31 +4893,6 @@
       "id": "L_1793623683230_zget",
       "time": "2026-11-02 18:18:03",
       "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by sandeep mac"
-    },
-    {
-      "id": "L_1793623683227_wyla",
-      "time": "2026-11-02 18:18:03",
-      "text": "Started new session and claimed host. • by sandeep mac"
-    },
-    {
-      "id": "L_1793623678061_xvhc",
-      "time": "2026-11-02 18:17:58",
-      "text": "Cleared active session dashboard. • by sandeep mac"
-    },
-    {
-      "id": "L_1793605981267_7oqs",
-      "time": "2026-11-02 13:23:01",
-      "text": "Random picker chose RAM. • by Rishi phone"
-    },
-    {
-      "id": "L_1793605981004_j87t",
-      "time": "2026-11-02 13:23:01",
-      "text": "Random picker chose SHUBHAM. • by Rishi phone"
-    },
-    {
-      "id": "L_1793605980727_s1h6",
-      "time": "2026-11-02 13:23:00",
-      "text": "Random picker chose AKSHAY. • by Rishi phone"
     }
   ],
   "knownRoster": [
