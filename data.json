@@ -2825,7 +2825,7 @@
     {
       "id": 1797254072038,
       "name": "HARI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2876,7 +2876,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T14:35:31.558Z"
+    "heartbeatAt": "2026-12-14T14:40:53.902Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2894,6 +2894,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797259237969_t7a0",
+      "time": "2026-12-14 20:10:37",
+      "text": "Buy-in increased for HARI: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1797258915864_0oc4",
       "time": "2026-12-14 20:05:15",
@@ -4888,11 +4893,6 @@
       "id": "L_1793625795701_o97c",
       "time": "2026-11-02 18:53:15",
       "text": "Buy-in increased for RAVI: count = 2. • by sandeep mac"
-    },
-    {
-      "id": "L_1793624764323_yp8u",
-      "time": "2026-11-02 18:36:04",
-      "text": "Buy-in increased for RAM: count = 2. • by sandeep mac"
     }
   ],
   "knownRoster": [
