@@ -2827,7 +2827,7 @@
       "name": "HARI",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 6000
+      "cashOutCoins": 5990
     },
     {
       "id": 1797254078977,
@@ -2876,7 +2876,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T16:16:39.276Z"
+    "heartbeatAt": "2026-12-14T16:16:55.366Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2894,6 +2894,51 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797265012275_4nby",
+      "time": "2026-12-14 21:46:52",
+      "text": "Settlement: RAVI pays HARI ₹370.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797265012274_xpm4",
+      "time": "2026-12-14 21:46:52",
+      "text": "Settlement: RISHI pays HARI ₹125.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797265012272_bxms",
+      "time": "2026-12-14 21:46:52",
+      "text": "Settlement: RISHI pays GAGAN ₹750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797265012271_dtcb",
+      "time": "2026-12-14 21:46:52",
+      "text": "Settlement: AKSHAY pays GAGAN ₹250.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797265012269_yqp6",
+      "time": "2026-12-14 21:46:52",
+      "text": "Settlement: AKSHAY pays KUNAL ₹1500.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797265012266_5639",
+      "time": "2026-12-14 21:46:52",
+      "text": "Settlement calculated (5 transfers). • by Device-R065"
+    },
+    {
+      "id": "L_1797265009066_rwny",
+      "time": "2026-12-14 21:46:49",
+      "text": "Set final coins for HARI: 5990 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797265001610_w3o2",
+      "time": "2026-12-14 21:46:41",
+      "text": "Set final coins for HARI: 60 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797264999753_wl13",
+      "time": "2026-12-14 21:46:39",
+      "text": "Set final coins for SANDEEP: 2000 coins. • by Device-R065"
+    },
     {
       "id": "L_1797264983670_xd9d",
       "time": "2026-12-14 21:46:23",
@@ -4848,51 +4893,6 @@
       "id": "L_1793633498688_8imw",
       "time": "2026-11-02 21:01:38",
       "text": "Saved session to database. • by sandeep mac"
-    },
-    {
-      "id": "L_1793633416445_fwoq",
-      "time": "2026-11-02 21:00:16",
-      "text": "Settlement: SONAK pays RAM ₹1615.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793633416444_14be",
-      "time": "2026-11-02 21:00:16",
-      "text": "Settlement: SONAK pays SANDEEP ₹1385.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793633416442_imny",
-      "time": "2026-11-02 21:00:16",
-      "text": "Settlement: RAVI pays SANDEEP ₹425.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793633416441_pt5e",
-      "time": "2026-11-02 21:00:16",
-      "text": "Settlement: RAVI pays AKSHAY ₹2575.00 • by sandeep mac"
-    },
-    {
-      "id": "L_1793633416439_ids4",
-      "time": "2026-11-02 21:00:16",
-      "text": "Settlement calculated (4 transfers). • by sandeep mac"
-    },
-    {
-      "id": "L_1793633410771_m1xx",
-      "time": "2026-11-02 21:00:10",
-      "text": "Set final coins for SONAK: 0 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793633400671_bm09",
-      "time": "2026-11-02 21:00:00",
-      "text": "Set final coins for RAM: 5230 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793633376638_6z7x",
-      "time": "2026-11-02 20:59:36",
-      "text": "Set final coins for SANDEEP: 4620 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793633367038_jpyy",
-      "time": "2026-11-02 20:59:27",
-      "text": "Set final coins for AKSHAY: 6150 coins. • by sandeep mac"
     }
   ],
   "knownRoster": [
