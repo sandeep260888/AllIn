@@ -2867,7 +2867,7 @@
     {
       "id": 1797256033114,
       "name": "GAGAN",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2876,7 +2876,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T14:50:58.792Z"
+    "heartbeatAt": "2026-12-14T14:56:43.278Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2894,6 +2894,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797260187747_ahh4",
+      "time": "2026-12-14 20:26:27",
+      "text": "Buy-in increased for GAGAN: count = 5. • by Device-R065"
+    },
     {
       "id": "L_1797259842601_ib5n",
       "time": "2026-12-14 20:20:42",
@@ -4888,11 +4893,6 @@
       "id": "L_1793627185529_0rlg",
       "time": "2026-11-02 19:16:25",
       "text": "Buy-in increased for SONAK: count = 3. • by sandeep mac"
-    },
-    {
-      "id": "L_1793626778215_kvjr",
-      "time": "2026-11-02 19:09:38",
-      "text": "Buy-in increased for SONAK: count = 2. • by sandeep mac"
     }
   ],
   "knownRoster": [
