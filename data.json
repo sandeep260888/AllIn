@@ -2827,14 +2827,14 @@
       "name": "HARI",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 6000
     },
     {
       "id": 1797254078977,
       "name": "RISHI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 1250
     },
     {
       "id": 1797254082160,
@@ -2848,35 +2848,35 @@
       "name": "KUNAL",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 4000
     },
     {
       "id": 1797254090311,
       "name": "RAVI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2260
     },
     {
       "id": 1797254094469,
       "name": "SANDEEP",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2000
     },
     {
       "id": 1797256033114,
       "name": "GAGAN",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 7000
     }
   ],
   "activeSessionId": "S_mxnao5b8ujpn3r",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T16:15:59.723Z"
+    "heartbeatAt": "2026-12-14T16:16:39.276Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2894,6 +2894,31 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797264983670_xd9d",
+      "time": "2026-12-14 21:46:23",
+      "text": "Set final coins for GAGAN: 7000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797264980487_4wrj",
+      "time": "2026-12-14 21:46:20",
+      "text": "Set final coins for RAVI: 2260 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797264975595_l12x",
+      "time": "2026-12-14 21:46:15",
+      "text": "Set final coins for HARI: 6000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797264973033_clh6",
+      "time": "2026-12-14 21:46:13",
+      "text": "Set final coins for KUNAL: 4000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797264968895_jsv2",
+      "time": "2026-12-14 21:46:08",
+      "text": "Set final coins for RISHI: 1250 coins. • by Device-R065"
+    },
     {
       "id": "L_1797264943887_nhdp",
       "time": "2026-12-14 21:45:43",
@@ -4868,31 +4893,6 @@
       "id": "L_1793633367038_jpyy",
       "time": "2026-11-02 20:59:27",
       "text": "Set final coins for AKSHAY: 6150 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793633352688_obow",
-      "time": "2026-11-02 20:59:12",
-      "text": "Switched entry mode to ₹ Value. • by sandeep mac"
-    },
-    {
-      "id": "L_1793633195256_zeyy",
-      "time": "2026-11-02 20:56:35",
-      "text": "Set final coins for SANDEEP: 4920 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793630556710_lbcd",
-      "time": "2026-11-02 20:12:36",
-      "text": "Set final coins for SONAK: 15 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793630539199_9ora",
-      "time": "2026-11-02 20:12:19",
-      "text": "Set final coins for AKSHAY: 6550 coins. • by sandeep mac"
-    },
-    {
-      "id": "L_1793629900085_erih",
-      "time": "2026-11-02 20:01:40",
-      "text": "Buy-in increased for SONAK: count = 6. • by sandeep mac"
     }
   ],
   "knownRoster": [
