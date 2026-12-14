@@ -2823,71 +2823,54 @@
   ],
   "activePlayers": [
     {
-      "id": 1796993473037,
-      "name": "ALOK",
-      "buyIns": 5,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    },
-    {
-      "id": 1796993495276,
-      "name": "RISHI",
-      "buyIns": 7,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    },
-    {
-      "id": 1796993505742,
+      "id": 1797254072038,
       "name": "HARI",
-      "buyIns": 3,
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 5000
+      "cashOutCoins": 0
     },
     {
-      "id": 1796993524125,
-      "name": "KUNAL",
-      "buyIns": 2,
+      "id": 1797254078977,
+      "name": "RISHI",
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 3500
+      "cashOutCoins": 0
     },
     {
-      "id": 1796993528215,
-      "name": "MOHINI",
-      "buyIns": 2,
-      "buyInCoins": 1000,
-      "cashOutCoins": 1360
-    },
-    {
-      "id": 1796993532019,
-      "name": "RAVI",
-      "buyIns": 7,
-      "buyInCoins": 1000,
-      "cashOutCoins": 3080
-    },
-    {
-      "id": 1796995182318,
+      "id": 1797254082160,
       "name": "AKSHAY",
-      "buyIns": 8,
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 10700
+      "cashOutCoins": 0
     },
     {
-      "id": 1796995365341,
-      "name": "ABHISHEK",
-      "buyIns": 4,
+      "id": 1797254085617,
+      "name": "KUNAL",
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 1900
+      "cashOutCoins": 0
     },
     {
-      "id": 1796996925282,
+      "id": 1797254090311,
+      "name": "RAVI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1797254094469,
       "name": "SANDEEP",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 13460
+      "cashOutCoins": 0
     }
   ],
-  "activeSessionId": "S_mxizilu2eucv1w",
-  "activeHost": null,
+  "activeSessionId": "S_mxnao5b8ujpn3r",
+  "activeHost": {
+    "deviceId": "dev_19asr065",
+    "deviceName": "Device-R065",
+    "heartbeatAt": "2026-12-14T13:15:11.633Z"
+  },
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -2904,6 +2887,81 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797254094469_p4nc",
+      "time": "2026-12-14 18:44:54",
+      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797254090311_n6w2",
+      "time": "2026-12-14 18:44:50",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797254085617_k2ug",
+      "time": "2026-12-14 18:44:45",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797254082161_1j0n",
+      "time": "2026-12-14 18:44:42",
+      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797254078977_ht50",
+      "time": "2026-12-14 18:44:38",
+      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797254072038_ce3c",
+      "time": "2026-12-14 18:44:32",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797254072036_22qd",
+      "time": "2026-12-14 18:44:32",
+      "text": "Started new session and claimed host. • by Device-R065"
+    },
+    {
+      "id": "L_1797254066954_z75q",
+      "time": "2026-12-14 18:44:26",
+      "text": "Cleared active session dashboard. • by Device-R065"
+    },
+    {
+      "id": "L_1797254055684_r4gd",
+      "time": "2026-12-14 18:44:15",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
+    {
+      "id": "L_1797073918982_56xm",
+      "time": "2026-12-12 16:41:58",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
+    {
+      "id": "L_1797073901485_ju6c",
+      "time": "2026-12-12 16:41:41",
+      "text": "Random picker chose AKSHAY. • by Device-R065"
+    },
+    {
+      "id": "L_1797073901278_4qy7",
+      "time": "2026-12-12 16:41:41",
+      "text": "Random picker chose RAVI. • by Device-R065"
+    },
+    {
+      "id": "L_1797073901035_kyn2",
+      "time": "2026-12-12 16:41:41",
+      "text": "Random picker chose HARI. • by Device-R065"
+    },
+    {
+      "id": "L_1797073900777_s567",
+      "time": "2026-12-12 16:41:40",
+      "text": "Random picker chose ABHISHEK. • by Device-R065"
+    },
+    {
+      "id": "L_1797073888292_rv5i",
+      "time": "2026-12-12 16:41:28",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
     {
       "id": "L_1797047306483_5ivp",
       "time": "2026-12-12 09:18:26",
@@ -4828,81 +4886,6 @@
       "id": "L_1793464431088_s9jz",
       "time": "2026-10-31 22:03:51",
       "text": "Random picker chose AKSHAY. • by Rishi phone"
-    },
-    {
-      "id": "L_1793464430696_apvw",
-      "time": "2026-10-31 22:03:50",
-      "text": "Random picker chose RAM. • by Rishi phone"
-    },
-    {
-      "id": "L_1793464430246_t841",
-      "time": "2026-10-31 22:03:50",
-      "text": "Random picker chose SHUBHAM. • by Rishi phone"
-    },
-    {
-      "id": "L_1793464429739_0tte",
-      "time": "2026-10-31 22:03:49",
-      "text": "Random picker chose SONAK. • by Rishi phone"
-    },
-    {
-      "id": "L_1793459111358_d89c",
-      "time": "2026-10-31 20:35:11",
-      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
-    },
-    {
-      "id": "L_1793457124476_oqkd",
-      "time": "2026-10-31 20:02:04",
-      "text": "Pushed live state to GitHub repo. • by sandeep mac"
-    },
-    {
-      "id": "L_1793457121977_6sbc",
-      "time": "2026-10-31 20:02:01",
-      "text": "Updated existing session in database. • by sandeep mac"
-    },
-    {
-      "id": "L_1793457103510_goul",
-      "time": "2026-10-31 20:01:43",
-      "text": "Auto-push failed: Resource not accessible by personal access token • by sandeep mac"
-    },
-    {
-      "id": "L_1793457101351_abmo",
-      "time": "2026-10-31 20:01:41",
-      "text": "Auto-push failed: Resource not accessible by personal access token • by sandeep mac"
-    },
-    {
-      "id": "L_1793457099544_t2pz",
-      "time": "2026-10-31 20:01:39",
-      "text": "Auto-push failed: Resource not accessible by personal access token • by sandeep mac"
-    },
-    {
-      "id": "L_1793457091556_rwzt",
-      "time": "2026-10-31 20:01:31",
-      "text": "Auto-push failed: Resource not accessible by personal access token • by sandeep mac"
-    },
-    {
-      "id": "L_1793457089864_nvl6",
-      "time": "2026-10-31 20:01:29",
-      "text": "Auto-push failed: Resource not accessible by personal access token • by sandeep mac"
-    },
-    {
-      "id": "L_1793457088384_wp6n",
-      "time": "2026-10-31 20:01:28",
-      "text": "Auto-push failed: Resource not accessible by personal access token • by sandeep mac"
-    },
-    {
-      "id": "L_1793457077979_ka2p",
-      "time": "2026-10-31 20:01:17",
-      "text": "Auto-push failed: Resource not accessible by personal access token • by sandeep mac"
-    },
-    {
-      "id": "L_1793457076744_ljox",
-      "time": "2026-10-31 20:01:16",
-      "text": "Auto-push failed: Resource not accessible by personal access token • by sandeep mac"
-    },
-    {
-      "id": "L_1793457072180_3gck",
-      "time": "2026-10-31 20:01:12",
-      "text": "Updated existing session in database. • by sandeep mac"
     }
   ],
   "knownRoster": [
