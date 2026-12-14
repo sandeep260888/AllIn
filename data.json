@@ -2839,7 +2839,7 @@
     {
       "id": 1797254082160,
       "name": "AKSHAY",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2876,7 +2876,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T14:02:52.009Z"
+    "heartbeatAt": "2026-12-14T14:10:32.699Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2894,6 +2894,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797257417125_k8f2",
+      "time": "2026-12-14 19:40:17",
+      "text": "Buy-in increased for AKSHAY: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1797256956126_v5kd",
       "time": "2026-12-14 19:32:36",
@@ -4888,11 +4893,6 @@
       "id": "L_1793624056493_i21p",
       "time": "2026-11-02 18:24:16",
       "text": "Added \"RAM\" with 1 buy-in (1000c). • by sandeep mac"
-    },
-    {
-      "id": "L_1793623711610_s7vi",
-      "time": "2026-11-02 18:18:31",
-      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by sandeep mac"
     }
   ],
   "knownRoster": [
