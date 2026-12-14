@@ -1,6 +1,54 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_mxnao5b8ujpn3r",
+      "date": "2026-12-14T16:17:59.610Z",
+      "entries": [
+        {
+          "name": "HARI",
+          "investedCoins": 5000,
+          "finalCoins": 5990,
+          "netVal": 495
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 3000,
+          "finalCoins": 1250,
+          "netVal": -875
+        },
+        {
+          "name": "AKSHAY",
+          "investedCoins": 6000,
+          "finalCoins": 2500,
+          "netVal": -1750
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 1000,
+          "finalCoins": 4000,
+          "netVal": 1500
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 3000,
+          "finalCoins": 2260,
+          "netVal": -370
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 2000,
+          "finalCoins": 2000,
+          "netVal": 0
+        },
+        {
+          "name": "GAGAN",
+          "investedCoins": 5000,
+          "finalCoins": 7000,
+          "netVal": 1000
+        }
+      ]
+    },
+    {
       "sessionId": "S_mxizilu2eucv1w",
       "date": "2026-12-12T03:48:26.483Z",
       "entries": [
@@ -2876,7 +2924,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T16:17:04.863Z"
+    "heartbeatAt": "2026-12-14T16:18:00.507Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2894,6 +2942,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797265079610_0yu2",
+      "time": "2026-12-14 21:47:59",
+      "text": "Saved session to database. • by Device-R065"
+    },
     {
       "id": "L_1797265012275_4nby",
       "time": "2026-12-14 21:46:52",
@@ -4888,11 +4941,6 @@
       "id": "L_1793633504706_e5pp",
       "time": "2026-11-02 21:01:44",
       "text": "Updated existing session in database. • by sandeep mac"
-    },
-    {
-      "id": "L_1793633498688_8imw",
-      "time": "2026-11-02 21:01:38",
-      "text": "Saved session to database. • by sandeep mac"
     }
   ],
   "knownRoster": [
