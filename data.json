@@ -2825,7 +2825,7 @@
     {
       "id": 1797254072038,
       "name": "HARI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2867,7 +2867,7 @@
     {
       "id": 1797256033114,
       "name": "GAGAN",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2876,7 +2876,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T14:40:53.902Z"
+    "heartbeatAt": "2026-12-14T14:50:58.792Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2894,6 +2894,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797259842601_ib5n",
+      "time": "2026-12-14 20:20:42",
+      "text": "Buy-in increased for GAGAN: count = 4. • by Device-R065"
+    },
+    {
+      "id": "L_1797259840422_d1sp",
+      "time": "2026-12-14 20:20:40",
+      "text": "Buy-in increased for HARI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1797259237969_t7a0",
       "time": "2026-12-14 20:10:37",
@@ -4883,16 +4893,6 @@
       "id": "L_1793626778215_kvjr",
       "time": "2026-11-02 19:09:38",
       "text": "Buy-in increased for SONAK: count = 2. • by sandeep mac"
-    },
-    {
-      "id": "L_1793626776097_lg2i",
-      "time": "2026-11-02 19:09:36",
-      "text": "Buy-in increased for RAVI: count = 3. • by sandeep mac"
-    },
-    {
-      "id": "L_1793625795701_o97c",
-      "time": "2026-11-02 18:53:15",
-      "text": "Buy-in increased for RAVI: count = 2. • by sandeep mac"
     }
   ],
   "knownRoster": [
