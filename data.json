@@ -2,7 +2,7 @@
   "savedSessions": [
     {
       "sessionId": "S_mxnao5b8ujpn3r",
-      "date": "2026-12-14T16:17:59.610Z",
+      "date": "2026-12-14T16:18:28.716Z",
       "entries": [
         {
           "name": "HARI",
@@ -2921,11 +2921,7 @@
     }
   ],
   "activeSessionId": "S_mxnao5b8ujpn3r",
-  "activeHost": {
-    "deviceId": "dev_19asr065",
-    "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T16:18:00.507Z"
-  },
+  "activeHost": null,
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -2942,6 +2938,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797265108716_acdn",
+      "time": "2026-12-14 21:48:28",
+      "text": "Updated existing session in database. • by Device-R065"
+    },
+    {
+      "id": "L_1797265083204_l8tm",
+      "time": "2026-12-14 21:48:03",
+      "text": "Published session — hosting released automatically. • by Device-R065"
+    },
+    {
+      "id": "L_1797265082126_j2mm",
+      "time": "2026-12-14 21:48:02",
+      "text": "Pushed live state to GitHub repo. • by Device-R065"
+    },
     {
       "id": "L_1797265079610_0yu2",
       "time": "2026-12-14 21:47:59",
@@ -4926,21 +4937,6 @@
       "id": "L_1793642682177_gkss",
       "time": "2026-11-02 23:34:42",
       "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
-    },
-    {
-      "id": "L_1793633505773_3hd9",
-      "time": "2026-11-02 21:01:45",
-      "text": "Published session — hosting released automatically. • by sandeep mac"
-    },
-    {
-      "id": "L_1793633504741_nrtl",
-      "time": "2026-11-02 21:01:44",
-      "text": "Pushed live state to GitHub repo. • by sandeep mac"
-    },
-    {
-      "id": "L_1793633504706_e5pp",
-      "time": "2026-11-02 21:01:44",
-      "text": "Updated existing session in database. • by sandeep mac"
     }
   ],
   "knownRoster": [
