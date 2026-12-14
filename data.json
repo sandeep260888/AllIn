@@ -2841,7 +2841,7 @@
       "name": "AKSHAY",
       "buyIns": 6,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2500
     },
     {
       "id": 1797254085617,
@@ -2876,7 +2876,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T15:43:38.388Z"
+    "heartbeatAt": "2026-12-14T16:15:59.723Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2894,6 +2894,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797264943887_nhdp",
+      "time": "2026-12-14 21:45:43",
+      "text": "Set final coins for AKSHAY: 2500 coins. • by Device-R065"
+    },
     {
       "id": "L_1797263002437_me8r",
       "time": "2026-12-14 21:13:22",
@@ -4888,11 +4893,6 @@
       "id": "L_1793629900085_erih",
       "time": "2026-11-02 20:01:40",
       "text": "Buy-in increased for SONAK: count = 6. • by sandeep mac"
-    },
-    {
-      "id": "L_1793628686773_v7ua",
-      "time": "2026-11-02 19:41:26",
-      "text": "Buy-in increased for RAVI: count = 6. • by sandeep mac"
     }
   ],
   "knownRoster": [
