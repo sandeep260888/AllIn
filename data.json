@@ -2839,7 +2839,7 @@
     {
       "id": 1797254082160,
       "name": "AKSHAY",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2876,7 +2876,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-14T14:26:18.922Z"
+    "heartbeatAt": "2026-12-14T14:27:54.361Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2894,6 +2894,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797258458706_zl6w",
+      "time": "2026-12-14 19:57:38",
+      "text": "Buy-in increased for AKSHAY: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1797258363310_5alz",
       "time": "2026-12-14 19:56:03",
@@ -4888,11 +4893,6 @@
       "id": "L_1793624116092_ue8b",
       "time": "2026-11-02 18:25:16",
       "text": "Random picker chose SONAK. • by sandeep mac"
-    },
-    {
-      "id": "L_1793624115743_lmf1",
-      "time": "2026-11-02 18:25:15",
-      "text": "Random picker chose SANDEEP. • by sandeep mac"
     }
   ],
   "knownRoster": [
