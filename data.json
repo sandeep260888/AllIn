@@ -2871,57 +2871,47 @@
   ],
   "activePlayers": [
     {
-      "id": 1797254072038,
-      "name": "HARI",
-      "buyIns": 5,
-      "buyInCoins": 1000,
-      "cashOutCoins": 5990
-    },
-    {
-      "id": 1797254078977,
+      "id": 1797340723731,
       "name": "RISHI",
-      "buyIns": 3,
+      "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 1250
+      "cashOutCoins": 0
     },
     {
-      "id": 1797254082160,
-      "name": "AKSHAY",
-      "buyIns": 6,
-      "buyInCoins": 1000,
-      "cashOutCoins": 2500
-    },
-    {
-      "id": 1797254085617,
-      "name": "KUNAL",
-      "buyIns": 1,
-      "buyInCoins": 1000,
-      "cashOutCoins": 4000
-    },
-    {
-      "id": 1797254090311,
+      "id": 1797340726732,
       "name": "RAVI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 2260
+      "cashOutCoins": 0
     },
     {
-      "id": 1797254094469,
-      "name": "SANDEEP",
-      "buyIns": 2,
+      "id": 1797340734198,
+      "name": "KUNAL",
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 2000
+      "cashOutCoins": 0
     },
     {
-      "id": 1797256033114,
-      "name": "GAGAN",
-      "buyIns": 5,
+      "id": 1797340745707,
+      "name": "AKSHAY",
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 7000
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1797340748586,
+      "name": "HARI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
-  "activeSessionId": "S_mxnao5b8ujpn3r",
-  "activeHost": null,
+  "activeSessionId": "S_mxoq9e6pe8x2z6",
+  "activeHost": {
+    "deviceId": "dev_19asr065",
+    "deviceName": "Device-R065",
+    "heartbeatAt": "2026-12-15T13:19:25.214Z"
+  },
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -2938,6 +2928,66 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797340748586_5hnx",
+      "time": "2026-12-15 18:49:08",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797340745707_v4ag",
+      "time": "2026-12-15 18:49:05",
+      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797340734198_m34x",
+      "time": "2026-12-15 18:48:54",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797340730145_j7c9",
+      "time": "2026-12-15 18:48:50",
+      "text": "Buy-in increased for RAVI: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1797340729712_ihem",
+      "time": "2026-12-15 18:48:49",
+      "text": "Buy-in increased for RAVI: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1797340728978_59fu",
+      "time": "2026-12-15 18:48:48",
+      "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1797340726732_8wbv",
+      "time": "2026-12-15 18:48:46",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797340723731_sho5",
+      "time": "2026-12-15 18:48:43",
+      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797340723729_apey",
+      "time": "2026-12-15 18:48:43",
+      "text": "Started new session and claimed host. • by Device-R065"
+    },
+    {
+      "id": "L_1797340717774_xhls",
+      "time": "2026-12-15 18:48:37",
+      "text": "Cleared active session dashboard. • by Device-R065"
+    },
+    {
+      "id": "L_1797340711632_kztu",
+      "time": "2026-12-15 18:48:31",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
+    {
+      "id": "L_1797265116430_riro",
+      "time": "2026-12-14 21:48:36",
+      "text": "Pushed live state to GitHub repo. • by Device-R065"
+    },
     {
       "id": "L_1797265112108_kyld",
       "time": "2026-12-14 21:48:32",
@@ -4877,66 +4927,6 @@
       "id": "L_1796649341570_d4nl",
       "time": "2026-12-07 18:45:41",
       "text": "Started new session and claimed host. • by Device-R065"
-    },
-    {
-      "id": "L_1796649178296_vzx3",
-      "time": "2026-12-07 18:42:58",
-      "text": "Cleared active session dashboard. • by Device-R065"
-    },
-    {
-      "id": "L_1796649171276_blg3",
-      "time": "2026-12-07 18:42:51",
-      "text": "Stopped hosting. • by Device-R065"
-    },
-    {
-      "id": "L_1796649166858_rrsr",
-      "time": "2026-12-07 18:42:46",
-      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796649166855_nmtg",
-      "time": "2026-12-07 18:42:46",
-      "text": "Started new session and claimed host. • by Device-R065"
-    },
-    {
-      "id": "L_1796649140651_emwh",
-      "time": "2026-12-07 18:42:20",
-      "text": "Cleared active session dashboard. • by Device-R065"
-    },
-    {
-      "id": "L_1795579795434_21mn",
-      "time": "2026-11-25 09:39:55",
-      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
-    },
-    {
-      "id": "L_1793642723646_z7qx",
-      "time": "2026-11-02 23:35:23",
-      "text": "Random picker chose AKSHAY. • by Rishi phone"
-    },
-    {
-      "id": "L_1793642723092_dijz",
-      "time": "2026-11-02 23:35:23",
-      "text": "Random picker chose RAVI. • by Rishi phone"
-    },
-    {
-      "id": "L_1793642722582_j1s6",
-      "time": "2026-11-02 23:35:22",
-      "text": "Random picker chose RAM. • by Rishi phone"
-    },
-    {
-      "id": "L_1793642721321_24o5",
-      "time": "2026-11-02 23:35:21",
-      "text": "Random picker chose SANDEEP. • by Rishi phone"
-    },
-    {
-      "id": "L_1793642720008_55my",
-      "time": "2026-11-02 23:35:20",
-      "text": "Random picker chose AKSHAY. • by Rishi phone"
-    },
-    {
-      "id": "L_1793642719726_ine9",
-      "time": "2026-11-02 23:35:19",
-      "text": "Random picker chose RAM. • by Rishi phone"
     }
   ],
   "knownRoster": [
