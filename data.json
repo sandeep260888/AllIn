@@ -2882,7 +2882,7 @@
       "name": "RAVI",
       "buyIns": 6,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2480
     },
     {
       "id": 1797340734198,
@@ -2917,14 +2917,14 @@
       "name": "GAGAN",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 1000
     }
   ],
   "activeSessionId": "S_mxoq9e6pe8x2z6",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T15:15:55.777Z"
+    "heartbeatAt": "2026-12-15T15:16:32.120Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2942,6 +2942,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797347776570_ql1z",
+      "time": "2026-12-15 20:46:16",
+      "text": "Set final coins for RAVI: 2480 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797347763573_wmi9",
+      "time": "2026-12-15 20:46:03",
+      "text": "Set final coins for GAGAN: 1000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797347761939_ws44",
+      "time": "2026-12-15 20:46:01",
+      "text": "Set final coins for AKSHAY: 0 coins. • by Device-R065"
+    },
     {
       "id": "L_1797347740089_dox0",
       "time": "2026-12-15 20:45:40",
@@ -4926,21 +4941,6 @@
       "id": "L_1796653126217_xjc3",
       "time": "2026-12-07 19:48:46",
       "text": "Set final coins for AKSHAY: 3500 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796652991384_zcel",
-      "time": "2026-12-07 19:46:31",
-      "text": "Buy-in increased for ALOK: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1796652202374_cmrj",
-      "time": "2026-12-07 19:33:22",
-      "text": "Buy-in increased for ALOK: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1796650978096_g91f",
-      "time": "2026-12-07 19:12:58",
-      "text": "Buy-in increased for ALOK: count = 3. • by Device-R065"
     }
   ],
   "knownRoster": [
