@@ -2903,7 +2903,7 @@
       "name": "HARI",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 1800
     },
     {
       "id": 1797341277852,
@@ -2924,7 +2924,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T15:11:43.170Z"
+    "heartbeatAt": "2026-12-15T15:15:14.058Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2942,6 +2942,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797347697916_7nan",
+      "time": "2026-12-15 20:44:57",
+      "text": "Set final coins for HARI: 1800 coins. • by Device-R065"
+    },
     {
       "id": "L_1797347486891_jhg9",
       "time": "2026-12-15 20:41:26",
@@ -4936,11 +4941,6 @@
       "id": "L_1796649899870_8zkg",
       "time": "2026-12-07 18:54:59",
       "text": "Buy-in increased for ALOK: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796649402287_b3s9",
-      "time": "2026-12-07 18:46:42",
-      "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
