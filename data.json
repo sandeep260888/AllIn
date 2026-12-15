@@ -2904,13 +2904,20 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1797341277852,
+      "name": "ALOK",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_mxoq9e6pe8x2z6",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T13:19:25.214Z"
+    "heartbeatAt": "2026-12-15T13:28:14.049Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2928,6 +2935,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797341277852_szfh",
+      "time": "2026-12-15 18:57:57",
+      "text": "Added \"ALOK\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1797340748586_5hnx",
       "time": "2026-12-15 18:49:08",
@@ -4922,11 +4934,6 @@
       "id": "L_1796649341573_3p9z",
       "time": "2026-12-07 18:45:41",
       "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796649341570_d4nl",
-      "time": "2026-12-07 18:45:41",
-      "text": "Started new session and claimed host. • by Device-R065"
     }
   ],
   "knownRoster": [
