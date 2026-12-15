@@ -2894,7 +2894,7 @@
     {
       "id": 1797340745707,
       "name": "AKSHAY",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2924,7 +2924,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T14:26:07.934Z"
+    "heartbeatAt": "2026-12-15T14:34:25.257Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2942,6 +2942,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797345249180_rijc",
+      "time": "2026-12-15 20:04:09",
+      "text": "Buy-in increased for AKSHAY: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1797344752169_webv",
       "time": "2026-12-15 19:55:52",
@@ -4936,11 +4941,6 @@
       "id": "L_1796649364005_m9tb",
       "time": "2026-12-07 18:46:04",
       "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796649361005_8o90",
-      "time": "2026-12-07 18:46:01",
-      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
