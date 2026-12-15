@@ -1,6 +1,54 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_mxoq9e6pe8x2z6",
+      "date": "2026-12-15T15:19:08.315Z",
+      "entries": [
+        {
+          "name": "RISHI",
+          "investedCoins": 5000,
+          "finalCoins": 4960,
+          "netVal": -20
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 6000,
+          "finalCoins": 2460,
+          "netVal": -1770
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 1000,
+          "finalCoins": 4300,
+          "netVal": 1650
+        },
+        {
+          "name": "AKSHAY",
+          "investedCoins": 2000,
+          "finalCoins": 0,
+          "netVal": -1000
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 1000,
+          "finalCoins": 1000,
+          "netVal": 0
+        },
+        {
+          "name": "ALOK",
+          "investedCoins": 1000,
+          "finalCoins": 5280,
+          "netVal": 2140
+        },
+        {
+          "name": "GAGAN",
+          "investedCoins": 3000,
+          "finalCoins": 1000,
+          "netVal": -1000
+        }
+      ]
+    },
+    {
       "sessionId": "S_mxnao5b8ujpn3r",
       "date": "2026-12-14T16:18:28.716Z",
       "entries": [
@@ -2924,7 +2972,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T15:18:38.393Z"
+    "heartbeatAt": "2026-12-15T15:19:08.731Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2942,6 +2990,41 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797347948316_03pu",
+      "time": "2026-12-15 20:49:08",
+      "text": "Saved session to database. • by Device-R065"
+    },
+    {
+      "id": "L_1797347926402_avsd",
+      "time": "2026-12-15 20:48:46",
+      "text": "Settlement: RISHI pays KUNAL ₹20.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797347926400_jxew",
+      "time": "2026-12-15 20:48:46",
+      "text": "Settlement: GAGAN pays KUNAL ₹1000.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797347926398_l9d4",
+      "time": "2026-12-15 20:48:46",
+      "text": "Settlement: AKSHAY pays KUNAL ₹630.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797347926396_i28f",
+      "time": "2026-12-15 20:48:46",
+      "text": "Settlement: AKSHAY pays ALOK ₹370.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797347926394_fhfc",
+      "time": "2026-12-15 20:48:46",
+      "text": "Settlement: RAVI pays ALOK ₹1770.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797347926390_ivd0",
+      "time": "2026-12-15 20:48:46",
+      "text": "Settlement calculated (5 transfers). • by Device-R065"
+    },
     {
       "id": "L_1797347902981_r5ot",
       "time": "2026-12-15 20:48:22",
@@ -4906,41 +4989,6 @@
       "id": "L_1796656064946_o1bc",
       "time": "2026-12-07 20:37:44",
       "text": "Settlement: ABHISHEK pays MOHINI ₹810.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796656064944_19cu",
-      "time": "2026-12-07 20:37:44",
-      "text": "Settlement: ALOK pays MOHINI ₹750.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796656064943_asi7",
-      "time": "2026-12-07 20:37:44",
-      "text": "Settlement: ALOK pays HARI ₹2750.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796656064940_yv2p",
-      "time": "2026-12-07 20:37:44",
-      "text": "Settlement calculated (6 transfers). • by Device-R065"
-    },
-    {
-      "id": "L_1796656061656_rkyq",
-      "time": "2026-12-07 20:37:41",
-      "text": "Set final coins for MOHINI: 5120 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796656036123_p7ax",
-      "time": "2026-12-07 20:37:16",
-      "text": "Set final coins for RISHI: 3150 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796656031073_rj4r",
-      "time": "2026-12-07 20:37:11",
-      "text": "Set final coins for ALOK: 0 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796656024673_28h0",
-      "time": "2026-12-07 20:37:04",
-      "text": "Set final coins for KUNAL: 1730 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
