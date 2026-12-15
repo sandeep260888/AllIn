@@ -2915,7 +2915,7 @@
     {
       "id": 1797342216005,
       "name": "GAGAN",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2924,7 +2924,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T14:38:01.081Z"
+    "heartbeatAt": "2026-12-15T14:43:47.903Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2942,6 +2942,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797345812204_6n4i",
+      "time": "2026-12-15 20:13:32",
+      "text": "Buy-in increased for GAGAN: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1797345465405_wkmy",
       "time": "2026-12-15 20:07:45",
@@ -4936,11 +4941,6 @@
       "id": "L_1796649393130_fjy4",
       "time": "2026-12-07 18:46:33",
       "text": "Buy-in increased for ABHISHEK: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796649390546_g4i9",
-      "time": "2026-12-07 18:46:30",
-      "text": "Buy-in increased for AKSHAY: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
