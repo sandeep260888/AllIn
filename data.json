@@ -2910,7 +2910,7 @@
       "name": "ALOK",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 5320
+      "cashOutCoins": 5280
     },
     {
       "id": 1797342216005,
@@ -2924,7 +2924,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T15:18:13.191Z"
+    "heartbeatAt": "2026-12-15T15:18:38.393Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2942,6 +2942,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797347902981_r5ot",
+      "time": "2026-12-15 20:48:22",
+      "text": "Set final coins for ALOK: 5280 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797347895536_3wxk",
+      "time": "2026-12-15 20:48:15",
+      "text": "Set final coins for ALOK: 5300 coins. • by Device-R065"
+    },
     {
       "id": "L_1797347877594_7qpk",
       "time": "2026-12-15 20:47:57",
@@ -4931,16 +4941,6 @@
       "id": "L_1796656024673_28h0",
       "time": "2026-12-07 20:37:04",
       "text": "Set final coins for KUNAL: 1730 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796655976441_mqz2",
-      "time": "2026-12-07 20:36:16",
-      "text": "Set final coins for HARI: 6500 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796654694632_m88g",
-      "time": "2026-12-07 20:14:54",
-      "text": "Buy-in increased for ALOK: count = 7. • by Device-R065"
     }
   ],
   "knownRoster": [
