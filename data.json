@@ -2882,14 +2882,14 @@
       "name": "RAVI",
       "buyIns": 6,
       "buyInCoins": 1000,
-      "cashOutCoins": 2480
+      "cashOutCoins": 2460
     },
     {
       "id": 1797340734198,
       "name": "KUNAL",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 4610
+      "cashOutCoins": 4300
     },
     {
       "id": 1797340745707,
@@ -2910,7 +2910,7 @@
       "name": "ALOK",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 6000
+      "cashOutCoins": 5320
     },
     {
       "id": 1797342216005,
@@ -2924,7 +2924,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T15:16:59.316Z"
+    "heartbeatAt": "2026-12-15T15:18:13.191Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2942,6 +2942,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797347877594_7qpk",
+      "time": "2026-12-15 20:47:57",
+      "text": "Set final coins for KUNAL: 4300 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797347865569_4j3u",
+      "time": "2026-12-15 20:47:45",
+      "text": "Set final coins for ALOK: 5600 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797347856978_wdnk",
+      "time": "2026-12-15 20:47:36",
+      "text": "Set final coins for RAVI: 2460 coins. • by Device-R065"
+    },
     {
       "id": "L_1797347803669_iqej",
       "time": "2026-12-15 20:46:43",
@@ -4926,21 +4941,6 @@
       "id": "L_1796654694632_m88g",
       "time": "2026-12-07 20:14:54",
       "text": "Buy-in increased for ALOK: count = 7. • by Device-R065"
-    },
-    {
-      "id": "L_1796654675807_3dt6",
-      "time": "2026-12-07 20:14:35",
-      "text": "Buy-in increased for ALOK: count = 6. • by Device-R065"
-    },
-    {
-      "id": "L_1796654138672_x58m",
-      "time": "2026-12-07 20:05:38",
-      "text": "Set final coins for ABHISHEK: 0 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796653300949_3wjl",
-      "time": "2026-12-07 19:51:40",
-      "text": "Buy-in increased for MOHINI: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
