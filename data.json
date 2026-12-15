@@ -2969,11 +2969,7 @@
     }
   ],
   "activeSessionId": "S_mxoq9e6pe8x2z6",
-  "activeHost": {
-    "deviceId": "dev_19asr065",
-    "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T15:19:08.731Z"
-  },
+  "activeHost": null,
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -2990,6 +2986,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797347953209_jipn",
+      "time": "2026-12-15 20:49:13",
+      "text": "Published session — hosting released automatically. • by Device-R065"
+    },
+    {
+      "id": "L_1797347950540_qwfv",
+      "time": "2026-12-15 20:49:10",
+      "text": "Pushed live state to GitHub repo. • by Device-R065"
+    },
     {
       "id": "L_1797347948316_03pu",
       "time": "2026-12-15 20:49:08",
@@ -4979,16 +4985,6 @@
       "id": "L_1796656064948_hm5k",
       "time": "2026-12-07 20:37:44",
       "text": "Settlement: KUNAL pays AKSHAY ₹60.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796656064947_xkmu",
-      "time": "2026-12-07 20:37:44",
-      "text": "Settlement: ABHISHEK pays AKSHAY ₹190.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796656064946_o1bc",
-      "time": "2026-12-07 20:37:44",
-      "text": "Settlement: ABHISHEK pays MOHINI ₹810.00 • by Device-R065"
     }
   ],
   "knownRoster": [
