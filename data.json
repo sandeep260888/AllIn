@@ -2873,7 +2873,7 @@
     {
       "id": 1797340723731,
       "name": "RISHI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2917,7 +2917,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T13:33:46.646Z"
+    "heartbeatAt": "2026-12-15T13:38:41.273Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2935,6 +2935,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797341905484_56u8",
+      "time": "2026-12-15 19:08:25",
+      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1797341610972_u20e",
       "time": "2026-12-15 19:03:30",
@@ -4929,11 +4934,6 @@
       "id": "L_1796649351293_26mq",
       "time": "2026-12-07 18:45:51",
       "text": "Added \"ALOK\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796649345609_nfxj",
-      "time": "2026-12-07 18:45:45",
-      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
