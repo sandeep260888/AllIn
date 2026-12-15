@@ -2911,13 +2911,20 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1797342216005,
+      "name": "GAGAN",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_mxoq9e6pe8x2z6",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T13:38:41.273Z"
+    "heartbeatAt": "2026-12-15T13:43:51.652Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2935,6 +2942,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797342216005_ojum",
+      "time": "2026-12-15 19:13:36",
+      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1797341905484_56u8",
       "time": "2026-12-15 19:08:25",
@@ -4929,11 +4941,6 @@
       "id": "L_1796649354358_s7y7",
       "time": "2026-12-07 18:45:54",
       "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796649351293_26mq",
-      "time": "2026-12-07 18:45:51",
-      "text": "Added \"ALOK\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
