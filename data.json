@@ -2880,7 +2880,7 @@
     {
       "id": 1797340726732,
       "name": "RAVI",
-      "buyIns": 5,
+      "buyIns": 6,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2915,7 +2915,7 @@
     {
       "id": 1797342216005,
       "name": "GAGAN",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2924,7 +2924,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-15T14:43:47.903Z"
+    "heartbeatAt": "2026-12-15T15:11:43.170Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2942,6 +2942,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797347486891_jhg9",
+      "time": "2026-12-15 20:41:26",
+      "text": "Buy-in increased for RAVI: count = 6. • by Device-R065"
+    },
+    {
+      "id": "L_1797347484965_8i0f",
+      "time": "2026-12-15 20:41:24",
+      "text": "Buy-in increased for GAGAN: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1797345812204_6n4i",
       "time": "2026-12-15 20:13:32",
@@ -4931,16 +4941,6 @@
       "id": "L_1796649402287_b3s9",
       "time": "2026-12-07 18:46:42",
       "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796649400992_a9vm",
-      "time": "2026-12-07 18:46:40",
-      "text": "Buy-in increased for KUNAL: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796649393130_fjy4",
-      "time": "2026-12-07 18:46:33",
-      "text": "Buy-in increased for ABHISHEK: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
