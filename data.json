@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T15:01:17.610Z"
+    "heartbeatAt": "2026-12-17T15:01:30.167Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,31 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519685020_xk7y",
+      "time": "2026-12-17 20:31:25",
+      "text": "Settlement: HARI pays SANDEEP ₹600.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797519685019_etsw",
+      "time": "2026-12-17 20:31:25",
+      "text": "Settlement: MOHINI pays SANDEEP ₹1050.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797519685017_qkmf",
+      "time": "2026-12-17 20:31:25",
+      "text": "Settlement: MOHINI pays AKSHAY ₹950.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797519685016_3ion",
+      "time": "2026-12-17 20:31:25",
+      "text": "Settlement: ALOK pays AKSHAY ₹2500.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797519685013_9h8y",
+      "time": "2026-12-17 20:31:25",
+      "text": "Settlement calculated (4 transfers). • by Device-R065"
+    },
     {
       "id": "L_1797519674763_n0zq",
       "time": "2026-12-17 20:31:14",
@@ -4957,31 +4982,6 @@
       "id": "L_1796742898736_vu28",
       "time": "2026-12-08 20:44:58",
       "text": "Set final coins for HARI: 0 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796741464843_ej5g",
-      "time": "2026-12-08 20:21:04",
-      "text": "Buy-in increased for HARI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796740104861_cols",
-      "time": "2026-12-08 19:58:24",
-      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1796739967757_mlyh",
-      "time": "2026-12-08 19:56:07",
-      "text": "Set final coins for KUNAL: 0 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796739728143_6q50",
-      "time": "2026-12-08 19:52:08",
-      "text": "Set final coins for AKSHAY: 4000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796739726767_wjr6",
-      "time": "2026-12-08 19:52:06",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
     }
   ],
   "knownRoster": [
