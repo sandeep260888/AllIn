@@ -2949,7 +2949,7 @@
     {
       "id": 1797511385940,
       "name": "RISHI",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T13:50:25.399Z"
+    "heartbeatAt": "2026-12-17T13:55:26.412Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797515710666_c3o6",
+      "time": "2026-12-17 19:25:10",
+      "text": "Buy-in increased for RISHI: count = 5. • by Device-R065"
+    },
     {
       "id": "L_1797515409659_jlrk",
       "time": "2026-12-17 19:20:09",
@@ -4977,11 +4982,6 @@
       "id": "L_1796656120198_6ow6",
       "time": "2026-12-07 20:38:40",
       "text": "Settlement calculated (5 transfers). • by Device-R065"
-    },
-    {
-      "id": "L_1796656118314_2m6l",
-      "time": "2026-12-07 20:38:38",
-      "text": "Set final coins for MOHINI: 5270 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
