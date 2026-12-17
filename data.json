@@ -2930,7 +2930,7 @@
       "name": "AKSHAY",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 8000
+      "cashOutCoins": 8350
     },
     {
       "id": 1797511376390,
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T14:59:54.491Z"
+    "heartbeatAt": "2026-12-17T15:00:20.167Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519614188_8h54",
+      "time": "2026-12-17 20:30:14",
+      "text": "Set final coins for AKSHAY: 8350 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797519594497_5kvg",
+      "time": "2026-12-17 20:29:54",
+      "text": "Set final coins for AKSHAY: 8000 coins. • by Device-R065"
+    },
     {
       "id": "L_1797519578033_oihz",
       "time": "2026-12-17 20:29:38",
@@ -4972,16 +4982,6 @@
       "id": "L_1796734535125_3o4c",
       "time": "2026-12-08 18:25:35",
       "text": "Buy-in increased for MOHINI: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1796734086013_lors",
-      "time": "2026-12-08 18:18:06",
-      "text": "Buy-in increased for KUNAL: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796733938401_e944",
-      "time": "2026-12-08 18:15:38",
-      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
