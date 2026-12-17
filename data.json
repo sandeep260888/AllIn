@@ -2930,7 +2930,7 @@
       "name": "AKSHAY",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 7800
+      "cashOutCoins": 7900
     },
     {
       "id": 1797511376390,
@@ -2951,7 +2951,7 @@
       "name": "RISHI",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 5700
+      "cashOutCoins": 5000
     },
     {
       "id": 1797511389390,
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T15:00:42.389Z"
+    "heartbeatAt": "2026-12-17T15:00:59.782Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519653885_zch1",
+      "time": "2026-12-17 20:30:53",
+      "text": "Set final coins for SANDEEP: 4200 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797519650195_ompc",
+      "time": "2026-12-17 20:30:50",
+      "text": "Set final coins for RISHI: 5000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797519644359_yqq2",
+      "time": "2026-12-17 20:30:44",
+      "text": "Set final coins for SANDEEP: 4000 coins. • by Device-R065"
+    },
     {
       "id": "L_1797519637792_csen",
       "time": "2026-12-17 20:30:37",
@@ -4967,21 +4982,6 @@
       "id": "L_1796736718743_wllt",
       "time": "2026-12-08 19:01:58",
       "text": "Buy-in increased for KUNAL: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1796736300893_xi3f",
-      "time": "2026-12-08 18:55:00",
-      "text": "Buy-in increased for AKSHAY: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1796735288318_088c",
-      "time": "2026-12-08 18:38:08",
-      "text": "Buy-in increased for KUNAL: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1796735067619_q65n",
-      "time": "2026-12-08 18:34:27",
-      "text": "Buy-in increased for AKSHAY: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
