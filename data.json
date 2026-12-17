@@ -2921,7 +2921,7 @@
     {
       "id": 1797511363572,
       "name": "MOHINI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T13:59:29.136Z"
+    "heartbeatAt": "2026-12-17T14:09:52.543Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797516576304_7mlb",
+      "time": "2026-12-17 19:39:36",
+      "text": "Buy-in increased for MOHINI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1797515953483_nhtn",
       "time": "2026-12-17 19:29:13",
@@ -4977,11 +4982,6 @@
       "id": "L_1796656120204_1qmb",
       "time": "2026-12-07 20:38:40",
       "text": "Settlement: ABHISHEK pays MOHINI ₹885.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796656120202_e7ks",
-      "time": "2026-12-07 20:38:40",
-      "text": "Settlement: ALOK pays MOHINI ₹750.00 • by Device-R065"
     }
   ],
   "knownRoster": [
