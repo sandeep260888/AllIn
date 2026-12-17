@@ -2921,7 +2921,7 @@
     {
       "id": 1797511363572,
       "name": "MOHINI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T12:49:45.768Z"
+    "heartbeatAt": "2026-12-17T13:04:32.025Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797512656075_e2fr",
+      "time": "2026-12-17 18:34:16",
+      "text": "Buy-in increased for MOHINI: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1797511769920_ag3n",
       "time": "2026-12-17 18:19:29",
@@ -4977,11 +4982,6 @@
       "id": "L_1796656073366_w8th",
       "time": "2026-12-07 20:37:53",
       "text": "Settlement calculated (6 transfers). • by Device-R065"
-    },
-    {
-      "id": "L_1796656072920_agfq",
-      "time": "2026-12-07 20:37:52",
-      "text": "Settlement: KUNAL pays RISHI ₹75.00 • by Device-R065"
     }
   ],
   "knownRoster": [
