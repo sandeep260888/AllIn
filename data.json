@@ -3004,11 +3004,7 @@
     }
   ],
   "activeSessionId": "S_mxrjusq98120y6",
-  "activeHost": {
-    "deviceId": "dev_19asr065",
-    "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T15:02:07.084Z"
-  },
+  "activeHost": null,
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -3025,6 +3021,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519736284_gsxq",
+      "time": "2026-12-17 20:32:16",
+      "text": "Published session — hosting released automatically. • by Device-R065"
+    },
+    {
+      "id": "L_1797519730222_vku7",
+      "time": "2026-12-17 20:32:10",
+      "text": "Pushed live state to GitHub repo. • by Device-R065"
+    },
     {
       "id": "L_1797519726448_q5fb",
       "time": "2026-12-17 20:32:06",
@@ -5014,16 +5020,6 @@
       "id": "L_1796742940863_23cu",
       "time": "2026-12-08 20:45:40",
       "text": "Set final coins for RISHI: 5000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796742934404_87vv",
-      "time": "2026-12-08 20:45:34",
-      "text": "Set final coins for KUNAL: 0 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796742923688_52b1",
-      "time": "2026-12-08 20:45:23",
-      "text": "Set final coins for RISHI: 5060 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
