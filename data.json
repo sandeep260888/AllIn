@@ -2944,7 +2944,7 @@
       "name": "SANDEEP",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 5160
     },
     {
       "id": 1797511385940,
@@ -2958,14 +2958,14 @@
       "name": "HARI",
       "buyIns": 4,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2800
     }
   ],
   "activeSessionId": "S_mxrjusq98120y6",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T14:57:00.099Z"
+    "heartbeatAt": "2026-12-17T14:57:20.538Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519424279_qr0h",
+      "time": "2026-12-17 20:27:04",
+      "text": "Set final coins for HARI: 2800 coins. • by Device-R065"
+    },
     {
       "id": "L_1797519195959_ukdt",
       "time": "2026-12-17 20:23:15",
@@ -4977,11 +4982,6 @@
       "id": "L_1796656284539_6rn0",
       "time": "2026-12-07 20:41:24",
       "text": "Updated existing session in database. • by Device-R065"
-    },
-    {
-      "id": "L_1796656268003_0xtp",
-      "time": "2026-12-07 20:41:08",
-      "text": "Saved session to database. • by Device-R065"
     }
   ],
   "knownRoster": [
