@@ -2944,7 +2944,7 @@
       "name": "SANDEEP",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 4200
+      "cashOutCoins": 4300
     },
     {
       "id": 1797511385940,
@@ -2958,14 +2958,14 @@
       "name": "HARI",
       "buyIns": 4,
       "buyInCoins": 1000,
-      "cashOutCoins": 2790
+      "cashOutCoins": 2800
     }
   ],
   "activeSessionId": "S_mxrjusq98120y6",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T15:00:59.782Z"
+    "heartbeatAt": "2026-12-17T15:01:17.610Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519674763_n0zq",
+      "time": "2026-12-17 20:31:14",
+      "text": "Set final coins for HARI: 2800 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797519669246_474r",
+      "time": "2026-12-17 20:31:09",
+      "text": "Set final coins for SANDEEP: 4300 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797519661538_kz10",
+      "time": "2026-12-17 20:31:01",
+      "text": "Set final coins for AKSHAY: 7900 coins. • by Device-R065"
+    },
     {
       "id": "L_1797519653885_zch1",
       "time": "2026-12-17 20:30:53",
@@ -4967,21 +4982,6 @@
       "id": "L_1796739726767_wjr6",
       "time": "2026-12-08 19:52:06",
       "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
-    },
-    {
-      "id": "L_1796738678935_a6cr",
-      "time": "2026-12-08 19:34:38",
-      "text": "Buy-in increased for SANDEEP: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796738670456_qg1l",
-      "time": "2026-12-08 19:34:30",
-      "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796736718743_wllt",
-      "time": "2026-12-08 19:01:58",
-      "text": "Buy-in increased for KUNAL: count = 5. • by Device-R065"
     }
   ],
   "knownRoster": [
