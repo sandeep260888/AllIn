@@ -2935,7 +2935,7 @@
     {
       "id": 1797511376390,
       "name": "ALOK",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T13:04:32.025Z"
+    "heartbeatAt": "2026-12-17T13:12:26.324Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797513130669_081b",
+      "time": "2026-12-17 18:42:10",
+      "text": "Buy-in increased for ALOK: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1797512656075_e2fr",
       "time": "2026-12-17 18:34:16",
@@ -4977,11 +4982,6 @@
       "id": "L_1796656073370_hkf8",
       "time": "2026-12-07 20:37:53",
       "text": "Settlement: ALOK pays HARI ₹2750.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796656073366_w8th",
-      "time": "2026-12-07 20:37:53",
-      "text": "Settlement calculated (6 transfers). • by Device-R065"
     }
   ],
   "knownRoster": [
