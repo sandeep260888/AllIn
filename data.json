@@ -2935,7 +2935,7 @@
     {
       "id": 1797511376390,
       "name": "ALOK",
-      "buyIns": 5,
+      "buyIns": 6,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T14:58:14.943Z"
+    "heartbeatAt": "2026-12-17T14:59:19.666Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519543984_7ohz",
+      "time": "2026-12-17 20:29:03",
+      "text": "Buy-in increased for ALOK: count = 6. • by Device-R065"
+    },
     {
       "id": "L_1797519479280_xakv",
       "time": "2026-12-17 20:27:59",
@@ -4977,11 +4982,6 @@
       "id": "L_1796733876896_f5d1",
       "time": "2026-12-08 18:14:36",
       "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796733873831_dxmf",
-      "time": "2026-12-08 18:14:33",
-      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
