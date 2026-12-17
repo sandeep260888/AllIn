@@ -2935,7 +2935,7 @@
     {
       "id": 1797511376390,
       "name": "ALOK",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2956,7 +2956,7 @@
     {
       "id": 1797511389390,
       "name": "HARI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T13:12:26.324Z"
+    "heartbeatAt": "2026-12-17T13:15:03.104Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797513287114_1x8w",
+      "time": "2026-12-17 18:44:47",
+      "text": "Buy-in increased for HARI: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1797513285977_289q",
+      "time": "2026-12-17 18:44:45",
+      "text": "Buy-in increased for ALOK: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1797513130669_081b",
       "time": "2026-12-17 18:42:10",
@@ -4972,16 +4982,6 @@
       "id": "L_1796656073374_j1c5",
       "time": "2026-12-07 20:37:53",
       "text": "Settlement: ABHISHEK pays MOHINI ₹810.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796656073372_527t",
-      "time": "2026-12-07 20:37:53",
-      "text": "Settlement: ALOK pays MOHINI ₹750.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796656073370_hkf8",
-      "time": "2026-12-07 20:37:53",
-      "text": "Settlement: ALOK pays HARI ₹2750.00 • by Device-R065"
     }
   ],
   "knownRoster": [
