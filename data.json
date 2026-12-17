@@ -2930,12 +2930,12 @@
       "name": "AKSHAY",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 8350
+      "cashOutCoins": 8000
     },
     {
       "id": 1797511376390,
       "name": "ALOK",
-      "buyIns": 6,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2958,14 +2958,14 @@
       "name": "HARI",
       "buyIns": 4,
       "buyInCoins": 1000,
-      "cashOutCoins": 2800
+      "cashOutCoins": 2790
     }
   ],
   "activeSessionId": "S_mxrjusq98120y6",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T14:59:19.666Z"
+    "heartbeatAt": "2026-12-17T14:59:54.491Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,26 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519578033_oihz",
+      "time": "2026-12-17 20:29:38",
+      "text": "Buy-in decreased for ALOK: count = 5. • by Device-R065"
+    },
+    {
+      "id": "L_1797519576656_fdbd",
+      "time": "2026-12-17 20:29:36",
+      "text": "Buy-in decreased for RISHI: count = 5. • by Device-R065"
+    },
+    {
+      "id": "L_1797519572530_elnt",
+      "time": "2026-12-17 20:29:32",
+      "text": "Set final coins for HARI: 2790 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797519563765_m0ju",
+      "time": "2026-12-17 20:29:23",
+      "text": "Buy-in increased for RISHI: count = 6. • by Device-R065"
+    },
     {
       "id": "L_1797519543984_7ohz",
       "time": "2026-12-17 20:29:03",
@@ -4962,26 +4982,6 @@
       "id": "L_1796733938401_e944",
       "time": "2026-12-08 18:15:38",
       "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796733896538_6tgq",
-      "time": "2026-12-08 18:14:56",
-      "text": "Buy-in increased for MOHINI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796733891771_7e00",
-      "time": "2026-12-08 18:14:51",
-      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796733880171_6v69",
-      "time": "2026-12-08 18:14:40",
-      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796733876896_f5d1",
-      "time": "2026-12-08 18:14:36",
-      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
