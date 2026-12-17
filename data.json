@@ -1,6 +1,48 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_mxrjusq98120y6",
+      "date": "2026-12-17T15:02:06.448Z",
+      "entries": [
+        {
+          "name": "MOHINI",
+          "investedCoins": 4000,
+          "finalCoins": 0,
+          "netVal": -2000
+        },
+        {
+          "name": "AKSHAY",
+          "investedCoins": 1000,
+          "finalCoins": 7900,
+          "netVal": 3450
+        },
+        {
+          "name": "ALOK",
+          "investedCoins": 5000,
+          "finalCoins": 0,
+          "netVal": -2500
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 1000,
+          "finalCoins": 4300,
+          "netVal": 1650
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 5000,
+          "finalCoins": 5000,
+          "netVal": 0
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 4000,
+          "finalCoins": 2800,
+          "netVal": -600
+        }
+      ]
+    },
+    {
       "sessionId": "S_mxoq9e6pe8x2z6",
       "date": "2026-12-15T15:19:08.315Z",
       "entries": [
@@ -2965,7 +3007,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T15:01:30.167Z"
+    "heartbeatAt": "2026-12-17T15:02:07.084Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +3025,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519726448_q5fb",
+      "time": "2026-12-17 20:32:06",
+      "text": "Saved session to database. • by Device-R065"
+    },
     {
       "id": "L_1797519685020_xk7y",
       "time": "2026-12-17 20:31:25",
@@ -4977,11 +5024,6 @@
       "id": "L_1796742923688_52b1",
       "time": "2026-12-08 20:45:23",
       "text": "Set final coins for RISHI: 5060 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796742898736_vu28",
-      "time": "2026-12-08 20:44:58",
-      "text": "Set final coins for HARI: 0 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
