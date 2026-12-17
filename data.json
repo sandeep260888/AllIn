@@ -2956,7 +2956,7 @@
     {
       "id": 1797511389390,
       "name": "HARI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T14:35:03.958Z"
+    "heartbeatAt": "2026-12-17T14:57:00.099Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519195959_ukdt",
+      "time": "2026-12-17 20:23:15",
+      "text": "Buy-in increased for HARI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1797518088171_q064",
       "time": "2026-12-17 20:04:48",
@@ -4977,11 +4982,6 @@
       "id": "L_1796656268003_0xtp",
       "time": "2026-12-07 20:41:08",
       "text": "Saved session to database. • by Device-R065"
-    },
-    {
-      "id": "L_1796656120206_7khf",
-      "time": "2026-12-07 20:38:40",
-      "text": "Settlement: KUNAL pays AKSHAY ₹135.00 • by Device-R065"
     }
   ],
   "knownRoster": [
