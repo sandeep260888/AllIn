@@ -2930,7 +2930,7 @@
       "name": "AKSHAY",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 8350
     },
     {
       "id": 1797511376390,
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T13:37:10.445Z"
+    "heartbeatAt": "2026-12-17T13:44:33.989Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797515058378_q1iy",
+      "time": "2026-12-17 19:14:18",
+      "text": "Set final coins for AKSHAY: 8350 coins. • by Device-R065"
+    },
     {
       "id": "L_1797514613652_wivc",
       "time": "2026-12-17 19:06:53",
@@ -4977,11 +4982,6 @@
       "id": "L_1796656113206_2u5g",
       "time": "2026-12-07 20:38:33",
       "text": "Set final coins for RISHI: 3000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796656073378_liiq",
-      "time": "2026-12-07 20:37:53",
-      "text": "Settlement: KUNAL pays RISHI ₹75.00 • by Device-R065"
     }
   ],
   "knownRoster": [
