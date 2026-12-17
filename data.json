@@ -2951,7 +2951,7 @@
       "name": "RISHI",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 5700
     },
     {
       "id": 1797511389390,
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T14:57:36.888Z"
+    "heartbeatAt": "2026-12-17T14:58:14.943Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797519479280_xakv",
+      "time": "2026-12-17 20:27:59",
+      "text": "Set final coins for MOHINI: 0 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797519477780_7zhg",
+      "time": "2026-12-17 20:27:57",
+      "text": "Set final coins for ALOK: 0 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797519467980_pqnd",
+      "time": "2026-12-17 20:27:47",
+      "text": "Set final coins for RISHI: 5700 coins. • by Device-R065"
+    },
     {
       "id": "L_1797519441255_ndd5",
       "time": "2026-12-17 20:27:21",
@@ -4967,21 +4982,6 @@
       "id": "L_1796733873831_dxmf",
       "time": "2026-12-08 18:14:33",
       "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796733873830_jhl5",
-      "time": "2026-12-08 18:14:33",
-      "text": "Started new session and claimed host. • by Device-R065"
-    },
-    {
-      "id": "L_1796733868465_v44j",
-      "time": "2026-12-08 18:14:28",
-      "text": "Cleared active session dashboard. • by Device-R065"
-    },
-    {
-      "id": "L_1796656289997_wrvc",
-      "time": "2026-12-07 20:41:29",
-      "text": "Pushed live state to GitHub repo. • by Device-R065"
     }
   ],
   "knownRoster": [
