@@ -2921,7 +2921,7 @@
     {
       "id": 1797511363572,
       "name": "MOHINI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2965,7 +2965,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-17T13:55:26.412Z"
+    "heartbeatAt": "2026-12-17T13:57:40.247Z"
   },
   "settings": {
     "coinCount": "2",
@@ -2983,6 +2983,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797515844108_yl7l",
+      "time": "2026-12-17 19:27:24",
+      "text": "Buy-in increased for MOHINI: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1797515710666_c3o6",
       "time": "2026-12-17 19:25:10",
@@ -4977,11 +4982,6 @@
       "id": "L_1796656120201_btyc",
       "time": "2026-12-07 20:38:40",
       "text": "Settlement: ALOK pays HARI ₹2750.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796656120198_6ow6",
-      "time": "2026-12-07 20:38:40",
-      "text": "Settlement calculated (5 transfers). • by Device-R065"
     }
   ],
   "knownRoster": [
