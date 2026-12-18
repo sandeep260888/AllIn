@@ -2998,14 +2998,14 @@
     {
       "id": 1797599538807,
       "name": "RAVI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
       "id": 1797600550535,
       "name": "RISHI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3014,7 +3014,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T13:47:38.351Z"
+    "heartbeatAt": "2026-12-18T14:06:57.534Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3032,6 +3032,26 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797602817476_kn2v",
+      "time": "2026-12-18 19:36:57",
+      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
+    },
+    {
+      "id": "L_1797602751987_ucxw",
+      "time": "2026-12-18 19:35:51",
+      "text": "Buy-in increased for RAVI: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1797602749163_iapj",
+      "time": "2026-12-18 19:35:49",
+      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
+    },
+    {
+      "id": "L_1797601955319_0itu",
+      "time": "2026-12-18 19:22:35",
+      "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1797601642988_92t0",
       "time": "2026-12-18 19:17:22",
@@ -5011,26 +5031,6 @@
       "id": "L_1796825155591_5hf1",
       "time": "2026-12-09 19:35:55",
       "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1796825154654_zx0u",
-      "time": "2026-12-09 19:35:54",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
-    },
-    {
-      "id": "L_1796824653853_yi6g",
-      "time": "2026-12-09 19:27:33",
-      "text": "Buy-in increased for HARI: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1796824653153_0z7t",
-      "time": "2026-12-09 19:27:33",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
-    },
-    {
-      "id": "L_1796823777228_cwgc",
-      "time": "2026-12-09 19:12:57",
-      "text": "Buy-in increased for HARI: count = 4. • by Device-R065"
     }
   ],
   "knownRoster": [
