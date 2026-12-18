@@ -2959,51 +2959,8 @@
       ]
     }
   ],
-  "activePlayers": [
-    {
-      "id": 1797511363572,
-      "name": "MOHINI",
-      "buyIns": 4,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    },
-    {
-      "id": 1797511369363,
-      "name": "AKSHAY",
-      "buyIns": 1,
-      "buyInCoins": 1000,
-      "cashOutCoins": 7900
-    },
-    {
-      "id": 1797511376390,
-      "name": "ALOK",
-      "buyIns": 5,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    },
-    {
-      "id": 1797511382631,
-      "name": "SANDEEP",
-      "buyIns": 1,
-      "buyInCoins": 1000,
-      "cashOutCoins": 4300
-    },
-    {
-      "id": 1797511385940,
-      "name": "RISHI",
-      "buyIns": 5,
-      "buyInCoins": 1000,
-      "cashOutCoins": 5000
-    },
-    {
-      "id": 1797511389390,
-      "name": "HARI",
-      "buyIns": 4,
-      "buyInCoins": 1000,
-      "cashOutCoins": 2800
-    }
-  ],
-  "activeSessionId": "S_mxrjusq98120y6",
+  "activePlayers": [],
+  "activeSessionId": null,
   "activeHost": null,
   "settings": {
     "coinCount": "2",
@@ -3021,6 +2978,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797598675639_wpwx",
+      "time": "2026-12-18 18:27:55",
+      "text": "Cleared active session dashboard. • by Device-R065"
+    },
+    {
+      "id": "L_1797598658456_g0g4",
+      "time": "2026-12-18 18:27:38",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
+    {
+      "id": "L_1797519740522_h3uv",
+      "time": "2026-12-17 20:32:20",
+      "text": "Pushed live state to GitHub repo. • by Device-R065"
+    },
     {
       "id": "L_1797519736284_gsxq",
       "time": "2026-12-17 20:32:16",
@@ -5005,21 +4977,6 @@
       "id": "L_1796742957103_z73b",
       "time": "2026-12-08 20:45:57",
       "text": "Settlement calculated (3 transfers). • by Device-R065"
-    },
-    {
-      "id": "L_1796742954936_0p2f",
-      "time": "2026-12-08 20:45:54",
-      "text": "Set final coins for SANDEEP: 2000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796742951637_90il",
-      "time": "2026-12-08 20:45:51",
-      "text": "Set final coins for MOHINI: 7000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796742940863_23cu",
-      "time": "2026-12-08 20:45:40",
-      "text": "Set final coins for RISHI: 5000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
