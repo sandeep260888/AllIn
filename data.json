@@ -2991,7 +2991,7 @@
     {
       "id": 1797599176295,
       "name": "GAGAN",
-      "buyIns": 8,
+      "buyIns": 9,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3021,7 +3021,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T15:52:18.871Z"
+    "heartbeatAt": "2026-12-18T15:58:06.954Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797609471032_uki0",
+      "time": "2026-12-18 21:27:51",
+      "text": "Buy-in increased for GAGAN: count = 9. • by Device-R065"
+    },
     {
       "id": "L_1797609123329_hvgs",
       "time": "2026-12-18 21:22:03",
@@ -5033,11 +5038,6 @@
       "id": "L_1796830144675_ytbz",
       "time": "2026-12-09 20:59:04",
       "text": "Set final coins for SANDEEP: 2270 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796830141867_wt8h",
-      "time": "2026-12-09 20:59:01",
-      "text": "Set final coins for ABHISHEK: 1000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
