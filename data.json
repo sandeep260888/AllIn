@@ -2994,13 +2994,20 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1797599538807,
+      "name": "RAVI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_mxszuzgnp2eggv",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T13:07:56.995Z"
+    "heartbeatAt": "2026-12-18T13:12:35.384Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3018,6 +3025,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797599538807_hgyv",
+      "time": "2026-12-18 18:42:18",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1797599260853_qniv",
       "time": "2026-12-18 18:37:40",
@@ -5012,11 +5024,6 @@
       "id": "L_1796820203862_29gx",
       "time": "2026-12-09 18:13:23",
       "text": "Started new session and claimed host. • by Device-R065"
-    },
-    {
-      "id": "L_1796820198536_owud",
-      "time": "2026-12-09 18:13:18",
-      "text": "Cleared active session dashboard. • by Device-R065"
     }
   ],
   "knownRoster": [
