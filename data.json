@@ -2991,7 +2991,7 @@
     {
       "id": 1797599176295,
       "name": "GAGAN",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3014,7 +3014,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T13:32:31.782Z"
+    "heartbeatAt": "2026-12-18T13:32:57.870Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3032,6 +3032,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797600762069_0jfw",
+      "time": "2026-12-18 19:02:42",
+      "text": "Buy-in increased for GAGAN: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1797600735682_40qz",
       "time": "2026-12-18 19:02:15",
@@ -5026,11 +5031,6 @@
       "id": "L_1796820594240_7ymw",
       "time": "2026-12-09 18:19:54",
       "text": "Buy-in increased for HARI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796820234902_8m5q",
-      "time": "2026-12-09 18:13:54",
-      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
