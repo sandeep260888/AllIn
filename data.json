@@ -2977,14 +2977,14 @@
     {
       "id": 1797598728851,
       "name": "AKSHAY",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
       "id": 1797598732485,
       "name": "KUNAL",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -2993,7 +2993,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T12:59:08.375Z"
+    "heartbeatAt": "2026-12-18T12:59:57.613Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3011,6 +3011,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797598781952_vbog",
+      "time": "2026-12-18 18:29:41",
+      "text": "Buy-in increased for AKSHAY: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1797598781069_z3j9",
+      "time": "2026-12-18 18:29:41",
+      "text": "Buy-in increased for KUNAL: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1797598732485_7wip",
       "time": "2026-12-18 18:28:52",
@@ -5000,16 +5010,6 @@
       "id": "L_1796742978062_p1r0",
       "time": "2026-12-08 20:46:18",
       "text": "Random picker chose KUNAL. • by Device-R065"
-    },
-    {
-      "id": "L_1796742973696_644k",
-      "time": "2026-12-08 20:46:13",
-      "text": "Published session — hosting released automatically. • by Device-R065"
-    },
-    {
-      "id": "L_1796742972376_n491",
-      "time": "2026-12-08 20:46:12",
-      "text": "Pushed live state to GitHub repo. • by Device-R065"
     }
   ],
   "knownRoster": [
