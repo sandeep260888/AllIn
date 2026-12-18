@@ -2963,7 +2963,7 @@
     {
       "id": 1797598712329,
       "name": "MOHINI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2991,7 +2991,7 @@
     {
       "id": 1797599176295,
       "name": "GAGAN",
-      "buyIns": 5,
+      "buyIns": 6,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3021,7 +3021,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T14:42:44.584Z"
+    "heartbeatAt": "2026-12-18T15:21:28.509Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797607280858_j3ne",
+      "time": "2026-12-18 20:51:20",
+      "text": "Buy-in increased for GAGAN: count = 6. • by Device-R065"
+    },
+    {
+      "id": "L_1797605898776_imj6",
+      "time": "2026-12-18 20:28:18",
+      "text": "Buy-in increased for MOHINI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1797604879538_q8zm",
       "time": "2026-12-18 20:11:19",
@@ -5028,16 +5038,6 @@
       "id": "L_1796830131909_62g0",
       "time": "2026-12-09 20:58:51",
       "text": "Set final coins for SANDEEP: 2170 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796829585880_pjsj",
-      "time": "2026-12-09 20:49:45",
-      "text": "Buy-in increased for HARI: count = 8. • by Device-R065"
-    },
-    {
-      "id": "L_1796828214532_o63b",
-      "time": "2026-12-09 20:26:54",
-      "text": "Buy-in increased for HARI: count = 7. • by Device-R065"
     }
   ],
   "knownRoster": [
