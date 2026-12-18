@@ -2991,7 +2991,7 @@
     {
       "id": 1797599176295,
       "name": "GAGAN",
-      "buyIns": 14,
+      "buyIns": 15,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3021,7 +3021,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T17:20:26.864Z"
+    "heartbeatAt": "2026-12-18T17:27:36.192Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797614581410_7bi7",
+      "time": "2026-12-18 22:53:01",
+      "text": "Buy-in increased for GAGAN: count = 15. • by Device-R065"
+    },
     {
       "id": "L_1797614205625_6odg",
       "time": "2026-12-18 22:46:45",
@@ -5033,11 +5038,6 @@
       "id": "L_1796881551581_6m01",
       "time": "2026-12-10 11:15:51",
       "text": "Pushed live state to GitHub repo. • by Device-R065"
-    },
-    {
-      "id": "L_1796881549597_7p7i",
-      "time": "2026-12-10 11:15:49",
-      "text": "Cleared active session dashboard. • by Device-R065"
     }
   ],
   "knownRoster": [
