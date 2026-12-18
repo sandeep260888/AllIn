@@ -2991,14 +2991,14 @@
     {
       "id": 1797599176295,
       "name": "GAGAN",
-      "buyIns": 12,
+      "buyIns": 13,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
       "id": 1797599538807,
       "name": "RAVI",
-      "buyIns": 5,
+      "buyIns": 6,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3021,7 +3021,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T16:36:43.790Z"
+    "heartbeatAt": "2026-12-18T16:51:58.624Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797612235821_y7i5",
+      "time": "2026-12-18 22:13:55",
+      "text": "Buy-in increased for RAVI: count = 6. • by Device-R065"
+    },
+    {
+      "id": "L_1797612101815_iapa",
+      "time": "2026-12-18 22:11:41",
+      "text": "Buy-in increased for GAGAN: count = 13. • by Device-R065"
+    },
     {
       "id": "L_1797611788024_9rw6",
       "time": "2026-12-18 22:06:28",
@@ -5028,16 +5038,6 @@
       "id": "L_1796881544221_87us",
       "time": "2026-12-10 11:15:44",
       "text": "Pushed live state to GitHub repo. • by Device-R065"
-    },
-    {
-      "id": "L_1796881539100_0nmu",
-      "time": "2026-12-10 11:15:39",
-      "text": "Saved session to database. • by Device-R065"
-    },
-    {
-      "id": "L_1796881522827_wccq",
-      "time": "2026-12-10 11:15:22",
-      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
     }
   ],
   "knownRoster": [
