@@ -3001,13 +3001,20 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1797600550535,
+      "name": "RISHI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_mxszuzgnp2eggv",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T13:23:20.666Z"
+    "heartbeatAt": "2026-12-18T13:29:26.226Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3025,6 +3032,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797600550535_t3fe",
+      "time": "2026-12-18 18:59:10",
+      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1797600184972_eoxi",
       "time": "2026-12-18 18:53:04",
@@ -5019,11 +5031,6 @@
       "id": "L_1796820226140_9eyl",
       "time": "2026-12-09 18:13:46",
       "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796820218804_0xsg",
-      "time": "2026-12-09 18:13:38",
-      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
