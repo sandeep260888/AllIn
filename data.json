@@ -2998,7 +2998,7 @@
     {
       "id": 1797599538807,
       "name": "RAVI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3021,7 +3021,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T16:19:29.131Z"
+    "heartbeatAt": "2026-12-18T16:22:54.768Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797610974330_ptqa",
+      "time": "2026-12-18 21:52:54",
+      "text": "Buy-in increased for RAVI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1797610768831_pc07",
       "time": "2026-12-18 21:49:28",
@@ -5033,11 +5038,6 @@
       "id": "L_1796830157022_13t6",
       "time": "2026-12-09 20:59:17",
       "text": "Settlement: KUNAL pays RISHI ₹185.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796830157020_5fr0",
-      "time": "2026-12-09 20:59:17",
-      "text": "Settlement: HARI pays RISHI ₹1115.00 • by Device-R065"
     }
   ],
   "knownRoster": [
