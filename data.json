@@ -3021,7 +3021,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T17:36:24.430Z"
+    "heartbeatAt": "2026-12-18T17:36:40.222Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797615384438_2222",
+      "time": "2026-12-18 23:06:24",
+      "text": "Set final coins for GAGAN: 1000 coins. • by Device-R065"
+    },
     {
       "id": "L_1797615368867_zb1c",
       "time": "2026-12-18 23:06:08",
@@ -5033,11 +5038,6 @@
       "id": "L_1796906718570_p4p9",
       "time": "2026-12-10 18:15:18",
       "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796906716169_hy01",
-      "time": "2026-12-10 18:15:16",
-      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
