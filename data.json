@@ -2987,13 +2987,20 @@
       "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1797599176295,
+      "name": "GAGAN",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_mxszuzgnp2eggv",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T12:59:57.613Z"
+    "heartbeatAt": "2026-12-18T13:06:32.456Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3011,6 +3018,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797599176295_ab20",
+      "time": "2026-12-18 18:36:16",
+      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1797598781952_vbog",
       "time": "2026-12-18 18:29:41",
@@ -5005,11 +5017,6 @@
       "id": "L_1796742978287_yihu",
       "time": "2026-12-08 20:46:18",
       "text": "Random picker chose SANDEEP. • by Device-R065"
-    },
-    {
-      "id": "L_1796742978062_p1r0",
-      "time": "2026-12-08 20:46:18",
-      "text": "Random picker chose KUNAL. • by Device-R065"
     }
   ],
   "knownRoster": [
