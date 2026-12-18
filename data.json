@@ -2972,14 +2972,14 @@
       "name": "HARI",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 11220
+      "cashOutCoins": 10500
     },
     {
       "id": 1797598728851,
       "name": "AKSHAY",
       "buyIns": 6,
       "buyInCoins": 1000,
-      "cashOutCoins": 11000
+      "cashOutCoins": 10400
     },
     {
       "id": 1797598732485,
@@ -3007,7 +3007,7 @@
       "name": "RISHI",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 8140
+      "cashOutCoins": 8090
     },
     {
       "id": 1797604879538,
@@ -3021,7 +3021,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T17:36:40.222Z"
+    "heartbeatAt": "2026-12-18T17:38:04.137Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,76 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797615471650_ipyu",
+      "time": "2026-12-18 23:07:51",
+      "text": "Settlement: SANDEEP pays MOHINI ₹500.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797615471648_f17t",
+      "time": "2026-12-18 23:07:51",
+      "text": "Settlement: RAVI pays MOHINI ₹250.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797615471647_holn",
+      "time": "2026-12-18 23:07:51",
+      "text": "Settlement: RAVI pays RISHI ₹1495.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797615471646_n6z5",
+      "time": "2026-12-18 23:07:51",
+      "text": "Settlement: GAGAN pays RISHI ₹50.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797615471644_ed2a",
+      "time": "2026-12-18 23:07:51",
+      "text": "Settlement: GAGAN pays AKSHAY ₹2200.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797615471642_ic1e",
+      "time": "2026-12-18 23:07:51",
+      "text": "Settlement: GAGAN pays HARI ₹4750.00 • by Device-R065"
+    },
+    {
+      "id": "L_1797615471640_xyby",
+      "time": "2026-12-18 23:07:51",
+      "text": "Settlement calculated (6 transfers). • by Device-R065"
+    },
+    {
+      "id": "L_1797615468543_v0sy",
+      "time": "2026-12-18 23:07:48",
+      "text": "Set final coins for RISHI: 8090 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797615463664_5boe",
+      "time": "2026-12-18 23:07:43",
+      "text": "Set final coins for RISHI: 8060 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797615459402_w0ln",
+      "time": "2026-12-18 23:07:39",
+      "text": "Set final coins for RISHI: 8070 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797615455351_w0yb",
+      "time": "2026-12-18 23:07:35",
+      "text": "Set final coins for RISHI: 8080 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797615440868_v9f4",
+      "time": "2026-12-18 23:07:20",
+      "text": "Set final coins for HARI: 10500 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797615431875_pkwj",
+      "time": "2026-12-18 23:07:11",
+      "text": "Set final coins for AKSHAY: 10400 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797615425184_li77",
+      "time": "2026-12-18 23:07:05",
+      "text": "Set final coins for AKSHAY: 10000 coins. • by Device-R065"
+    },
     {
       "id": "L_1797615384438_2222",
       "time": "2026-12-18 23:06:24",
@@ -4968,76 +5038,6 @@
       "id": "L_1796917011970_orbv",
       "time": "2026-12-10 21:06:51",
       "text": "Buy-in increased for RAVI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796917005348_7ibp",
-      "time": "2026-12-10 21:06:45",
-      "text": "Buy-in increased for RISHI: count = 7. • by Device-R065"
-    },
-    {
-      "id": "L_1796917003570_f5c6",
-      "time": "2026-12-10 21:06:43",
-      "text": "Buy-in increased for RISHI: count = 6. • by Device-R065"
-    },
-    {
-      "id": "L_1796917003249_3ig4",
-      "time": "2026-12-10 21:06:43",
-      "text": "Buy-in increased for RISHI: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1796917002920_ulie",
-      "time": "2026-12-10 21:06:42",
-      "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1796917002161_a6lo",
-      "time": "2026-12-10 21:06:42",
-      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1796916991029_klbg",
-      "time": "2026-12-10 21:06:31",
-      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
-    },
-    {
-      "id": "L_1796908813616_ssi0",
-      "time": "2026-12-10 18:50:13",
-      "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796908128546_j3cv",
-      "time": "2026-12-10 18:38:48",
-      "text": "Buy-in increased for MOHINI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796906792085_4vdz",
-      "time": "2026-12-10 18:16:32",
-      "text": "Auto-push failed: data.json does not match 22d76c15a01e8752db23c1fb3e52dfe21109fb50 • by Device-R065"
-    },
-    {
-      "id": "L_1796906779549_xozv",
-      "time": "2026-12-10 18:16:19",
-      "text": "Auto-push failed: data.json does not match 22d76c15a01e8752db23c1fb3e52dfe21109fb50 • by Device-R065"
-    },
-    {
-      "id": "L_1796906766563_76b4",
-      "time": "2026-12-10 18:16:06",
-      "text": "Auto-push failed: data.json does not match 22d76c15a01e8752db23c1fb3e52dfe21109fb50 • by Device-R065"
-    },
-    {
-      "id": "L_1796906724095_bfme",
-      "time": "2026-12-10 18:15:24",
-      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796906721353_vhkz",
-      "time": "2026-12-10 18:15:21",
-      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796906718570_p4p9",
-      "time": "2026-12-10 18:15:18",
-      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
