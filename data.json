@@ -3005,7 +3005,7 @@
     {
       "id": 1797600550535,
       "name": "RISHI",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3021,7 +3021,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T15:58:06.954Z"
+    "heartbeatAt": "2026-12-18T16:05:33.893Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797609917904_k2t5",
+      "time": "2026-12-18 21:35:17",
+      "text": "Buy-in increased for RISHI: count = 5. • by Device-R065"
+    },
     {
       "id": "L_1797609471032_uki0",
       "time": "2026-12-18 21:27:51",
@@ -5033,11 +5038,6 @@
       "id": "L_1796830146859_qrqx",
       "time": "2026-12-09 20:59:06",
       "text": "Set final coins for RISHI: 6600 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796830144675_ytbz",
-      "time": "2026-12-09 20:59:04",
-      "text": "Set final coins for SANDEEP: 2270 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
