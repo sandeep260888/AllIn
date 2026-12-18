@@ -2959,9 +2959,42 @@
       ]
     }
   ],
-  "activePlayers": [],
-  "activeSessionId": null,
-  "activeHost": null,
+  "activePlayers": [
+    {
+      "id": 1797598712329,
+      "name": "MOHINI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1797598715443,
+      "name": "HARI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1797598728851,
+      "name": "AKSHAY",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1797598732485,
+      "name": "KUNAL",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    }
+  ],
+  "activeSessionId": "S_mxszuzgnp2eggv",
+  "activeHost": {
+    "deviceId": "dev_19asr065",
+    "deviceName": "Device-R065",
+    "heartbeatAt": "2026-12-18T12:59:08.375Z"
+  },
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -2978,6 +3011,31 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797598732485_7wip",
+      "time": "2026-12-18 18:28:52",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797598728852_9c2v",
+      "time": "2026-12-18 18:28:48",
+      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797598715443_1h5i",
+      "time": "2026-12-18 18:28:35",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797598712329_0tzz",
+      "time": "2026-12-18 18:28:32",
+      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797598712328_peuq",
+      "time": "2026-12-18 18:28:32",
+      "text": "Started new session and claimed host. • by Device-R065"
+    },
     {
       "id": "L_1797598675639_wpwx",
       "time": "2026-12-18 18:27:55",
@@ -4952,31 +5010,6 @@
       "id": "L_1796742972376_n491",
       "time": "2026-12-08 20:46:12",
       "text": "Pushed live state to GitHub repo. • by Device-R065"
-    },
-    {
-      "id": "L_1796742969320_rzqm",
-      "time": "2026-12-08 20:46:09",
-      "text": "Saved session to database. • by Device-R065"
-    },
-    {
-      "id": "L_1796742957106_1pgx",
-      "time": "2026-12-08 20:45:57",
-      "text": "Settlement: KUNAL pays AKSHAY ₹500.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796742957105_pp84",
-      "time": "2026-12-08 20:45:57",
-      "text": "Settlement: KUNAL pays MOHINI ₹2000.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796742957105_dp02",
-      "time": "2026-12-08 20:45:57",
-      "text": "Settlement: HARI pays RISHI ₹1000.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796742957103_z73b",
-      "time": "2026-12-08 20:45:57",
-      "text": "Settlement calculated (3 transfers). • by Device-R065"
     }
   ],
   "knownRoster": [
