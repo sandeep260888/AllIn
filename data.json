@@ -2991,7 +2991,7 @@
     {
       "id": 1797599176295,
       "name": "GAGAN",
-      "buyIns": 10,
+      "buyIns": 12,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3021,7 +3021,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T16:19:27.091Z"
+    "heartbeatAt": "2026-12-18T16:19:29.131Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797610768831_pc07",
+      "time": "2026-12-18 21:49:28",
+      "text": "Buy-in increased for GAGAN: count = 12. • by Device-R065"
+    },
+    {
+      "id": "L_1797610768181_pex8",
+      "time": "2026-12-18 21:49:28",
+      "text": "Buy-in increased for GAGAN: count = 11. • by Device-R065"
+    },
     {
       "id": "L_1797610602700_fgw8",
       "time": "2026-12-18 21:46:42",
@@ -5028,16 +5038,6 @@
       "id": "L_1796830157020_5fr0",
       "time": "2026-12-09 20:59:17",
       "text": "Settlement: HARI pays RISHI ₹1115.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796830157018_mc7l",
-      "time": "2026-12-09 20:59:17",
-      "text": "Settlement: HARI pays RAVI ₹2885.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796830157015_5djf",
-      "time": "2026-12-09 20:59:17",
-      "text": "Settlement calculated (5 transfers). • by Device-R065"
     }
   ],
   "knownRoster": [
