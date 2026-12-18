@@ -2963,7 +2963,7 @@
     {
       "id": 1797598712329,
       "name": "MOHINI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3014,7 +3014,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T14:06:57.534Z"
+    "heartbeatAt": "2026-12-18T14:19:43.435Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3032,6 +3032,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797603575749_0p4t",
+      "time": "2026-12-18 19:49:35",
+      "text": "Buy-in increased for MOHINI: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1797603573495_epen",
+      "time": "2026-12-18 19:49:33",
+      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
+    },
+    {
+      "id": "L_1797603572751_re9f",
+      "time": "2026-12-18 19:49:32",
+      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
+    },
     {
       "id": "L_1797602817476_kn2v",
       "time": "2026-12-18 19:36:57",
@@ -5016,21 +5031,6 @@
       "id": "L_1796825756453_rtnn",
       "time": "2026-12-09 19:45:56",
       "text": "Set final coins for AKSHAY: 3 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796825752760_6wwu",
-      "time": "2026-12-09 19:45:52",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by Device-R065"
-    },
-    {
-      "id": "L_1796825171071_p0uk",
-      "time": "2026-12-09 19:36:11",
-      "text": "Buy-in increased for HARI: count = 6. • by Device-R065"
-    },
-    {
-      "id": "L_1796825155591_5hf1",
-      "time": "2026-12-09 19:35:55",
-      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
     }
   ],
   "knownRoster": [
