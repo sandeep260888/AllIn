@@ -2972,7 +2972,7 @@
       "name": "HARI",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 11220
     },
     {
       "id": 1797598728851,
@@ -3021,7 +3021,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T17:27:36.192Z"
+    "heartbeatAt": "2026-12-18T17:35:43.540Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797615326926_5w8j",
+      "time": "2026-12-18 23:05:26",
+      "text": "Set final coins for HARI: 11220 coins. • by Device-R065"
+    },
     {
       "id": "L_1797614581410_7bi7",
       "time": "2026-12-18 22:53:01",
@@ -5033,11 +5038,6 @@
       "id": "L_1796906683669_8ytz",
       "time": "2026-12-10 18:14:43",
       "text": "Manual refresh synchronized with GitHub. • by Device-R065"
-    },
-    {
-      "id": "L_1796881551581_6m01",
-      "time": "2026-12-10 11:15:51",
-      "text": "Pushed live state to GitHub repo. • by Device-R065"
     }
   ],
   "knownRoster": [
