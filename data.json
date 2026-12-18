@@ -1,6 +1,60 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_mxszuzgnp2eggv",
+      "date": "2026-12-18T17:38:25.342Z",
+      "entries": [
+        {
+          "name": "MOHINI",
+          "investedCoins": 4000,
+          "finalCoins": 5500,
+          "netVal": 750
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 1000,
+          "finalCoins": 10500,
+          "netVal": 4750
+        },
+        {
+          "name": "AKSHAY",
+          "investedCoins": 6000,
+          "finalCoins": 10400,
+          "netVal": 2200
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 3000,
+          "finalCoins": 3000,
+          "netVal": 0
+        },
+        {
+          "name": "GAGAN",
+          "investedCoins": 15000,
+          "finalCoins": 1000,
+          "netVal": -7000
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 6000,
+          "finalCoins": 2510,
+          "netVal": -1745
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 5000,
+          "finalCoins": 8090,
+          "netVal": 1545
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 2000,
+          "finalCoins": 1000,
+          "netVal": -500
+        }
+      ]
+    },
+    {
       "sessionId": "S_mxrjusq98120y6",
       "date": "2026-12-17T15:02:06.448Z",
       "entries": [
@@ -3021,7 +3075,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T17:38:04.137Z"
+    "heartbeatAt": "2026-12-18T17:38:26.321Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3093,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797615505342_vks6",
+      "time": "2026-12-18 23:08:25",
+      "text": "Saved session to database. • by Device-R065"
+    },
     {
       "id": "L_1797615471650_ipyu",
       "time": "2026-12-18 23:07:51",
@@ -5033,11 +5092,6 @@
       "id": "L_1796917012304_t16m",
       "time": "2026-12-10 21:06:52",
       "text": "Buy-in increased for RAVI: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1796917011970_orbv",
-      "time": "2026-12-10 21:06:51",
-      "text": "Buy-in increased for RAVI: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
