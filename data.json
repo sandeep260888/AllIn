@@ -2986,7 +2986,7 @@
       "name": "KUNAL",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 3000
     },
     {
       "id": 1797599176295,
@@ -3014,7 +3014,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T14:22:48.551Z"
+    "heartbeatAt": "2026-12-18T14:32:08.566Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3032,6 +3032,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797604312412_0482",
+      "time": "2026-12-18 20:01:52",
+      "text": "Set final coins for KUNAL: 3000 coins. • by Device-R065"
+    },
     {
       "id": "L_1797603752485_jgw2",
       "time": "2026-12-18 19:52:32",
@@ -5026,11 +5031,6 @@
       "id": "L_1796826093910_r5zw",
       "time": "2026-12-09 19:51:33",
       "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1796825760325_mwn2",
-      "time": "2026-12-09 19:46:00",
-      "text": "Set final coins for AKSHAY: 3360 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
