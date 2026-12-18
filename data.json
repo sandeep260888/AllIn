@@ -2977,7 +2977,7 @@
     {
       "id": 1797598728851,
       "name": "AKSHAY",
-      "buyIns": 5,
+      "buyIns": 6,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -2991,7 +2991,7 @@
     {
       "id": 1797599176295,
       "name": "GAGAN",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3005,7 +3005,7 @@
     {
       "id": 1797600550535,
       "name": "RISHI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3014,7 +3014,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T13:41:36.759Z"
+    "heartbeatAt": "2026-12-18T13:47:23.006Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3032,6 +3032,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797601642988_92t0",
+      "time": "2026-12-18 19:17:22",
+      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1797601303376_o3ir",
+      "time": "2026-12-18 19:11:43",
+      "text": "Buy-in increased for GAGAN: count = 5. • by Device-R065"
+    },
+    {
+      "id": "L_1797601300543_z1uw",
+      "time": "2026-12-18 19:11:40",
+      "text": "Buy-in increased for AKSHAY: count = 6. • by Device-R065"
+    },
     {
       "id": "L_1797601280860_ox3h",
       "time": "2026-12-18 19:11:20",
@@ -5016,21 +5031,6 @@
       "id": "L_1796823777228_cwgc",
       "time": "2026-12-09 19:12:57",
       "text": "Buy-in increased for HARI: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1796822218467_r4f0",
-      "time": "2026-12-09 18:46:58",
-      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796821879785_uiae",
-      "time": "2026-12-09 18:41:19",
-      "text": "Buy-in increased for SANDEEP: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1796821565618_vvv3",
-      "time": "2026-12-09 18:36:05",
-      "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
