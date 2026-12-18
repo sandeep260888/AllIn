@@ -2984,7 +2984,7 @@
     {
       "id": 1797598732485,
       "name": "KUNAL",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3000,7 +3000,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T13:06:32.456Z"
+    "heartbeatAt": "2026-12-18T13:07:56.995Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3018,6 +3018,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797599260853_qniv",
+      "time": "2026-12-18 18:37:40",
+      "text": "Buy-in increased for KUNAL: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1797599176295_ab20",
       "time": "2026-12-18 18:36:16",
@@ -5012,11 +5017,6 @@
       "id": "L_1796820198536_owud",
       "time": "2026-12-09 18:13:18",
       "text": "Cleared active session dashboard. • by Device-R065"
-    },
-    {
-      "id": "L_1796742978287_yihu",
-      "time": "2026-12-08 20:46:18",
-      "text": "Random picker chose SANDEEP. • by Device-R065"
     }
   ],
   "knownRoster": [
