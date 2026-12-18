@@ -2979,7 +2979,7 @@
       "name": "AKSHAY",
       "buyIns": 6,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 11000
     },
     {
       "id": 1797598732485,
@@ -3014,7 +3014,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T14:32:08.566Z"
+    "heartbeatAt": "2026-12-18T14:35:16.888Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3032,6 +3032,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797604500966_6su1",
+      "time": "2026-12-18 20:05:00",
+      "text": "Set final coins for AKSHAY: 11000 coins. • by Device-R065"
+    },
     {
       "id": "L_1797604312412_0482",
       "time": "2026-12-18 20:01:52",
@@ -5026,11 +5031,6 @@
       "id": "L_1796827490690_u5os",
       "time": "2026-12-09 20:14:50",
       "text": "Buy-in increased for KUNAL: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796826093910_r5zw",
-      "time": "2026-12-09 19:51:33",
-      "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
     }
   ],
   "knownRoster": [
