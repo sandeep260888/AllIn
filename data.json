@@ -3072,11 +3072,7 @@
     }
   ],
   "activeSessionId": "S_mxszuzgnp2eggv",
-  "activeHost": {
-    "deviceId": "dev_19asr065",
-    "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T17:38:26.321Z"
-  },
+  "activeHost": null,
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -3093,6 +3089,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797615509584_ux4c",
+      "time": "2026-12-18 23:08:29",
+      "text": "Published session — hosting released automatically. • by Device-R065"
+    },
+    {
+      "id": "L_1797615508491_178x",
+      "time": "2026-12-18 23:08:28",
+      "text": "Pushed live state to GitHub repo. • by Device-R065"
+    },
     {
       "id": "L_1797615505342_vks6",
       "time": "2026-12-18 23:08:25",
@@ -5082,16 +5088,6 @@
       "id": "L_1796917013586_ifm3",
       "time": "2026-12-10 21:06:53",
       "text": "Buy-in increased for RAVI: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1796917013345_65eu",
-      "time": "2026-12-10 21:06:53",
-      "text": "Buy-in increased for RAVI: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1796917012304_t16m",
-      "time": "2026-12-10 21:06:52",
-      "text": "Buy-in increased for RAVI: count = 3. • by Device-R065"
     }
   ],
   "knownRoster": [
