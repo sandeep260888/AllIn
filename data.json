@@ -2965,7 +2965,7 @@
       "name": "MOHINI",
       "buyIns": 4,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 5500
     },
     {
       "id": 1797598715443,
@@ -2993,35 +2993,35 @@
       "name": "GAGAN",
       "buyIns": 15,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 1000
     },
     {
       "id": 1797599538807,
       "name": "RAVI",
       "buyIns": 6,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2510
     },
     {
       "id": 1797600550535,
       "name": "RISHI",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 8140
     },
     {
       "id": 1797604879538,
       "name": "SANDEEP",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 1000
     }
   ],
   "activeSessionId": "S_mxszuzgnp2eggv",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-18T17:35:43.540Z"
+    "heartbeatAt": "2026-12-18T17:36:24.430Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3039,6 +3039,26 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797615368867_zb1c",
+      "time": "2026-12-18 23:06:08",
+      "text": "Set final coins for SANDEEP: 1000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797615363934_qkog",
+      "time": "2026-12-18 23:06:03",
+      "text": "Set final coins for MOHINI: 5500 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797615361434_h3a5",
+      "time": "2026-12-18 23:06:01",
+      "text": "Set final coins for RAVI: 2510 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797615352114_i47m",
+      "time": "2026-12-18 23:05:52",
+      "text": "Set final coins for RISHI: 8140 coins. • by Device-R065"
+    },
     {
       "id": "L_1797615326926_5w8j",
       "time": "2026-12-18 23:05:26",
@@ -5018,26 +5038,6 @@
       "id": "L_1796906716169_hy01",
       "time": "2026-12-10 18:15:16",
       "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796906711145_r1ze",
-      "time": "2026-12-10 18:15:11",
-      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796906705357_y0bf",
-      "time": "2026-12-10 18:15:05",
-      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1796906705354_diku",
-      "time": "2026-12-10 18:15:05",
-      "text": "Started new session and claimed host. • by Device-R065"
-    },
-    {
-      "id": "L_1796906683669_8ytz",
-      "time": "2026-12-10 18:14:43",
-      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
     }
   ],
   "knownRoster": [
