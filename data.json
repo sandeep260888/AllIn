@@ -3019,7 +3019,7 @@
       "name": "RISHI",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 6500
+      "cashOutCoins": 6000
     },
     {
       "id": 1797858648943,
@@ -3075,7 +3075,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-21T16:14:52.168Z"
+    "heartbeatAt": "2026-12-21T16:17:19.028Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3093,6 +3093,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797869823315_fax2",
+      "time": "2026-12-21 21:47:03",
+      "text": "Set final coins for RISHI: 6000 coins. • by Device-R065"
+    },
     {
       "id": "L_1797869676382_1fhv",
       "time": "2026-12-21 21:44:36",
@@ -5087,11 +5092,6 @@
       "id": "L_1796917191081_wp2h",
       "time": "2026-12-10 21:09:51",
       "text": "Settlement: RAVI pays MOHINI ₹820.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796917191081_bbsv",
-      "time": "2026-12-10 21:09:51",
-      "text": "Settlement: RISHI pays MOHINI ₹130.00 • by Device-R065"
     }
   ],
   "knownRoster": [
