@@ -3066,7 +3066,7 @@
     {
       "id": 1797859792737,
       "name": "GAGAN",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3075,7 +3075,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-21T15:44:28.523Z"
+    "heartbeatAt": "2026-12-21T16:04:38.239Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3093,6 +3093,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797869062356_cpsx",
+      "time": "2026-12-21 21:34:22",
+      "text": "Buy-in increased for GAGAN: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1797867852635_zguj",
       "time": "2026-12-21 21:14:12",
@@ -5087,11 +5092,6 @@
       "id": "L_1796917168557_salz",
       "time": "2026-12-10 21:09:28",
       "text": "Set final coins for HARI: 4500 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796917165625_zaly",
-      "time": "2026-12-10 21:09:25",
-      "text": "Set final coins for MOHINI: 3900 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
