@@ -3052,7 +3052,7 @@
     {
       "id": 1797858663268,
       "name": "MOHINI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3075,7 +3075,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-21T15:19:03.568Z"
+    "heartbeatAt": "2026-12-21T15:26:11.096Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3093,6 +3093,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797866754710_qyqe",
+      "time": "2026-12-21 20:55:54",
+      "text": "Buy-in increased for MOHINI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1797866327823_z0e3",
       "time": "2026-12-21 20:48:47",
@@ -5087,11 +5092,6 @@
       "id": "L_1796917156574_pv4x",
       "time": "2026-12-10 21:09:16",
       "text": "Buy-in increased for RAVI: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1796917156373_4r48",
-      "time": "2026-12-10 21:09:16",
-      "text": "Buy-in increased for RAVI: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
