@@ -3017,7 +3017,7 @@
     {
       "id": 1797858645434,
       "name": "RISHI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3075,7 +3075,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-21T14:08:24.981Z"
+    "heartbeatAt": "2026-12-21T14:21:42.477Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3093,6 +3093,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797862886511_vjkd",
+      "time": "2026-12-21 19:51:26",
+      "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1797862088740_nu1x",
       "time": "2026-12-21 19:38:08",
@@ -5087,11 +5092,6 @@
       "id": "L_1796917152041_j1r1",
       "time": "2026-12-10 21:09:12",
       "text": "Buy-in increased for RISHI: count = 6. • by Device-R065"
-    },
-    {
-      "id": "L_1796917151690_om7r",
-      "time": "2026-12-10 21:09:11",
-      "text": "Buy-in increased for RISHI: count = 5. • by Device-R065"
     }
   ],
   "knownRoster": [
