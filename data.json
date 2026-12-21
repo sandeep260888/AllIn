@@ -3024,7 +3024,7 @@
     {
       "id": 1797858648943,
       "name": "SANDEEP",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3075,7 +3075,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-21T13:34:35.643Z"
+    "heartbeatAt": "2026-12-21T13:49:49.345Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3093,6 +3093,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797860972769_rr6l",
+      "time": "2026-12-21 19:19:32",
+      "text": "Buy-in increased for SANDEEP: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1797860059177_g3yv",
       "time": "2026-12-21 19:04:19",
@@ -5087,11 +5092,6 @@
       "id": "L_1796917104705_jfor",
       "time": "2026-12-10 21:08:24",
       "text": "Pushed live state to GitHub repo. • by Device-R065"
-    },
-    {
-      "id": "L_1796917102001_t5nk",
-      "time": "2026-12-10 21:08:22",
-      "text": "Saved session to database. • by Device-R065"
     }
   ],
   "knownRoster": [
