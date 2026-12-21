@@ -3040,7 +3040,7 @@
       "name": "RAVI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 4750
+      "cashOutCoins": 4000
     },
     {
       "id": 1797858659935,
@@ -3075,7 +3075,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-21T16:17:19.028Z"
+    "heartbeatAt": "2026-12-21T16:17:41.750Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3093,6 +3093,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797869849047_clag",
+      "time": "2026-12-21 21:47:29",
+      "text": "Switched entry mode to ₹ Value. • by Device-R065"
+    },
+    {
+      "id": "L_1797869846347_w1l7",
+      "time": "2026-12-21 21:47:26",
+      "text": "Set final coins for RAVI: 4000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797869841241_3ffv",
+      "time": "2026-12-21 21:47:21",
+      "text": "Set final coins for RAVI: 4 coins. • by Device-R065"
+    },
     {
       "id": "L_1797869823315_fax2",
       "time": "2026-12-21 21:47:03",
@@ -5077,21 +5092,6 @@
       "id": "L_1796917200245_lmbt",
       "time": "2026-12-10 21:10:00",
       "text": "Pushed live state to GitHub repo. • by Device-R065"
-    },
-    {
-      "id": "L_1796917196310_u3d2",
-      "time": "2026-12-10 21:09:56",
-      "text": "Saved session to database. • by Device-R065"
-    },
-    {
-      "id": "L_1796917191082_8cq7",
-      "time": "2026-12-10 21:09:51",
-      "text": "Settlement: RAVI pays KUNAL ₹560.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796917191081_wp2h",
-      "time": "2026-12-10 21:09:51",
-      "text": "Settlement: RAVI pays MOHINI ₹820.00 • by Device-R065"
     }
   ],
   "knownRoster": [
