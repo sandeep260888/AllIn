@@ -3015,64 +3015,61 @@
   ],
   "activePlayers": [
     {
-      "id": 1797598712329,
-      "name": "MOHINI",
-      "buyIns": 4,
+      "id": 1797858645434,
+      "name": "RISHI",
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 5500
+      "cashOutCoins": 0
     },
     {
-      "id": 1797598715443,
+      "id": 1797858648943,
+      "name": "SANDEEP",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1797858653993,
+      "name": "ABHISHEK",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1797858657010,
+      "name": "RAVI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1797858659935,
+      "name": "AKSHAY",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1797858663268,
+      "name": "MOHINI",
+      "buyIns": 2,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1797858670018,
       "name": "HARI",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 10500
-    },
-    {
-      "id": 1797598728851,
-      "name": "AKSHAY",
-      "buyIns": 6,
-      "buyInCoins": 1000,
-      "cashOutCoins": 10400
-    },
-    {
-      "id": 1797598732485,
-      "name": "KUNAL",
-      "buyIns": 3,
-      "buyInCoins": 1000,
-      "cashOutCoins": 3000
-    },
-    {
-      "id": 1797599176295,
-      "name": "GAGAN",
-      "buyIns": 15,
-      "buyInCoins": 1000,
-      "cashOutCoins": 1000
-    },
-    {
-      "id": 1797599538807,
-      "name": "RAVI",
-      "buyIns": 6,
-      "buyInCoins": 1000,
-      "cashOutCoins": 2510
-    },
-    {
-      "id": 1797600550535,
-      "name": "RISHI",
-      "buyIns": 5,
-      "buyInCoins": 1000,
-      "cashOutCoins": 8090
-    },
-    {
-      "id": 1797604879538,
-      "name": "SANDEEP",
-      "buyIns": 2,
-      "buyInCoins": 1000,
-      "cashOutCoins": 1000
+      "cashOutCoins": 0
     }
   ],
-  "activeSessionId": "S_mxszuzgnp2eggv",
-  "activeHost": null,
+  "activeSessionId": "S_mxxam94mjhform",
+  "activeHost": {
+    "deviceId": "dev_19asr065",
+    "deviceName": "Device-R065",
+    "heartbeatAt": "2026-12-21T13:11:33.026Z"
+  },
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -3089,6 +3086,66 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797858675526_94jw",
+      "time": "2026-12-21 18:41:15",
+      "text": "Buy-in increased for MOHINI: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1797858670018_qu36",
+      "time": "2026-12-21 18:41:10",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797858663268_8isl",
+      "time": "2026-12-21 18:41:03",
+      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797858659935_ck4q",
+      "time": "2026-12-21 18:40:59",
+      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797858657010_gh41",
+      "time": "2026-12-21 18:40:57",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797858653993_a2r3",
+      "time": "2026-12-21 18:40:53",
+      "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797858648943_k4is",
+      "time": "2026-12-21 18:40:48",
+      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797858645434_1952",
+      "time": "2026-12-21 18:40:45",
+      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1797858645431_dmbn",
+      "time": "2026-12-21 18:40:45",
+      "text": "Started new session and claimed host. • by Device-R065"
+    },
+    {
+      "id": "L_1797858635627_jazh",
+      "time": "2026-12-21 18:40:35",
+      "text": "Cleared active session dashboard. • by Device-R065"
+    },
+    {
+      "id": "L_1797858628649_hgmr",
+      "time": "2026-12-21 18:40:28",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
+    {
+      "id": "L_1797615513494_7qnd",
+      "time": "2026-12-18 23:08:33",
+      "text": "Pushed live state to GitHub repo. • by Device-R065"
+    },
     {
       "id": "L_1797615509584_ux4c",
       "time": "2026-12-18 23:08:29",
@@ -5028,66 +5085,6 @@
       "id": "L_1796917093485_p31t",
       "time": "2026-12-10 21:08:13",
       "text": "Settlement: RISHI pays MOHINI ₹175.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796917093483_msd2",
-      "time": "2026-12-10 21:08:13",
-      "text": "Settlement: RISHI pays SANDEEP ₹1225.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796917093481_i7os",
-      "time": "2026-12-10 21:08:13",
-      "text": "Settlement: RISHI pays HARI ₹1750.00 • by Device-R065"
-    },
-    {
-      "id": "L_1796917093479_eopp",
-      "time": "2026-12-10 21:08:13",
-      "text": "Settlement calculated (5 transfers). • by Device-R065"
-    },
-    {
-      "id": "L_1796917091337_rhj1",
-      "time": "2026-12-10 21:08:11",
-      "text": "Set final coins for MOHINI: 3900 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796917081649_oocq",
-      "time": "2026-12-10 21:08:01",
-      "text": "Set final coins for MOHINI: 3 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796917062512_sz52",
-      "time": "2026-12-10 21:07:42",
-      "text": "Set final coins for KUNAL: 2120 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796917052929_xrvd",
-      "time": "2026-12-10 21:07:32",
-      "text": "Set final coins for SANDEEP: 4450 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796917042791_m1pf",
-      "time": "2026-12-10 21:07:22",
-      "text": "Set final coins for HARI: 4500 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796917029628_jboa",
-      "time": "2026-12-10 21:07:09",
-      "text": "Set final coins for RISHI: 700 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796917025437_teum",
-      "time": "2026-12-10 21:07:05",
-      "text": "Set final coins for RAVI: 2330 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796917014970_tcxw",
-      "time": "2026-12-10 21:06:54",
-      "text": "Buy-in increased for SANDEEP: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1796917013586_ifm3",
-      "time": "2026-12-10 21:06:53",
-      "text": "Buy-in increased for RAVI: count = 5. • by Device-R065"
     }
   ],
   "knownRoster": [
