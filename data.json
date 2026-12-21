@@ -3052,7 +3052,7 @@
     {
       "id": 1797858663268,
       "name": "MOHINI",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3075,7 +3075,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-21T15:26:11.096Z"
+    "heartbeatAt": "2026-12-21T15:36:55.430Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3093,6 +3093,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797867398932_wwlp",
+      "time": "2026-12-21 21:06:38",
+      "text": "Buy-in increased for MOHINI: count = 5. • by Device-R065"
+    },
+    {
+      "id": "L_1797867006514_3ctm",
+      "time": "2026-12-21 21:00:06",
+      "text": "Switched entry mode to Coins. • by Device-R065"
+    },
+    {
+      "id": "L_1797867003357_tciy",
+      "time": "2026-12-21 21:00:03",
+      "text": "Switched entry mode to ₹ Value. • by Device-R065"
+    },
     {
       "id": "L_1797866754710_qyqe",
       "time": "2026-12-21 20:55:54",
@@ -5077,21 +5092,6 @@
       "id": "L_1796917162658_s2nc",
       "time": "2026-12-10 21:09:22",
       "text": "Set final coins for RISHI: 700 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796917156957_hr37",
-      "time": "2026-12-10 21:09:16",
-      "text": "Buy-in increased for RAVI: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1796917156765_ao9a",
-      "time": "2026-12-10 21:09:16",
-      "text": "Buy-in increased for RAVI: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1796917156574_pv4x",
-      "time": "2026-12-10 21:09:16",
-      "text": "Buy-in increased for RAVI: count = 3. • by Device-R065"
     }
   ],
   "knownRoster": [
