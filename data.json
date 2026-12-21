@@ -3024,7 +3024,7 @@
     {
       "id": 1797858648943,
       "name": "SANDEEP",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3075,7 +3075,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-21T15:36:55.430Z"
+    "heartbeatAt": "2026-12-21T15:44:28.523Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3093,6 +3093,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797867852635_zguj",
+      "time": "2026-12-21 21:14:12",
+      "text": "Buy-in increased for SANDEEP: count = 5. • by Device-R065"
+    },
     {
       "id": "L_1797867398932_wwlp",
       "time": "2026-12-21 21:06:38",
@@ -5087,11 +5092,6 @@
       "id": "L_1796917165625_zaly",
       "time": "2026-12-10 21:09:25",
       "text": "Set final coins for MOHINI: 3900 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1796917162658_s2nc",
-      "time": "2026-12-10 21:09:22",
-      "text": "Set final coins for RISHI: 700 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
