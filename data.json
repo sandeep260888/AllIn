@@ -3092,7 +3092,7 @@
     {
       "id": 1797945758342,
       "name": "SANDEEP",
-      "buyIns": 7,
+      "buyIns": 8,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T15:24:12.445Z"
+    "heartbeatAt": "2026-12-22T15:24:21.908Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797953053285_j93d",
+      "time": "2026-12-22 20:54:13",
+      "text": "Buy-in increased for SANDEEP: count = 8. • by kunal mac"
+    },
     {
       "id": "L_1797952747397_x2fz",
       "time": "2026-12-22 20:49:07",
@@ -5141,11 +5146,6 @@
       "id": "L_1797006705706_n0gj",
       "time": "2026-12-11 22:01:45",
       "text": "Buy-in increased for RISHI: count = 7. • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797004947926_roa5",
-      "time": "2026-12-11 21:32:27",
-      "text": "Buy-in increased for RAVI: count = 7. • by Device-Z3O6"
     }
   ],
   "knownRoster": [
