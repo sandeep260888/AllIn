@@ -3120,7 +3120,7 @@
     {
       "id": 1797949447624,
       "name": "GAGAN",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T14:31:56.421Z"
+    "heartbeatAt": "2026-12-22T14:36:17.323Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797950161707_k09z",
+      "time": "2026-12-22 20:06:01",
+      "text": "Buy-in increased for GAGAN: count = 2. • by kunal mac"
+    },
     {
       "id": "L_1797949900620_0ylb",
       "time": "2026-12-22 20:01:40",
@@ -5141,11 +5146,6 @@
       "id": "L_1797003406893_10tl",
       "time": "2026-12-11 21:06:46",
       "text": "Buy-in increased for RAVI: count = 6. • by Device-R065"
-    },
-    {
-      "id": "L_1797003203618_ttoj",
-      "time": "2026-12-11 21:03:23",
-      "text": "Set final coins for HARI: 5000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
