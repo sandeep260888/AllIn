@@ -3092,7 +3092,7 @@
     {
       "id": 1797945758342,
       "name": "SANDEEP",
-      "buyIns": 6,
+      "buyIns": 7,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3120,7 +3120,7 @@
     {
       "id": 1797949447624,
       "name": "GAGAN",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T15:06:21.151Z"
+    "heartbeatAt": "2026-12-22T15:19:16.095Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797952747397_x2fz",
+      "time": "2026-12-22 20:49:07",
+      "text": "Buy-in increased for GAGAN: count = 3. • by kunal mac"
+    },
+    {
+      "id": "L_1797952745527_avff",
+      "time": "2026-12-22 20:49:05",
+      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
+    },
+    {
+      "id": "L_1797951983728_2egn",
+      "time": "2026-12-22 20:36:23",
+      "text": "Buy-in increased for SANDEEP: count = 7. • by kunal mac"
+    },
     {
       "id": "L_1797951151968_vndd",
       "time": "2026-12-22 20:22:31",
@@ -5131,21 +5146,6 @@
       "id": "L_1797004947926_roa5",
       "time": "2026-12-11 21:32:27",
       "text": "Buy-in increased for RAVI: count = 7. • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797004813194_wfso",
-      "time": "2026-12-11 21:30:13",
-      "text": "Buy-in increased for RISHI: count = 6. • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797004584947_svr3",
-      "time": "2026-12-11 21:26:24",
-      "text": "Set final coins for AKSHAY: 10700 coins. • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797004573796_6moa",
-      "time": "2026-12-11 21:26:13",
-      "text": "Set final coins for AKSHAY: 1700 coins. • by Device-Z3O6"
     }
   ],
   "knownRoster": [
