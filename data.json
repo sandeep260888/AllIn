@@ -3120,7 +3120,7 @@
     {
       "id": 1797949447624,
       "name": "GAGAN",
-      "buyIns": 6,
+      "buyIns": 7,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T15:28:08.262Z"
+    "heartbeatAt": "2026-12-22T15:36:36.121Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797953680753_ge67",
+      "time": "2026-12-22 21:04:40",
+      "text": "Buy-in increased for GAGAN: count = 7. • by kunal mac"
+    },
+    {
+      "id": "L_1797953680520_u9ny",
+      "time": "2026-12-22 21:04:40",
+      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
+    },
+    {
+      "id": "L_1797953289453_xzf1",
+      "time": "2026-12-22 20:58:09",
+      "text": "Buy-in increased for GAGAN: count = 6. • by kunal mac"
+    },
     {
       "id": "L_1797953174717_4zgs",
       "time": "2026-12-22 20:56:14",
@@ -5131,21 +5146,6 @@
       "id": "L_1797007414126_3djv",
       "time": "2026-12-11 22:13:34",
       "text": "Settlement: ALOK pays SANDEEP ₹2500.00 • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007414124_6q13",
-      "time": "2026-12-11 22:13:34",
-      "text": "Settlement: RISHI pays SANDEEP ₹3500.00 • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007414121_rk3h",
-      "time": "2026-12-11 22:13:34",
-      "text": "Settlement calculated (8 transfers). • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007408872_sgfs",
-      "time": "2026-12-11 22:13:28",
-      "text": "Set final coins for SANDEEP: 13460 coins. • by Device-Z3O6"
     }
   ],
   "knownRoster": [
