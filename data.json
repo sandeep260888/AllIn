@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T16:33:36.940Z"
+    "heartbeatAt": "2026-12-22T16:33:51.214Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,76 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797957225490_91hd",
+      "time": "2026-12-22 22:03:45",
+      "text": "Settlement: MOHINI pays KUNAL ₹1500.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957225489_i550",
+      "time": "2026-12-22 22:03:45",
+      "text": "Settlement: SANDEEP pays KUNAL ₹1780.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957225488_gqb9",
+      "time": "2026-12-22 22:03:45",
+      "text": "Settlement: SANDEEP pays RAVI ₹140.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957225487_021e",
+      "time": "2026-12-22 22:03:45",
+      "text": "Settlement: RISHI pays RAVI ₹3360.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957225486_z522",
+      "time": "2026-12-22 22:03:45",
+      "text": "Settlement: RISHI pays HARI ₹1640.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957225485_svt1",
+      "time": "2026-12-22 22:03:45",
+      "text": "Settlement: GAGAN pays HARI ₹5635.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957225484_kksq",
+      "time": "2026-12-22 22:03:45",
+      "text": "Settlement calculated (6 transfers). • by kunal mac"
+    },
+    {
+      "id": "L_1797957219482_ty1p",
+      "time": "2026-12-22 22:03:39",
+      "text": "Settlement: MOHINI pays KUNAL ₹1500.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957219481_b5tg",
+      "time": "2026-12-22 22:03:39",
+      "text": "Settlement: SANDEEP pays KUNAL ₹1780.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957219480_5c84",
+      "time": "2026-12-22 22:03:39",
+      "text": "Settlement: SANDEEP pays RAVI ₹140.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957219478_j7r1",
+      "time": "2026-12-22 22:03:39",
+      "text": "Settlement: RISHI pays RAVI ₹3360.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957219477_pf3l",
+      "time": "2026-12-22 22:03:39",
+      "text": "Settlement: RISHI pays HARI ₹1640.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957219476_18z8",
+      "time": "2026-12-22 22:03:39",
+      "text": "Settlement: GAGAN pays HARI ₹5635.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957219475_qsw7",
+      "time": "2026-12-22 22:03:39",
+      "text": "Settlement calculated (6 transfers). • by kunal mac"
+    },
     {
       "id": "L_1797957215575_ar3e",
       "time": "2026-12-22 22:03:35",
@@ -5076,76 +5146,6 @@
       "id": "L_1797040824133_bz3o",
       "time": "2026-12-12 07:30:24",
       "text": "Settlement calculated (4 transfers). • by Rishi phone"
-    },
-    {
-      "id": "L_1797040805471_rhhn",
-      "time": "2026-12-12 07:30:05",
-      "text": "Set final coins for RISHI: 17910 coins. • by Rishi phone"
-    },
-    {
-      "id": "L_1797040737227_k8us",
-      "time": "2026-12-12 07:28:57",
-      "text": "Set final coins for ABHISHEK: 1330 coins. • by Rishi phone"
-    },
-    {
-      "id": "L_1797040729793_fcrs",
-      "time": "2026-12-12 07:28:49",
-      "text": "Set final coins for RAVI: 2760 coins. • by Rishi phone"
-    },
-    {
-      "id": "L_1797039746654_mdff",
-      "time": "2026-12-12 07:12:26",
-      "text": "Buy-in increased for ABHISHEK: count = 11. • by Rishi phone"
-    },
-    {
-      "id": "L_1797037229096_m4wt",
-      "time": "2026-12-12 06:30:29",
-      "text": "Set final coins for HARI: 9000 coins. • by Rishi phone"
-    },
-    {
-      "id": "L_1797036915863_2jqg",
-      "time": "2026-12-12 06:25:15",
-      "text": "Buy-in increased for RAVI: count = 15. • by Rishi phone"
-    },
-    {
-      "id": "L_1797036915698_7lzw",
-      "time": "2026-12-12 06:25:15",
-      "text": "Buy-in increased for RAVI: count = 14. • by Rishi phone"
-    },
-    {
-      "id": "L_1797034862564_0gvr",
-      "time": "2026-12-12 05:51:02",
-      "text": "Buy-in increased for RAVI: count = 13. • by Rishi phone"
-    },
-    {
-      "id": "L_1797034261626_yu14",
-      "time": "2026-12-12 05:41:01",
-      "text": "Buy-in increased for ABHISHEK: count = 10. • by Rishi phone"
-    },
-    {
-      "id": "L_1797034012400_lo66",
-      "time": "2026-12-12 05:36:52",
-      "text": "Buy-in increased for RAVI: count = 12. • by Rishi phone"
-    },
-    {
-      "id": "L_1797033857466_a4p1",
-      "time": "2026-12-12 05:34:17",
-      "text": "Buy-in increased for RAVI: count = 11. • by Rishi phone"
-    },
-    {
-      "id": "L_1797032574602_88lb",
-      "time": "2026-12-12 05:12:54",
-      "text": "Buy-in increased for RAVI: count = 10. • by Rishi phone"
-    },
-    {
-      "id": "L_1797032415764_p3zn",
-      "time": "2026-12-12 05:10:15",
-      "text": "Buy-in increased for ABHISHEK: count = 9. • by Rishi phone"
-    },
-    {
-      "id": "L_1797031535144_2zjd",
-      "time": "2026-12-12 04:55:35",
-      "text": "Buy-in increased for ABHISHEK: count = 8. • by Rishi phone"
     }
   ],
   "knownRoster": [
