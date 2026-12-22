@@ -3120,7 +3120,7 @@
     {
       "id": 1797949447624,
       "name": "GAGAN",
-      "buyIns": 10,
+      "buyIns": 13,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T16:16:20.907Z"
+    "heartbeatAt": "2026-12-22T16:21:05.569Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797956449999_aw5a",
+      "time": "2026-12-22 21:50:49",
+      "text": "Buy-in increased for GAGAN: count = 13. • by kunal mac"
+    },
+    {
+      "id": "L_1797956187610_jxtu",
+      "time": "2026-12-22 21:46:27",
+      "text": "Buy-in increased for GAGAN: count = 12. • by kunal mac"
+    },
+    {
+      "id": "L_1797956187292_z40x",
+      "time": "2026-12-22 21:46:27",
+      "text": "Buy-in increased for GAGAN: count = 11. • by kunal mac"
+    },
     {
       "id": "L_1797956170083_f8rm",
       "time": "2026-12-22 21:46:10",
@@ -5131,21 +5146,6 @@
       "id": "L_1797013260465_diaz",
       "time": "2026-12-11 23:51:00",
       "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1797013250191_n4wy",
-      "time": "2026-12-11 23:50:50",
-      "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1797013250185_hn99",
-      "time": "2026-12-11 23:50:50",
-      "text": "Started new session and claimed host. • by Rishi phone"
-    },
-    {
-      "id": "L_1797013241292_cr9j",
-      "time": "2026-12-11 23:50:41",
-      "text": "Cleared active session dashboard. • by Rishi phone"
     }
   ],
   "knownRoster": [
