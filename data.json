@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T16:33:51.214Z"
+    "heartbeatAt": "2026-12-22T16:34:35.359Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797957271838_wzd0",
+      "time": "2026-12-22 22:04:31",
+      "text": "Random picker chose RISHI. • by kunal mac"
+    },
+    {
+      "id": "L_1797957271663_54m3",
+      "time": "2026-12-22 22:04:31",
+      "text": "Random picker chose MOHINI. • by kunal mac"
+    },
+    {
+      "id": "L_1797957271472_pl9p",
+      "time": "2026-12-22 22:04:31",
+      "text": "Random picker chose RISHI. • by kunal mac"
+    },
     {
       "id": "L_1797957225490_91hd",
       "time": "2026-12-22 22:03:45",
@@ -5131,21 +5146,6 @@
       "id": "L_1797040824138_n2s1",
       "time": "2026-12-12 07:30:24",
       "text": "Settlement: ABHISHEK pays HARI ₹2500.00 • by Rishi phone"
-    },
-    {
-      "id": "L_1797040824137_rcly",
-      "time": "2026-12-12 07:30:24",
-      "text": "Settlement: ABHISHEK pays RISHI ₹2335.00 • by Rishi phone"
-    },
-    {
-      "id": "L_1797040824136_lnkf",
-      "time": "2026-12-12 07:30:24",
-      "text": "Settlement: RAVI pays RISHI ₹6120.00 • by Rishi phone"
-    },
-    {
-      "id": "L_1797040824133_bz3o",
-      "time": "2026-12-12 07:30:24",
-      "text": "Settlement calculated (4 transfers). • by Rishi phone"
     }
   ],
   "knownRoster": [
