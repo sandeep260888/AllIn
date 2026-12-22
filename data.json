@@ -3080,7 +3080,7 @@
       "name": "MOHINI",
       "buyIns": 4,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 1000
     },
     {
       "id": 1797945755284,
@@ -3094,42 +3094,42 @@
       "name": "SANDEEP",
       "buyIns": 7,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 3160
     },
     {
       "id": 1797945764412,
       "name": "RAVI",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 9000
     },
     {
       "id": 1797945770779,
       "name": "HARI",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 16700
     },
     {
       "id": 1797945774562,
       "name": "KUNAL",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 7560
     },
     {
       "id": 1797949447624,
       "name": "GAGAN",
       "buyIns": 13,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2000
     }
   ],
   "activeSessionId": "S_mxyqh041tt6sky",
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T16:30:27.998Z"
+    "heartbeatAt": "2026-12-22T16:32:27.626Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,76 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797957136903_c5qk",
+      "time": "2026-12-22 22:02:16",
+      "text": "Settlement: MOHINI pays KUNAL ₹1500.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957136900_zsdz",
+      "time": "2026-12-22 22:02:16",
+      "text": "Settlement: SANDEEP pays KUNAL ₹1570.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957136898_1m1x",
+      "time": "2026-12-22 22:02:16",
+      "text": "Settlement: SANDEEP pays RAVI ₹350.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957136895_766g",
+      "time": "2026-12-22 22:02:16",
+      "text": "Settlement: RISHI pays RAVI ₹3150.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957136892_a155",
+      "time": "2026-12-22 22:02:16",
+      "text": "Settlement: RISHI pays HARI ₹1850.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957136889_7qaj",
+      "time": "2026-12-22 22:02:16",
+      "text": "Settlement: GAGAN pays HARI ₹5500.00 • by kunal mac"
+    },
+    {
+      "id": "L_1797957136885_qzlx",
+      "time": "2026-12-22 22:02:16",
+      "text": "Settlement calculated (6 transfers). • by kunal mac"
+    },
+    {
+      "id": "L_1797957131996_ahid",
+      "time": "2026-12-22 22:02:11",
+      "text": "Set final coins for KUNAL: 7560 coins. • by kunal mac"
+    },
+    {
+      "id": "L_1797957120202_mkxu",
+      "time": "2026-12-22 22:02:00",
+      "text": "Set final coins for SANDEEP: 3160 coins. • by kunal mac"
+    },
+    {
+      "id": "L_1797957118037_t7bc",
+      "time": "2026-12-22 22:01:58",
+      "text": "Set final coins for RISHI: 0 coins. • by kunal mac"
+    },
+    {
+      "id": "L_1797957110222_ii7l",
+      "time": "2026-12-22 22:01:50",
+      "text": "Set final coins for RAVI: 9000 coins. • by kunal mac"
+    },
+    {
+      "id": "L_1797957099910_0rfe",
+      "time": "2026-12-22 22:01:39",
+      "text": "Set final coins for HARI: 16700 coins. • by kunal mac"
+    },
+    {
+      "id": "L_1797957091680_540a",
+      "time": "2026-12-22 22:01:31",
+      "text": "Set final coins for GAGAN: 2000 coins. • by kunal mac"
+    },
+    {
+      "id": "L_1797957083836_3znr",
+      "time": "2026-12-22 22:01:23",
+      "text": "Set final coins for MOHINI: 1000 coins. • by kunal mac"
+    },
     {
       "id": "L_1797957012228_1fai",
       "time": "2026-12-22 22:00:12",
@@ -5076,76 +5146,6 @@
       "id": "L_1797021897789_l95u",
       "time": "2026-12-12 02:14:57",
       "text": "Buy-in increased for RAVI: count = 7. • by Rishi phone"
-    },
-    {
-      "id": "L_1797020336110_m189",
-      "time": "2026-12-12 01:48:56",
-      "text": "Buy-in increased for RAVI: count = 6. • by Rishi phone"
-    },
-    {
-      "id": "L_1797020112751_x1z4",
-      "time": "2026-12-12 01:45:12",
-      "text": "Buy-in increased for SANDEEP: count = 3. • by Rishi phone"
-    },
-    {
-      "id": "L_1797019733953_32u6",
-      "time": "2026-12-12 01:38:53",
-      "text": "Buy-in increased for RAVI: count = 5. • by Rishi phone"
-    },
-    {
-      "id": "L_1797019356079_zjst",
-      "time": "2026-12-12 01:32:36",
-      "text": "Buy-in increased for RAVI: count = 4. • by Rishi phone"
-    },
-    {
-      "id": "L_1797018466157_q1xh",
-      "time": "2026-12-12 01:17:46",
-      "text": "Buy-in increased for SANDEEP: count = 2. • by Rishi phone"
-    },
-    {
-      "id": "L_1797017782864_oxfj",
-      "time": "2026-12-12 01:06:22",
-      "text": "Buy-in increased for ABHISHEK: count = 5. • by Rishi phone"
-    },
-    {
-      "id": "L_1797017689163_5jdo",
-      "time": "2026-12-12 01:04:49",
-      "text": "Buy-in increased for RAVI: count = 3. • by Rishi phone"
-    },
-    {
-      "id": "L_1797016845139_su4t",
-      "time": "2026-12-12 00:50:45",
-      "text": "Buy-in increased for ABHISHEK: count = 4. • by Rishi phone"
-    },
-    {
-      "id": "L_1797015954346_1tm3",
-      "time": "2026-12-12 00:35:54",
-      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1797015209779_ofu7",
-      "time": "2026-12-12 00:23:29",
-      "text": "Buy-in increased for ABHISHEK: count = 3. • by Rishi phone"
-    },
-    {
-      "id": "L_1797013827831_tfq9",
-      "time": "2026-12-12 00:00:27",
-      "text": "Buy-in increased for RAVI: count = 2. • by Rishi phone"
-    },
-    {
-      "id": "L_1797013286422_vzst",
-      "time": "2026-12-11 23:51:26",
-      "text": "Buy-in increased for ABHISHEK: count = 2. • by Rishi phone"
-    },
-    {
-      "id": "L_1797013271787_kd8s",
-      "time": "2026-12-11 23:51:11",
-      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1797013267586_3c6p",
-      "time": "2026-12-11 23:51:07",
-      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Rishi phone"
     }
   ],
   "knownRoster": [
