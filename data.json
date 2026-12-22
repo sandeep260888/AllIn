@@ -3092,7 +3092,7 @@
     {
       "id": 1797945758342,
       "name": "SANDEEP",
-      "buyIns": 8,
+      "buyIns": 7,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3120,7 +3120,7 @@
     {
       "id": 1797949447624,
       "name": "GAGAN",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T15:24:21.908Z"
+    "heartbeatAt": "2026-12-22T15:24:28.702Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797953065103_t724",
+      "time": "2026-12-22 20:54:25",
+      "text": "Buy-in increased for GAGAN: count = 4. • by kunal mac"
+    },
+    {
+      "id": "L_1797953064004_h84v",
+      "time": "2026-12-22 20:54:24",
+      "text": "Buy-in decreased for SANDEEP: count = 7. • by kunal mac"
+    },
     {
       "id": "L_1797953053285_j93d",
       "time": "2026-12-22 20:54:13",
@@ -5136,16 +5146,6 @@
       "id": "L_1797007314069_1o7n",
       "time": "2026-12-11 22:11:54",
       "text": "Set final coins for RAVI: 3080 coins. • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007286137_4kr0",
-      "time": "2026-12-11 22:11:26",
-      "text": "Set final coins for KUNAL: 3500 coins. • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797006705706_n0gj",
-      "time": "2026-12-11 22:01:45",
-      "text": "Buy-in increased for RISHI: count = 7. • by Device-Z3O6"
     }
   ],
   "knownRoster": [
