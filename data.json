@@ -3108,7 +3108,7 @@
       "name": "HARI",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 16700
+      "cashOutCoins": 16550
     },
     {
       "id": 1797945774562,
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T16:33:21.798Z"
+    "heartbeatAt": "2026-12-22T16:33:36.940Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797957215575_ar3e",
+      "time": "2026-12-22 22:03:35",
+      "text": "Set final coins for HARI: 16550 coins. • by kunal mac"
+    },
+    {
+      "id": "L_1797957205566_frfl",
+      "time": "2026-12-22 22:03:25",
+      "text": "Switched entry mode to ₹ Value. • by kunal mac"
+    },
     {
       "id": "L_1797957201571_jdo8",
       "time": "2026-12-22 22:03:21",
@@ -5136,16 +5146,6 @@
       "id": "L_1797031535144_2zjd",
       "time": "2026-12-12 04:55:35",
       "text": "Buy-in increased for ABHISHEK: count = 8. • by Rishi phone"
-    },
-    {
-      "id": "L_1797028010312_cn8i",
-      "time": "2026-12-12 03:56:50",
-      "text": "Buy-in increased for ABHISHEK: count = 7. • by Rishi phone"
-    },
-    {
-      "id": "L_1797027153619_t331",
-      "time": "2026-12-12 03:42:33",
-      "text": "Buy-in increased for ABHISHEK: count = 6. • by Rishi phone"
     }
   ],
   "knownRoster": [
