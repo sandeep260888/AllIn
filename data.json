@@ -3078,7 +3078,7 @@
     {
       "id": 1797945752433,
       "name": "MOHINI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T16:21:05.569Z"
+    "heartbeatAt": "2026-12-22T16:30:27.998Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797957012228_1fai",
+      "time": "2026-12-22 22:00:12",
+      "text": "Buy-in increased for MOHINI: count = 4. • by kunal mac"
+    },
     {
       "id": "L_1797956449999_aw5a",
       "time": "2026-12-22 21:50:49",
@@ -5141,11 +5146,6 @@
       "id": "L_1797013267586_3c6p",
       "time": "2026-12-11 23:51:07",
       "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1797013260465_diaz",
-      "time": "2026-12-11 23:51:00",
-      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Rishi phone"
     }
   ],
   "knownRoster": [
