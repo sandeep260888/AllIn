@@ -3092,7 +3092,7 @@
     {
       "id": 1797945758342,
       "name": "SANDEEP",
-      "buyIns": 5,
+      "buyIns": 6,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T14:52:30.744Z"
+    "heartbeatAt": "2026-12-22T15:06:21.151Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797951151968_vndd",
+      "time": "2026-12-22 20:22:31",
+      "text": "Buy-in increased for SANDEEP: count = 6. • by kunal mac"
+    },
     {
       "id": "L_1797950620399_jizx",
       "time": "2026-12-22 20:13:40",
@@ -5141,11 +5146,6 @@
       "id": "L_1797004573796_6moa",
       "time": "2026-12-11 21:26:13",
       "text": "Set final coins for AKSHAY: 1700 coins. • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797003479249_noeu",
-      "time": "2026-12-11 21:07:59",
-      "text": "Stopped hosting. • by Device-R065"
     }
   ],
   "knownRoster": [
