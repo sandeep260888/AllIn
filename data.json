@@ -3071,7 +3071,7 @@
     {
       "id": 1797945746413,
       "name": "RISHI",
-      "buyIns": 7,
+      "buyIns": 10,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3120,7 +3120,7 @@
     {
       "id": 1797949447624,
       "name": "GAGAN",
-      "buyIns": 8,
+      "buyIns": 10,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T15:38:22.277Z"
+    "heartbeatAt": "2026-12-22T16:08:53.137Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,36 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797955725061_icra",
+      "time": "2026-12-22 21:38:45",
+      "text": "Buy-in increased for RISHI: count = 10. • by kunal mac"
+    },
+    {
+      "id": "L_1797955724719_o71k",
+      "time": "2026-12-22 21:38:44",
+      "text": "Buy-in increased for RISHI: count = 9. • by kunal mac"
+    },
+    {
+      "id": "L_1797955724329_irak",
+      "time": "2026-12-22 21:38:44",
+      "text": "Buy-in increased for RISHI: count = 8. • by kunal mac"
+    },
+    {
+      "id": "L_1797955721923_6517",
+      "time": "2026-12-22 21:38:41",
+      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
+    },
+    {
+      "id": "L_1797953954629_0gzo",
+      "time": "2026-12-22 21:09:14",
+      "text": "Buy-in increased for GAGAN: count = 10. • by kunal mac"
+    },
+    {
+      "id": "L_1797953920957_v95j",
+      "time": "2026-12-22 21:08:40",
+      "text": "Buy-in increased for GAGAN: count = 9. • by kunal mac"
+    },
     {
       "id": "L_1797953802606_o4q3",
       "time": "2026-12-22 21:06:42",
@@ -5116,36 +5146,6 @@
       "id": "L_1797012369726_j0hb",
       "time": "2026-12-11 23:36:09",
       "text": "Saved session to database. • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007414133_ktfi",
-      "time": "2026-12-11 22:13:34",
-      "text": "Settlement: MOHINI pays KUNAL ₹320.00 • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007414132_yv7h",
-      "time": "2026-12-11 22:13:34",
-      "text": "Settlement: ABHISHEK pays KUNAL ₹430.00 • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007414130_2sob",
-      "time": "2026-12-11 22:13:34",
-      "text": "Settlement: ABHISHEK pays HARI ₹620.00 • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007414129_jpsf",
-      "time": "2026-12-11 22:13:34",
-      "text": "Settlement: RAVI pays HARI ₹380.00 • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007414128_srme",
-      "time": "2026-12-11 22:13:34",
-      "text": "Settlement: RAVI pays AKSHAY ₹1350.00 • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007414127_0maj",
-      "time": "2026-12-11 22:13:34",
-      "text": "Settlement: RAVI pays SANDEEP ₹230.00 • by Device-Z3O6"
     }
   ],
   "knownRoster": [
