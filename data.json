@@ -3108,7 +3108,7 @@
       "name": "HARI",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 16670
+      "cashOutCoins": 16700
     },
     {
       "id": 1797945774562,
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T16:33:04.100Z"
+    "heartbeatAt": "2026-12-22T16:33:21.798Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797957201571_jdo8",
+      "time": "2026-12-22 22:03:21",
+      "text": "Set final coins for HARI: 16700 coins. • by kunal mac"
+    },
+    {
+      "id": "L_1797957186220_36z2",
+      "time": "2026-12-22 22:03:06",
+      "text": "Set final coins for HARI: 16 coins. • by kunal mac"
+    },
     {
       "id": "L_1797957168517_9th4",
       "time": "2026-12-22 22:02:48",
@@ -5136,16 +5146,6 @@
       "id": "L_1797027153619_t331",
       "time": "2026-12-12 03:42:33",
       "text": "Buy-in increased for ABHISHEK: count = 6. • by Rishi phone"
-    },
-    {
-      "id": "L_1797024038755_gqjs",
-      "time": "2026-12-12 02:50:38",
-      "text": "Buy-in increased for RAVI: count = 9. • by Rishi phone"
-    },
-    {
-      "id": "L_1797023147309_7pbm",
-      "time": "2026-12-12 02:35:47",
-      "text": "Buy-in increased for RAVI: count = 8. • by Rishi phone"
     }
   ],
   "knownRoster": [
