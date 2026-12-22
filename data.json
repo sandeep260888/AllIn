@@ -3116,13 +3116,20 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1797949447624,
+      "name": "GAGAN",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_mxyqh041tt6sky",
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T14:24:01.136Z"
+    "heartbeatAt": "2026-12-22T14:28:50.623Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3140,6 +3147,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797949447624_tehp",
+      "time": "2026-12-22 19:54:07",
+      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by kunal mac"
+    },
     {
       "id": "L_1797948973942_y167",
       "time": "2026-12-22 19:46:13",
@@ -5134,11 +5146,6 @@
       "id": "L_1797002249943_ad3t",
       "time": "2026-12-11 20:47:29",
       "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1797001784510_kmgi",
-      "time": "2026-12-11 20:39:44",
-      "text": "Buy-in increased for AKSHAY: count = 8. • by Device-R065"
     }
   ],
   "knownRoster": [
