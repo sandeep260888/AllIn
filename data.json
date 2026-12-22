@@ -1,6 +1,60 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_mxyqh041tt6sky",
+      "date": "2026-12-22T16:35:14.340Z",
+      "entries": [
+        {
+          "name": "RISHI",
+          "investedCoins": 10000,
+          "finalCoins": 0,
+          "netVal": -5000
+        },
+        {
+          "name": "MOHINI",
+          "investedCoins": 4000,
+          "finalCoins": 1000,
+          "netVal": -1500
+        },
+        {
+          "name": "AKSHAY",
+          "investedCoins": 3000,
+          "finalCoins": 3000,
+          "netVal": 0
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 7000,
+          "finalCoins": 3160,
+          "netVal": -1920
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 2000,
+          "finalCoins": 9000,
+          "netVal": 3500
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 2000,
+          "finalCoins": 16550,
+          "netVal": 7275
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 1000,
+          "finalCoins": 7560,
+          "netVal": 3280
+        },
+        {
+          "name": "GAGAN",
+          "investedCoins": 13000,
+          "finalCoins": 1730,
+          "netVal": -5635
+        }
+      ]
+    },
+    {
       "sessionId": "S_mxxam94mjhform",
       "date": "2026-12-21T16:20:03.327Z",
       "entries": [
@@ -3129,7 +3183,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T16:34:35.359Z"
+    "heartbeatAt": "2026-12-22T16:35:14.938Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3201,36 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797957314341_qqax",
+      "time": "2026-12-22 22:05:14",
+      "text": "Saved session to database. • by kunal mac"
+    },
+    {
+      "id": "L_1797957282513_xzxg",
+      "time": "2026-12-22 22:04:42",
+      "text": "Random picker chose HARI. • by kunal mac"
+    },
+    {
+      "id": "L_1797957282138_o37s",
+      "time": "2026-12-22 22:04:42",
+      "text": "Random picker chose AKSHAY. • by kunal mac"
+    },
+    {
+      "id": "L_1797957281820_s20g",
+      "time": "2026-12-22 22:04:41",
+      "text": "Random picker chose HARI. • by kunal mac"
+    },
+    {
+      "id": "L_1797957281383_gswj",
+      "time": "2026-12-22 22:04:41",
+      "text": "Random picker chose HARI. • by kunal mac"
+    },
+    {
+      "id": "L_1797957277424_7dk3",
+      "time": "2026-12-22 22:04:37",
+      "text": "Pushed live state to GitHub repo. • by kunal mac"
+    },
     {
       "id": "L_1797957271838_wzd0",
       "time": "2026-12-22 22:04:31",
@@ -5116,36 +5200,6 @@
       "id": "L_1797073900777_s567",
       "time": "2026-12-12 16:41:40",
       "text": "Random picker chose ABHISHEK. • by Device-R065"
-    },
-    {
-      "id": "L_1797073888292_rv5i",
-      "time": "2026-12-12 16:41:28",
-      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
-    },
-    {
-      "id": "L_1797047306483_5ivp",
-      "time": "2026-12-12 09:18:26",
-      "text": "Updated existing session in database. • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797041169691_7vyi",
-      "time": "2026-12-12 07:36:09",
-      "text": "Saved session to database. • by Rishi phone"
-    },
-    {
-      "id": "L_1797041121240_7e3n",
-      "time": "2026-12-12 07:35:21",
-      "text": "Pushed live state to GitHub repo. • by Rishi phone"
-    },
-    {
-      "id": "L_1797040824140_l7rs",
-      "time": "2026-12-12 07:30:24",
-      "text": "Settlement: SANDEEP pays HARI ₹1500.00 • by Rishi phone"
-    },
-    {
-      "id": "L_1797040824138_n2s1",
-      "time": "2026-12-12 07:30:24",
-      "text": "Settlement: ABHISHEK pays HARI ₹2500.00 • by Rishi phone"
     }
   ],
   "knownRoster": [
