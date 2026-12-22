@@ -3120,7 +3120,7 @@
     {
       "id": 1797949447624,
       "name": "GAGAN",
-      "buyIns": 7,
+      "buyIns": 8,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T15:36:38.386Z"
+    "heartbeatAt": "2026-12-22T15:38:22.277Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797953802606_o4q3",
+      "time": "2026-12-22 21:06:42",
+      "text": "Buy-in increased for GAGAN: count = 8. • by kunal mac"
+    },
     {
       "id": "L_1797953680753_ge67",
       "time": "2026-12-22 21:04:40",
@@ -5141,11 +5146,6 @@
       "id": "L_1797007414127_0maj",
       "time": "2026-12-11 22:13:34",
       "text": "Settlement: RAVI pays SANDEEP ₹230.00 • by Device-Z3O6"
-    },
-    {
-      "id": "L_1797007414126_3djv",
-      "time": "2026-12-11 22:13:34",
-      "text": "Settlement: ALOK pays SANDEEP ₹2500.00 • by Device-Z3O6"
     }
   ],
   "knownRoster": [
