@@ -3078,7 +3078,7 @@
     {
       "id": 1797945752433,
       "name": "MOHINI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3129,7 +3129,7 @@
   "activeHost": {
     "deviceId": "dev_l12jujk6",
     "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T16:09:00.680Z"
+    "heartbeatAt": "2026-12-22T16:16:20.907Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3147,6 +3147,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1797956170083_f8rm",
+      "time": "2026-12-22 21:46:10",
+      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
+    },
+    {
+      "id": "L_1797956037369_sqkl",
+      "time": "2026-12-22 21:43:57",
+      "text": "Buy-in increased for MOHINI: count = 3. • by kunal mac"
+    },
     {
       "id": "L_1797955725061_icra",
       "time": "2026-12-22 21:38:45",
@@ -5136,16 +5146,6 @@
       "id": "L_1797013241292_cr9j",
       "time": "2026-12-11 23:50:41",
       "text": "Cleared active session dashboard. • by Rishi phone"
-    },
-    {
-      "id": "L_1797013214741_xux0",
-      "time": "2026-12-11 23:50:14",
-      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
-    },
-    {
-      "id": "L_1797012369726_j0hb",
-      "time": "2026-12-11 23:36:09",
-      "text": "Saved session to database. • by Device-Z3O6"
     }
   ],
   "knownRoster": [
