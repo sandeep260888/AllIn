@@ -3153,7 +3153,7 @@
     {
       "id": 1798030033905,
       "name": "YATNASH",
-      "buyIns": 6,
+      "buyIns": 7,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3167,7 +3167,7 @@
     {
       "id": 1798030465897,
       "name": "RISHI",
-      "buyIns": 3,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T14:57:04.144Z"
+    "heartbeatAt": "2026-12-23T15:18:37.682Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798039101812_478j",
+      "time": "2026-12-23 20:48:21",
+      "text": "Buy-in increased for YATNASH: count = 7. • by Device-R065"
+    },
+    {
+      "id": "L_1798039100712_ah9l",
+      "time": "2026-12-23 20:48:20",
+      "text": "Buy-in increased for RISHI: count = 5. • by Device-R065"
+    },
+    {
+      "id": "L_1798039089306_hd2q",
+      "time": "2026-12-23 20:48:09",
+      "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1798037807609_lyyy",
       "time": "2026-12-23 20:26:47",
@@ -5178,21 +5193,6 @@
       "id": "L_1797265012271_dtcb",
       "time": "2026-12-14 21:46:52",
       "text": "Settlement: AKSHAY pays GAGAN ₹250.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797265012269_yqp6",
-      "time": "2026-12-14 21:46:52",
-      "text": "Settlement: AKSHAY pays KUNAL ₹1500.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797265012266_5639",
-      "time": "2026-12-14 21:46:52",
-      "text": "Settlement calculated (5 transfers). • by Device-R065"
-    },
-    {
-      "id": "L_1797265009066_rwny",
-      "time": "2026-12-14 21:46:49",
-      "text": "Set final coins for HARI: 5990 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
