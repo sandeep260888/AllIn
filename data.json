@@ -3167,7 +3167,7 @@
     {
       "id": 1798030465897,
       "name": "RISHI",
-      "buyIns": 7,
+      "buyIns": 10,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T15:41:11.507Z"
+    "heartbeatAt": "2026-12-23T15:41:38.717Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798040482813_3eux",
+      "time": "2026-12-23 21:11:22",
+      "text": "Buy-in increased for RISHI: count = 10. • by Device-R065"
+    },
+    {
+      "id": "L_1798040482162_rtv8",
+      "time": "2026-12-23 21:11:22",
+      "text": "Buy-in increased for RISHI: count = 9. • by Device-R065"
+    },
+    {
+      "id": "L_1798040481637_ifgp",
+      "time": "2026-12-23 21:11:21",
+      "text": "Buy-in increased for RISHI: count = 8. • by Device-R065"
+    },
     {
       "id": "L_1798040455912_vkj5",
       "time": "2026-12-23 21:10:55",
@@ -5178,21 +5193,6 @@
       "id": "L_1797265083204_l8tm",
       "time": "2026-12-14 21:48:03",
       "text": "Published session — hosting released automatically. • by Device-R065"
-    },
-    {
-      "id": "L_1797265082126_j2mm",
-      "time": "2026-12-14 21:48:02",
-      "text": "Pushed live state to GitHub repo. • by Device-R065"
-    },
-    {
-      "id": "L_1797265079610_0yu2",
-      "time": "2026-12-14 21:47:59",
-      "text": "Saved session to database. • by Device-R065"
-    },
-    {
-      "id": "L_1797265012275_4nby",
-      "time": "2026-12-14 21:46:52",
-      "text": "Settlement: RAVI pays HARI ₹370.00 • by Device-R065"
     }
   ],
   "knownRoster": [
