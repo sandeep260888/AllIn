@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T15:59:36.033Z"
+    "heartbeatAt": "2026-12-23T15:59:54.694Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798041579103_5sxf",
+      "time": "2026-12-23 21:29:39",
+      "text": "Set final coins for KUNAL: 3600 coins. • by Device-R065"
+    },
     {
       "id": "L_1798041559960_j3qr",
       "time": "2026-12-23 21:29:19",
@@ -5188,11 +5193,6 @@
       "id": "L_1797340723729_apey",
       "time": "2026-12-15 18:48:43",
       "text": "Started new session and claimed host. • by Device-R065"
-    },
-    {
-      "id": "L_1797340717774_xhls",
-      "time": "2026-12-15 18:48:37",
-      "text": "Cleared active session dashboard. • by Device-R065"
     }
   ],
   "knownRoster": [
