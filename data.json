@@ -3134,49 +3134,49 @@
       "name": "ABHISHEK",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 5390
     },
     {
       "id": 1798029551488,
       "name": "RAVI",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2440
     },
     {
       "id": 1798029554529,
       "name": "HARI",
       "buyIns": 8,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 14000
     },
     {
       "id": 1798030033905,
       "name": "YATNASH",
       "buyIns": 7,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 6170
     },
     {
       "id": 1798030327159,
       "name": "KUNAL",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 3600
     },
     {
       "id": 1798030465897,
       "name": "RISHI",
       "buyIns": 10,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2000
     }
   ],
   "activeSessionId": "S_my04d7h1oowdtx",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T15:41:38.717Z"
+    "heartbeatAt": "2026-12-23T15:59:36.033Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,31 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798041559960_j3qr",
+      "time": "2026-12-23 21:29:19",
+      "text": "Set final coins for RAVI: 2440 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798041555047_e3lp",
+      "time": "2026-12-23 21:29:15",
+      "text": "Set final coins for ABHISHEK: 5390 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798041549251_xepx",
+      "time": "2026-12-23 21:29:09",
+      "text": "Set final coins for RISHI: 2000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798041547188_ahlt",
+      "time": "2026-12-23 21:29:07",
+      "text": "Set final coins for YATNASH: 6170 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798041538513_v94v",
+      "time": "2026-12-23 21:28:58",
+      "text": "Set final coins for HARI: 14000 coins. • by Device-R065"
+    },
     {
       "id": "L_1798040482813_3eux",
       "time": "2026-12-23 21:11:22",
@@ -5168,31 +5193,6 @@
       "id": "L_1797340717774_xhls",
       "time": "2026-12-15 18:48:37",
       "text": "Cleared active session dashboard. • by Device-R065"
-    },
-    {
-      "id": "L_1797340711632_kztu",
-      "time": "2026-12-15 18:48:31",
-      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
-    },
-    {
-      "id": "L_1797265116430_riro",
-      "time": "2026-12-14 21:48:36",
-      "text": "Pushed live state to GitHub repo. • by Device-R065"
-    },
-    {
-      "id": "L_1797265112108_kyld",
-      "time": "2026-12-14 21:48:32",
-      "text": "Pushed live state to GitHub repo. • by Device-R065"
-    },
-    {
-      "id": "L_1797265108716_acdn",
-      "time": "2026-12-14 21:48:28",
-      "text": "Updated existing session in database. • by Device-R065"
-    },
-    {
-      "id": "L_1797265083204_l8tm",
-      "time": "2026-12-14 21:48:03",
-      "text": "Published session — hosting released automatically. • by Device-R065"
     }
   ],
   "knownRoster": [
