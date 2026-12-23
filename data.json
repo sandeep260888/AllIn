@@ -3121,12 +3121,41 @@
       ]
     }
   ],
-  "activePlayers": [],
-  "activeSessionId": null,
+  "activePlayers": [
+    {
+      "id": 1798029544216,
+      "name": "AKSHAY",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798029547929,
+      "name": "ABHISHEK",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798029551488,
+      "name": "RAVI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798029554529,
+      "name": "HARI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    }
+  ],
+  "activeSessionId": "S_my04d7h1oowdtx",
   "activeHost": {
-    "deviceId": "dev_l12jujk6",
-    "deviceName": "kunal mac",
-    "heartbeatAt": "2026-12-22T16:35:14.938Z"
+    "deviceId": "dev_19asr065",
+    "deviceName": "Device-R065",
+    "heartbeatAt": "2026-12-23T12:39:30.170Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3144,6 +3173,31 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798029554529_u21g",
+      "time": "2026-12-23 18:09:14",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798029551488_ow1b",
+      "time": "2026-12-23 18:09:11",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798029547929_k6sn",
+      "time": "2026-12-23 18:09:07",
+      "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798029544216_vipr",
+      "time": "2026-12-23 18:09:04",
+      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798029544215_1xx0",
+      "time": "2026-12-23 18:09:04",
+      "text": "Started new session and claimed host. • by Device-R065"
+    },
     {
       "id": "L_1798029482045_kf59",
       "time": "2026-12-23 18:08:02",
@@ -5118,31 +5172,6 @@
       "id": "L_1797256572546_ehoi",
       "time": "2026-12-14 19:26:12",
       "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1797256039588_a6e2",
-      "time": "2026-12-14 19:17:19",
-      "text": "Random picker chose RISHI. • by Device-R065"
-    },
-    {
-      "id": "L_1797256039397_wfr9",
-      "time": "2026-12-14 19:17:19",
-      "text": "Random picker chose HARI. • by Device-R065"
-    },
-    {
-      "id": "L_1797256039189_l619",
-      "time": "2026-12-14 19:17:19",
-      "text": "Random picker chose GAGAN. • by Device-R065"
-    },
-    {
-      "id": "L_1797256039005_1gc3",
-      "time": "2026-12-14 19:17:19",
-      "text": "Random picker chose SANDEEP. • by Device-R065"
-    },
-    {
-      "id": "L_1797256033114_d2ly",
-      "time": "2026-12-14 19:17:13",
-      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
