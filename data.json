@@ -3160,7 +3160,7 @@
     {
       "id": 1798030327159,
       "name": "KUNAL",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T14:21:24.336Z"
+    "heartbeatAt": "2026-12-23T14:24:52.990Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798035877433_ohsn",
+      "time": "2026-12-23 19:54:37",
+      "text": "Buy-in increased for KUNAL: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1798035668270_6kp5",
       "time": "2026-12-23 19:51:08",
@@ -5188,11 +5193,6 @@
       "id": "L_1797264980487_4wrj",
       "time": "2026-12-14 21:46:20",
       "text": "Set final coins for RAVI: 2260 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797264975595_l12x",
-      "time": "2026-12-14 21:46:15",
-      "text": "Set final coins for HARI: 6000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
