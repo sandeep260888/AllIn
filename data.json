@@ -3148,7 +3148,7 @@
       "name": "HARI",
       "buyIns": 8,
       "buyInCoins": 1000,
-      "cashOutCoins": 13530
+      "cashOutCoins": 13690
     },
     {
       "id": 1798030033905,
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T16:00:49.712Z"
+    "heartbeatAt": "2026-12-23T16:01:04.849Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798041664349_qmpt",
+      "time": "2026-12-23 21:31:04",
+      "text": "Set final coins for HARI: 13690 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798041656118_astb",
+      "time": "2026-12-23 21:30:56",
+      "text": "Set final coins for HARI: 13600 coins. • by Device-R065"
+    },
     {
       "id": "L_1798041649267_rovm",
       "time": "2026-12-23 21:30:49",
@@ -5183,16 +5193,6 @@
       "id": "L_1797341277852_szfh",
       "time": "2026-12-15 18:57:57",
       "text": "Added \"ALOK\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797340748586_5hnx",
-      "time": "2026-12-15 18:49:08",
-      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797340745707_v4ag",
-      "time": "2026-12-15 18:49:05",
-      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
