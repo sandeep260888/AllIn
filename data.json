@@ -3146,7 +3146,7 @@
     {
       "id": 1798029554529,
       "name": "HARI",
-      "buyIns": 7,
+      "buyIns": 8,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T14:29:57.401Z"
+    "heartbeatAt": "2026-12-23T14:31:30.748Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798036275014_ec1x",
+      "time": "2026-12-23 20:01:15",
+      "text": "Buy-in increased for HARI: count = 8. • by Device-R065"
+    },
     {
       "id": "L_1798036181530_mdf1",
       "time": "2026-12-23 19:59:41",
@@ -5188,11 +5193,6 @@
       "id": "L_1797264999753_wl13",
       "time": "2026-12-14 21:46:39",
       "text": "Set final coins for SANDEEP: 2000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797264983670_xd9d",
-      "time": "2026-12-14 21:46:23",
-      "text": "Set final coins for GAGAN: 7000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
