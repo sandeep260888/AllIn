@@ -3146,7 +3146,7 @@
     {
       "id": 1798029554529,
       "name": "HARI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T13:32:18.684Z"
+    "heartbeatAt": "2026-12-23T13:34:29.904Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798032854294_29tg",
+      "time": "2026-12-23 19:04:14",
+      "text": "Buy-in increased for HARI: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1798032722765_nf2e",
       "time": "2026-12-23 19:02:02",
@@ -5188,11 +5193,6 @@
       "id": "L_1797260449856_ffvc",
       "time": "2026-12-14 20:30:49",
       "text": "Buy-in increased for AKSHAY: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1797260187747_ahh4",
-      "time": "2026-12-14 20:26:27",
-      "text": "Buy-in increased for GAGAN: count = 5. • by Device-R065"
     }
   ],
   "knownRoster": [
