@@ -3167,7 +3167,7 @@
     {
       "id": 1798030465897,
       "name": "RISHI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T13:00:56.967Z"
+    "heartbeatAt": "2026-12-23T13:04:25.744Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798031049906_vdcb",
+      "time": "2026-12-23 18:34:09",
+      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1798030835852_ei8h",
       "time": "2026-12-23 18:30:35",
@@ -5188,11 +5193,6 @@
       "id": "L_1797258363310_5alz",
       "time": "2026-12-14 19:56:03",
       "text": "Buy-in increased for GAGAN: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1797257831080_bton",
-      "time": "2026-12-14 19:47:11",
-      "text": "Buy-in increased for HARI: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
