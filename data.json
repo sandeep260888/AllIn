@@ -3146,7 +3146,7 @@
     {
       "id": 1798029554529,
       "name": "HARI",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T13:53:20.223Z"
+    "heartbeatAt": "2026-12-23T14:08:34.241Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798034898578_njto",
+      "time": "2026-12-23 19:38:18",
+      "text": "Buy-in increased for HARI: count = 5. • by Device-R065"
+    },
     {
       "id": "L_1798033984157_8pal",
       "time": "2026-12-23 19:23:04",
@@ -5188,11 +5193,6 @@
       "id": "L_1797264943887_nhdp",
       "time": "2026-12-14 21:45:43",
       "text": "Set final coins for AKSHAY: 2500 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797263002437_me8r",
-      "time": "2026-12-14 21:13:22",
-      "text": "Buy-in increased for AKSHAY: count = 6. • by Device-R065"
     }
   ],
   "knownRoster": [
