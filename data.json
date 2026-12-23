@@ -3132,7 +3132,7 @@
     {
       "id": 1798029547929,
       "name": "ABHISHEK",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T15:18:37.682Z"
+    "heartbeatAt": "2026-12-23T15:30:36.082Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798039819947_c19k",
+      "time": "2026-12-23 21:00:19",
+      "text": "Buy-in increased for ABHISHEK: count = 5. • by Device-R065"
+    },
     {
       "id": "L_1798039101812_478j",
       "time": "2026-12-23 20:48:21",
@@ -5188,11 +5193,6 @@
       "id": "L_1797265012272_bxms",
       "time": "2026-12-14 21:46:52",
       "text": "Settlement: RISHI pays GAGAN ₹750.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797265012271_dtcb",
-      "time": "2026-12-14 21:46:52",
-      "text": "Settlement: AKSHAY pays GAGAN ₹250.00 • by Device-R065"
     }
   ],
   "knownRoster": [
