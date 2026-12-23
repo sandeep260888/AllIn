@@ -3156,13 +3156,20 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1798030327159,
+      "name": "KUNAL",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_my04d7h1oowdtx",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T12:47:29.662Z"
+    "heartbeatAt": "2026-12-23T12:52:22.749Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3180,6 +3187,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798030327159_c2yo",
+      "time": "2026-12-23 18:22:07",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1798030033905_236s",
       "time": "2026-12-23 18:17:13",
@@ -5174,11 +5186,6 @@
       "id": "L_1797257417125_k8f2",
       "time": "2026-12-14 19:40:17",
       "text": "Buy-in increased for AKSHAY: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1797256956126_v5kd",
-      "time": "2026-12-14 19:32:36",
-      "text": "Buy-in increased for SANDEEP: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
