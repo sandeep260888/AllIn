@@ -1,6 +1,54 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_my04d7h1oowdtx",
+      "date": "2026-12-23T16:01:29.034Z",
+      "entries": [
+        {
+          "name": "AKSHAY",
+          "investedCoins": 3000,
+          "finalCoins": 6200,
+          "netVal": 1600
+        },
+        {
+          "name": "ABHISHEK",
+          "investedCoins": 5000,
+          "finalCoins": 5000,
+          "netVal": 0
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 1000,
+          "finalCoins": 2340,
+          "netVal": 670
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 8000,
+          "finalCoins": 13690,
+          "netVal": 2845
+        },
+        {
+          "name": "YATNASH",
+          "investedCoins": 7000,
+          "finalCoins": 6170,
+          "netVal": -415
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 5000,
+          "finalCoins": 3600,
+          "netVal": -700
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 10000,
+          "finalCoins": 2000,
+          "netVal": -4000
+        }
+      ]
+    },
+    {
       "sessionId": "S_mxyqh041tt6sky",
       "date": "2026-12-22T16:35:14.340Z",
       "entries": [
@@ -3176,7 +3224,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T16:01:20.162Z"
+    "heartbeatAt": "2026-12-23T16:01:29.654Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3242,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798041689034_tppn",
+      "time": "2026-12-23 21:31:29",
+      "text": "Saved session to database. • by Device-R065"
+    },
     {
       "id": "L_1798041674453_s1u5",
       "time": "2026-12-23 21:31:14",
@@ -5188,11 +5241,6 @@
       "id": "L_1797345465405_wkmy",
       "time": "2026-12-15 20:07:45",
       "text": "Buy-in increased for RAVI: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1797345249180_rijc",
-      "time": "2026-12-15 20:04:09",
-      "text": "Buy-in increased for AKSHAY: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
