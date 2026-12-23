@@ -3127,28 +3127,28 @@
       "name": "AKSHAY",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 6400
+      "cashOutCoins": 6200
     },
     {
       "id": 1798029547929,
       "name": "ABHISHEK",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 5390
+      "cashOutCoins": 5000
     },
     {
       "id": 1798029551488,
       "name": "RAVI",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 2440
+      "cashOutCoins": 2340
     },
     {
       "id": 1798029554529,
       "name": "HARI",
       "buyIns": 8,
       "buyInCoins": 1000,
-      "cashOutCoins": 14000
+      "cashOutCoins": 13530
     },
     {
       "id": 1798030033905,
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T15:59:54.694Z"
+    "heartbeatAt": "2026-12-23T16:00:49.712Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,41 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798041649267_rovm",
+      "time": "2026-12-23 21:30:49",
+      "text": "Set final coins for HARI: 13530 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798041644609_neh1",
+      "time": "2026-12-23 21:30:44",
+      "text": "Switched entry mode to ₹ Value. • by Device-R065"
+    },
+    {
+      "id": "L_1798041633663_uo2z",
+      "time": "2026-12-23 21:30:33",
+      "text": "Set final coins for ABHISHEK: 5000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798041624334_ku6r",
+      "time": "2026-12-23 21:30:24",
+      "text": "Set final coins for RAVI: 2340 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798041617184_jl7d",
+      "time": "2026-12-23 21:30:17",
+      "text": "Set final coins for AKSHAY: 6200 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798041609325_79qa",
+      "time": "2026-12-23 21:30:09",
+      "text": "Set final coins for HARI: 13600 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798041602609_w9td",
+      "time": "2026-12-23 21:30:02",
+      "text": "Set final coins for HARI: 13800 coins. • by Device-R065"
+    },
     {
       "id": "L_1798041579103_5sxf",
       "time": "2026-12-23 21:29:39",
@@ -5158,41 +5193,6 @@
       "id": "L_1797340745707_v4ag",
       "time": "2026-12-15 18:49:05",
       "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797340734198_m34x",
-      "time": "2026-12-15 18:48:54",
-      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797340730145_j7c9",
-      "time": "2026-12-15 18:48:50",
-      "text": "Buy-in increased for RAVI: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1797340729712_ihem",
-      "time": "2026-12-15 18:48:49",
-      "text": "Buy-in increased for RAVI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1797340728978_59fu",
-      "time": "2026-12-15 18:48:48",
-      "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1797340726732_8wbv",
-      "time": "2026-12-15 18:48:46",
-      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797340723731_sho5",
-      "time": "2026-12-15 18:48:43",
-      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797340723729_apey",
-      "time": "2026-12-15 18:48:43",
-      "text": "Started new session and claimed host. • by Device-R065"
     }
   ],
   "knownRoster": [
