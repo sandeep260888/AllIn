@@ -3153,7 +3153,7 @@
     {
       "id": 1798030033905,
       "name": "YATNASH",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T13:36:32.793Z"
+    "heartbeatAt": "2026-12-23T13:43:34.754Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798033398681_h2mi",
+      "time": "2026-12-23 19:13:18",
+      "text": "Buy-in increased for YATNASH: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1798032977244_wxjn",
       "time": "2026-12-23 19:06:17",
@@ -5188,11 +5193,6 @@
       "id": "L_1797260633701_7tm9",
       "time": "2026-12-14 20:33:53",
       "text": "Buy-in increased for AKSHAY: count = 6. • by Device-R065"
-    },
-    {
-      "id": "L_1797260631368_rr7d",
-      "time": "2026-12-14 20:33:51",
-      "text": "Buy-in increased for AKSHAY: count = 5. • by Device-R065"
     }
   ],
   "knownRoster": [
