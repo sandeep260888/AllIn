@@ -3132,7 +3132,7 @@
     {
       "id": 1798029547929,
       "name": "ABHISHEK",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3155,7 +3155,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T12:39:30.170Z"
+    "heartbeatAt": "2026-12-23T12:44:08.042Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3173,6 +3173,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798029831972_cut5",
+      "time": "2026-12-23 18:13:51",
+      "text": "Buy-in increased for ABHISHEK: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1798029554529_u21g",
       "time": "2026-12-23 18:09:14",
@@ -5167,11 +5172,6 @@
       "id": "L_1797256639109_fnq6",
       "time": "2026-12-14 19:27:19",
       "text": "Buy-in increased for RAVI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1797256572546_ehoi",
-      "time": "2026-12-14 19:26:12",
-      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
     }
   ],
   "knownRoster": [
