@@ -3239,6 +3239,36 @@
   },
   "logs": [
     {
+      "id": "L_1798041823758_9z53",
+      "time": "2026-12-23 21:33:43",
+      "text": "Stopped hosting. • by Device-R065"
+    },
+    {
+      "id": "L_1798041801071_uyh7",
+      "time": "2026-12-23 21:33:21",
+      "text": "Random picker chose AKSHAY. • by Device-R065"
+    },
+    {
+      "id": "L_1798041800838_mcdr",
+      "time": "2026-12-23 21:33:20",
+      "text": "Random picker chose ABHISHEK. • by Device-R065"
+    },
+    {
+      "id": "L_1798041800663_vwxb",
+      "time": "2026-12-23 21:33:20",
+      "text": "Random picker chose ABHISHEK. • by Device-R065"
+    },
+    {
+      "id": "L_1798041800458_p7xw",
+      "time": "2026-12-23 21:33:20",
+      "text": "Random picker chose HARI. • by Device-R065"
+    },
+    {
+      "id": "L_1798041697939_jbpi",
+      "time": "2026-12-23 21:31:37",
+      "text": "Pushed live state to GitHub repo. • by Device-R065"
+    },
+    {
       "id": "L_1798041693185_or1t",
       "time": "2026-12-23 21:31:33",
       "text": "Published session — hosting released automatically. • by Device-R065"
@@ -5207,36 +5237,6 @@
       "id": "L_1797347761939_ws44",
       "time": "2026-12-15 20:46:01",
       "text": "Set final coins for AKSHAY: 0 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797347740089_dox0",
-      "time": "2026-12-15 20:45:40",
-      "text": "Set final coins for ALOK: 6000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797347730754_jb4o",
-      "time": "2026-12-15 20:45:30",
-      "text": "Set final coins for KUNAL: 4610 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797347716088_fmoe",
-      "time": "2026-12-15 20:45:16",
-      "text": "Set final coins for HARI: 1000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797347697916_7nan",
-      "time": "2026-12-15 20:44:57",
-      "text": "Set final coins for HARI: 1800 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797347486891_jhg9",
-      "time": "2026-12-15 20:41:26",
-      "text": "Buy-in increased for RAVI: count = 6. • by Device-R065"
-    },
-    {
-      "id": "L_1797347484965_8i0f",
-      "time": "2026-12-15 20:41:24",
-      "text": "Buy-in increased for GAGAN: count = 3. • by Device-R065"
     }
   ],
   "knownRoster": [
