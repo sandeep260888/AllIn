@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T16:01:04.849Z"
+    "heartbeatAt": "2026-12-23T16:01:20.162Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,36 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798041674453_s1u5",
+      "time": "2026-12-23 21:31:14",
+      "text": "Settlement: YATNASH pays RAVI ₹415.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798041674451_088s",
+      "time": "2026-12-23 21:31:14",
+      "text": "Settlement: KUNAL pays RAVI ₹255.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798041674450_ibgv",
+      "time": "2026-12-23 21:31:14",
+      "text": "Settlement: KUNAL pays AKSHAY ₹445.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798041674448_f21n",
+      "time": "2026-12-23 21:31:14",
+      "text": "Settlement: RISHI pays AKSHAY ₹1155.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798041674446_3x2n",
+      "time": "2026-12-23 21:31:14",
+      "text": "Settlement: RISHI pays HARI ₹2845.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798041674443_stjy",
+      "time": "2026-12-23 21:31:14",
+      "text": "Settlement calculated (5 transfers). • by Device-R065"
+    },
     {
       "id": "L_1798041664349_qmpt",
       "time": "2026-12-23 21:31:04",
@@ -5163,36 +5193,6 @@
       "id": "L_1797345249180_rijc",
       "time": "2026-12-15 20:04:09",
       "text": "Buy-in increased for AKSHAY: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1797344752169_webv",
-      "time": "2026-12-15 19:55:52",
-      "text": "Buy-in increased for RISHI: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1797343585387_rnht",
-      "time": "2026-12-15 19:36:25",
-      "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1797342216005_ojum",
-      "time": "2026-12-15 19:13:36",
-      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797341905484_56u8",
-      "time": "2026-12-15 19:08:25",
-      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1797341610972_u20e",
-      "time": "2026-12-15 19:03:30",
-      "text": "Buy-in increased for RAVI: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1797341277852_szfh",
-      "time": "2026-12-15 18:57:57",
-      "text": "Added \"ALOK\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
