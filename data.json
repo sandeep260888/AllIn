@@ -3153,7 +3153,7 @@
     {
       "id": 1798030033905,
       "name": "YATNASH",
-      "buyIns": 5,
+      "buyIns": 6,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3176,7 +3176,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-23T14:31:30.748Z"
+    "heartbeatAt": "2026-12-23T14:34:44.442Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3194,6 +3194,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798036468845_p5mj",
+      "time": "2026-12-23 20:04:28",
+      "text": "Buy-in increased for YATNASH: count = 6. • by Device-R065"
+    },
     {
       "id": "L_1798036275014_ec1x",
       "time": "2026-12-23 20:01:15",
@@ -5188,11 +5193,6 @@
       "id": "L_1797265001610_w3o2",
       "time": "2026-12-14 21:46:41",
       "text": "Set final coins for HARI: 60 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797264999753_wl13",
-      "time": "2026-12-14 21:46:39",
-      "text": "Set final coins for SANDEEP: 2000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
