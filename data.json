@@ -1,6 +1,48 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_my17q2fbbk9s59",
+      "date": "2026-12-24T16:12:40.917Z",
+      "entries": [
+        {
+          "name": "AKSHAY",
+          "investedCoins": 5000,
+          "finalCoins": 8000,
+          "netVal": 1500
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 3000,
+          "finalCoins": 9000,
+          "netVal": 3000
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 16000,
+          "finalCoins": 1500,
+          "netVal": -7250
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 1000,
+          "finalCoins": 12030,
+          "netVal": 5515
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 7000,
+          "finalCoins": 7470,
+          "netVal": 235
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 6000,
+          "finalCoins": 0,
+          "netVal": -3000
+        }
+      ]
+    },
+    {
       "sessionId": "S_my04d7h1oowdtx",
       "date": "2026-12-23T16:01:29.034Z",
       "entries": [
@@ -3232,6 +3274,16 @@
   },
   "logs": [
     {
+      "id": "L_1798128760918_l7p0",
+      "time": "2026-12-24 21:42:40",
+      "text": "Saved session to database. • by Device-3W9D"
+    },
+    {
+      "id": "L_1798128744471_757b",
+      "time": "2026-12-24 21:42:24",
+      "text": "Pushed live state to GitHub repo. • by Device-3W9D"
+    },
+    {
       "id": "L_1798128738470_p8km",
       "time": "2026-12-24 21:42:18",
       "text": "Pushed live state to GitHub repo. • by Device-3W9D"
@@ -5220,16 +5272,6 @@
       "id": "L_1797519644359_yqq2",
       "time": "2026-12-17 20:30:44",
       "text": "Set final coins for SANDEEP: 4000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797519637792_csen",
-      "time": "2026-12-17 20:30:37",
-      "text": "Set final coins for SANDEEP: 4500 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797519626564_njy7",
-      "time": "2026-12-17 20:30:26",
-      "text": "Set final coins for AKSHAY: 7800 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
