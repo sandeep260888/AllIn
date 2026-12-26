@@ -3224,7 +3224,7 @@
       "name": "ABHISHEK",
       "buyIns": 5,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 25560
     },
     {
       "id": 1798316870656,
@@ -3245,7 +3245,7 @@
       "name": "SANDEEP",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 5000
     },
     {
       "id": 1798316902109,
@@ -3280,7 +3280,7 @@
   "activeHost": {
     "deviceId": "dev_kwqdc5q1",
     "deviceName": "Rishi phone",
-    "heartbeatAt": "2026-12-26T20:31:41.048Z"
+    "heartbeatAt": "2026-12-26T20:32:47.783Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3289,6 +3289,36 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798317157849_2a95",
+      "time": "2026-12-27 02:02:37",
+      "text": "Set final coins for SANDEEP: 5000 coins. • by Rishi phone"
+    },
+    {
+      "id": "L_1798317157293_7z1i",
+      "time": "2026-12-27 02:02:37",
+      "text": "Auto-push failed: data.json does not match 2981eb15b189f88e61f441bb10c4309713252cc9 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317145145_hskl",
+      "time": "2026-12-27 02:02:25",
+      "text": "Auto-push failed: data.json does not match 2981eb15b189f88e61f441bb10c4309713252cc9 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317132434_ibon",
+      "time": "2026-12-27 02:02:12",
+      "text": "Auto-push failed: data.json does not match 2981eb15b189f88e61f441bb10c4309713252cc9 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317120245_j4ma",
+      "time": "2026-12-27 02:02:00",
+      "text": "Auto-push failed: data.json does not match 2981eb15b189f88e61f441bb10c4309713252cc9 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317108617_xjb7",
+      "time": "2026-12-27 02:01:48",
+      "text": "Auto-push failed: data.json does not match 2981eb15b189f88e61f441bb10c4309713252cc9 • by Rishi phone"
+    },
     {
       "id": "L_1798317096939_4y8v",
       "time": "2026-12-27 02:01:36",
@@ -5258,36 +5288,6 @@
       "id": "L_1797858628649_hgmr",
       "time": "2026-12-21 18:40:28",
       "text": "Manual refresh synchronized with GitHub. • by Device-R065"
-    },
-    {
-      "id": "L_1797615513494_7qnd",
-      "time": "2026-12-18 23:08:33",
-      "text": "Pushed live state to GitHub repo. • by Device-R065"
-    },
-    {
-      "id": "L_1797615509584_ux4c",
-      "time": "2026-12-18 23:08:29",
-      "text": "Published session — hosting released automatically. • by Device-R065"
-    },
-    {
-      "id": "L_1797615508491_178x",
-      "time": "2026-12-18 23:08:28",
-      "text": "Pushed live state to GitHub repo. • by Device-R065"
-    },
-    {
-      "id": "L_1797615505342_vks6",
-      "time": "2026-12-18 23:08:25",
-      "text": "Saved session to database. • by Device-R065"
-    },
-    {
-      "id": "L_1797615471650_ipyu",
-      "time": "2026-12-18 23:07:51",
-      "text": "Settlement: SANDEEP pays MOHINI ₹500.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797615471648_f17t",
-      "time": "2026-12-18 23:07:51",
-      "text": "Settlement: RAVI pays MOHINI ₹250.00 • by Device-R065"
     }
   ],
   "knownRoster": [
