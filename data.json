@@ -3215,7 +3215,7 @@
     {
       "id": 1798312943562,
       "name": "GAGAN",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3224,7 +3224,7 @@
   "activeHost": {
     "deviceId": "dev_kwqdc5q1",
     "deviceName": "Rishi phone",
-    "heartbeatAt": "2026-12-26T20:06:34.612Z"
+    "heartbeatAt": "2026-12-26T20:10:49.028Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3242,6 +3242,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798315833465_a714",
+      "time": "2026-12-27 01:40:33",
+      "text": "Buy-in increased for GAGAN: count = 4. • by Rishi phone"
+    },
     {
       "id": "L_1798313729095_x8dp",
       "time": "2026-12-27 01:05:29",
@@ -5236,11 +5241,6 @@
       "id": "L_1797519685020_xk7y",
       "time": "2026-12-17 20:31:25",
       "text": "Settlement: HARI pays SANDEEP ₹600.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797519685019_etsw",
-      "time": "2026-12-17 20:31:25",
-      "text": "Settlement: MOHINI pays SANDEEP ₹1050.00 • by Device-R065"
     }
   ],
   "knownRoster": [
