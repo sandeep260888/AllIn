@@ -3211,51 +3211,8 @@
       ]
     }
   ],
-  "activePlayers": [
-    {
-      "id": 1798095650465,
-      "name": "AKSHAY",
-      "buyIns": 5,
-      "buyInCoins": 1000,
-      "cashOutCoins": 8000
-    },
-    {
-      "id": 1798095654089,
-      "name": "HARI",
-      "buyIns": 3,
-      "buyInCoins": 1000,
-      "cashOutCoins": 9000
-    },
-    {
-      "id": 1798095658889,
-      "name": "RISHI",
-      "buyIns": 16,
-      "buyInCoins": 1000,
-      "cashOutCoins": 1500
-    },
-    {
-      "id": 1798095671342,
-      "name": "SANDEEP",
-      "buyIns": 1,
-      "buyInCoins": 1000,
-      "cashOutCoins": 12030
-    },
-    {
-      "id": 1798098714180,
-      "name": "RAVI",
-      "buyIns": 7,
-      "buyInCoins": 1000,
-      "cashOutCoins": 7470
-    },
-    {
-      "id": 1798104924310,
-      "name": "KUNAL",
-      "buyIns": 6,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    }
-  ],
-  "activeSessionId": "S_my17q2fbbk9s59",
+  "activePlayers": [],
+  "activeSessionId": null,
   "activeHost": null,
   "settings": {
     "coinCount": "2",
@@ -3273,6 +3230,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798312048564_tumt",
+      "time": "2026-12-27 00:37:28",
+      "text": "Cleared active session dashboard. • by Rishi phone"
+    },
+    {
+      "id": "L_1798312035811_ivfe",
+      "time": "2026-12-27 00:37:15",
+      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
+    },
     {
       "id": "L_1798128760918_l7p0",
       "time": "2026-12-24 21:42:40",
@@ -5262,16 +5229,6 @@
       "id": "L_1797519653885_zch1",
       "time": "2026-12-17 20:30:53",
       "text": "Set final coins for SANDEEP: 4200 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797519650195_ompc",
-      "time": "2026-12-17 20:30:50",
-      "text": "Set final coins for RISHI: 5000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797519644359_yqq2",
-      "time": "2026-12-17 20:30:44",
-      "text": "Set final coins for SANDEEP: 4000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
