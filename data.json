@@ -3211,9 +3211,21 @@
       ]
     }
   ],
-  "activePlayers": [],
-  "activeSessionId": null,
-  "activeHost": null,
+  "activePlayers": [
+    {
+      "id": 1798312943562,
+      "name": "GAGAN",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    }
+  ],
+  "activeSessionId": "S_my4t3ft02xbcmw",
+  "activeHost": {
+    "deviceId": "dev_kwqdc5q1",
+    "deviceName": "Rishi phone",
+    "heartbeatAt": "2026-12-26T19:22:39.457Z"
+  },
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -3230,6 +3242,31 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798312943562_wxzc",
+      "time": "2026-12-27 00:52:23",
+      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Rishi phone"
+    },
+    {
+      "id": "L_1798312943556_jgl4",
+      "time": "2026-12-27 00:52:23",
+      "text": "Started new session and claimed host. • by Rishi phone"
+    },
+    {
+      "id": "L_1798312298138_fajp",
+      "time": "2026-12-27 00:41:38",
+      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
+    },
+    {
+      "id": "L_1798312104910_ystn",
+      "time": "2026-12-27 00:38:24",
+      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
+    },
+    {
+      "id": "L_1798312070170_yqdl",
+      "time": "2026-12-27 00:37:50",
+      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
+    },
     {
       "id": "L_1798312048564_tumt",
       "time": "2026-12-27 00:37:28",
@@ -5204,31 +5241,6 @@
       "id": "L_1797519685016_3ion",
       "time": "2026-12-17 20:31:25",
       "text": "Settlement: ALOK pays AKSHAY ₹2500.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797519685013_9h8y",
-      "time": "2026-12-17 20:31:25",
-      "text": "Settlement calculated (4 transfers). • by Device-R065"
-    },
-    {
-      "id": "L_1797519674763_n0zq",
-      "time": "2026-12-17 20:31:14",
-      "text": "Set final coins for HARI: 2800 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797519669246_474r",
-      "time": "2026-12-17 20:31:09",
-      "text": "Set final coins for SANDEEP: 4300 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797519661538_kz10",
-      "time": "2026-12-17 20:31:01",
-      "text": "Set final coins for AKSHAY: 7900 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797519653885_zch1",
-      "time": "2026-12-17 20:30:53",
-      "text": "Set final coins for SANDEEP: 4200 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
