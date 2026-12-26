@@ -3266,7 +3266,7 @@
       "name": "ALOK",
       "buyIns": 13,
       "buyInCoins": 1000,
-      "cashOutCoins": 12300
+      "cashOutCoins": 1295
     },
     {
       "id": 1798316962161,
@@ -3280,7 +3280,7 @@
   "activeHost": {
     "deviceId": "dev_kwqdc5q1",
     "deviceName": "Rishi phone",
-    "heartbeatAt": "2026-12-26T20:32:47.783Z"
+    "heartbeatAt": "2026-12-26T20:33:51.040Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3289,6 +3289,36 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798317223404_55j1",
+      "time": "2026-12-27 02:03:43",
+      "text": "Auto-push failed: data.json does not match 08aef706ac9c5ce8a9bef1a6576a2b6c85a1aa13 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317215468_xdsx",
+      "time": "2026-12-27 02:03:35",
+      "text": "Set final coins for ALOK: 13000 coins. • by Rishi phone"
+    },
+    {
+      "id": "L_1798317211218_mfra",
+      "time": "2026-12-27 02:03:31",
+      "text": "Auto-push failed: data.json does not match 08aef706ac9c5ce8a9bef1a6576a2b6c85a1aa13 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317199580_9ml3",
+      "time": "2026-12-27 02:03:19",
+      "text": "Auto-push failed: data.json does not match 08aef706ac9c5ce8a9bef1a6576a2b6c85a1aa13 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317187466_x6x4",
+      "time": "2026-12-27 02:03:07",
+      "text": "Auto-push failed: data.json does not match 08aef706ac9c5ce8a9bef1a6576a2b6c85a1aa13 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317175172_f84s",
+      "time": "2026-12-27 02:02:55",
+      "text": "Auto-push failed: data.json does not match 08aef706ac9c5ce8a9bef1a6576a2b6c85a1aa13 • by Rishi phone"
+    },
     {
       "id": "L_1798317157849_2a95",
       "time": "2026-12-27 02:02:37",
@@ -5258,36 +5288,6 @@
       "id": "L_1797858657010_gh41",
       "time": "2026-12-21 18:40:57",
       "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797858653993_a2r3",
-      "time": "2026-12-21 18:40:53",
-      "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797858648943_k4is",
-      "time": "2026-12-21 18:40:48",
-      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797858645434_1952",
-      "time": "2026-12-21 18:40:45",
-      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1797858645431_dmbn",
-      "time": "2026-12-21 18:40:45",
-      "text": "Started new session and claimed host. • by Device-R065"
-    },
-    {
-      "id": "L_1797858635627_jazh",
-      "time": "2026-12-21 18:40:35",
-      "text": "Cleared active session dashboard. • by Device-R065"
-    },
-    {
-      "id": "L_1797858628649_hgmr",
-      "time": "2026-12-21 18:40:28",
-      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
     }
   ],
   "knownRoster": [
