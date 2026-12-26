@@ -3280,7 +3280,7 @@
   "activeHost": {
     "deviceId": "dev_kwqdc5q1",
     "deviceName": "Rishi phone",
-    "heartbeatAt": "2026-12-26T20:34:51.359Z"
+    "heartbeatAt": "2026-12-26T20:35:56.376Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3289,6 +3289,31 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798317345571_w688",
+      "time": "2026-12-27 02:05:45",
+      "text": "Auto-push failed: data.json does not match 2f3a19ad0ec29e6430a5c93b3698992a90251060 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317333825_bjfs",
+      "time": "2026-12-27 02:05:33",
+      "text": "Auto-push failed: data.json does not match 2f3a19ad0ec29e6430a5c93b3698992a90251060 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317322017_5syt",
+      "time": "2026-12-27 02:05:22",
+      "text": "Auto-push failed: data.json does not match 2f3a19ad0ec29e6430a5c93b3698992a90251060 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317310958_tkml",
+      "time": "2026-12-27 02:05:10",
+      "text": "Auto-push failed: data.json does not match 2f3a19ad0ec29e6430a5c93b3698992a90251060 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317299284_nbrw",
+      "time": "2026-12-27 02:04:59",
+      "text": "Auto-push failed: data.json does not match 2f3a19ad0ec29e6430a5c93b3698992a90251060 • by Rishi phone"
+    },
     {
       "id": "L_1798317287654_tf2t",
       "time": "2026-12-27 02:04:47",
@@ -5263,31 +5288,6 @@
       "id": "L_1797867852635_zguj",
       "time": "2026-12-21 21:14:12",
       "text": "Buy-in increased for SANDEEP: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1797867398932_wwlp",
-      "time": "2026-12-21 21:06:38",
-      "text": "Buy-in increased for MOHINI: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1797867006514_3ctm",
-      "time": "2026-12-21 21:00:06",
-      "text": "Switched entry mode to Coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797867003357_tciy",
-      "time": "2026-12-21 21:00:03",
-      "text": "Switched entry mode to ₹ Value. • by Device-R065"
-    },
-    {
-      "id": "L_1797866754710_qyqe",
-      "time": "2026-12-21 20:55:54",
-      "text": "Buy-in increased for MOHINI: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1797866327823_z0e3",
-      "time": "2026-12-21 20:48:47",
-      "text": "Buy-in increased for SANDEEP: count = 4. • by Device-R065"
     }
   ],
   "knownRoster": [
