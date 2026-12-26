@@ -3215,7 +3215,7 @@
     {
       "id": 1798312943562,
       "name": "GAGAN",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3224,7 +3224,7 @@
   "activeHost": {
     "deviceId": "dev_kwqdc5q1",
     "deviceName": "Rishi phone",
-    "heartbeatAt": "2026-12-26T19:22:39.457Z"
+    "heartbeatAt": "2026-12-26T19:35:28.933Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3242,6 +3242,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798313715303_v6b6",
+      "time": "2026-12-27 01:05:15",
+      "text": "Buy-in increased for GAGAN: count = 2. • by Rishi phone"
+    },
     {
       "id": "L_1798312943562_wxzc",
       "time": "2026-12-27 00:52:23",
@@ -5236,11 +5241,6 @@
       "id": "L_1797519685017_qkmf",
       "time": "2026-12-17 20:31:25",
       "text": "Settlement: MOHINI pays AKSHAY ₹950.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797519685016_3ion",
-      "time": "2026-12-17 20:31:25",
-      "text": "Settlement: ALOK pays AKSHAY ₹2500.00 • by Device-R065"
     }
   ],
   "knownRoster": [
