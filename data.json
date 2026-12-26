@@ -3266,21 +3266,21 @@
       "name": "ALOK",
       "buyIns": 13,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 12300
     },
     {
       "id": 1798316962161,
       "name": "RISHI",
       "buyIns": 8,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2500
     }
   ],
   "activeSessionId": "S_my4t3ft02xbcmw",
   "activeHost": {
     "deviceId": "dev_kwqdc5q1",
     "deviceName": "Rishi phone",
-    "heartbeatAt": "2026-12-26T20:30:38.651Z"
+    "heartbeatAt": "2026-12-26T20:31:41.048Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3289,6 +3289,51 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798317096939_4y8v",
+      "time": "2026-12-27 02:01:36",
+      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
+    },
+    {
+      "id": "L_1798317090590_btsz",
+      "time": "2026-12-27 02:01:30",
+      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
+    },
+    {
+      "id": "L_1798317085276_98ed",
+      "time": "2026-12-27 02:01:25",
+      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
+    },
+    {
+      "id": "L_1798317078814_gboj",
+      "time": "2026-12-27 02:01:18",
+      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
+    },
+    {
+      "id": "L_1798317068042_ubhg",
+      "time": "2026-12-27 02:01:08",
+      "text": "Set final coins for RISHI: 2500 coins. • by Rishi phone"
+    },
+    {
+      "id": "L_1798317066527_dflg",
+      "time": "2026-12-27 02:01:06",
+      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
+    },
+    {
+      "id": "L_1798317054268_moby",
+      "time": "2026-12-27 02:00:54",
+      "text": "Set final coins for ALOK: 12300 coins. • by Rishi phone"
+    },
+    {
+      "id": "L_1798317054240_s7wq",
+      "time": "2026-12-27 02:00:54",
+      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
+    },
+    {
+      "id": "L_1798317041951_iugs",
+      "time": "2026-12-27 02:00:41",
+      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
+    },
     {
       "id": "L_1798317028508_af08",
       "time": "2026-12-27 02:00:28",
@@ -5243,51 +5288,6 @@
       "id": "L_1797615471648_f17t",
       "time": "2026-12-18 23:07:51",
       "text": "Settlement: RAVI pays MOHINI ₹250.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797615471647_holn",
-      "time": "2026-12-18 23:07:51",
-      "text": "Settlement: RAVI pays RISHI ₹1495.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797615471646_n6z5",
-      "time": "2026-12-18 23:07:51",
-      "text": "Settlement: GAGAN pays RISHI ₹50.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797615471644_ed2a",
-      "time": "2026-12-18 23:07:51",
-      "text": "Settlement: GAGAN pays AKSHAY ₹2200.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797615471642_ic1e",
-      "time": "2026-12-18 23:07:51",
-      "text": "Settlement: GAGAN pays HARI ₹4750.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797615471640_xyby",
-      "time": "2026-12-18 23:07:51",
-      "text": "Settlement calculated (6 transfers). • by Device-R065"
-    },
-    {
-      "id": "L_1797615468543_v0sy",
-      "time": "2026-12-18 23:07:48",
-      "text": "Set final coins for RISHI: 8090 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615463664_5boe",
-      "time": "2026-12-18 23:07:43",
-      "text": "Set final coins for RISHI: 8060 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615459402_w0ln",
-      "time": "2026-12-18 23:07:39",
-      "text": "Set final coins for RISHI: 8070 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615455351_w0yb",
-      "time": "2026-12-18 23:07:35",
-      "text": "Set final coins for RISHI: 8080 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
