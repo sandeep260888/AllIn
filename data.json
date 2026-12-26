@@ -3231,7 +3231,7 @@
       "name": "KUNAL",
       "buyIns": 4,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 9500
     },
     {
       "id": 1798316888314,
@@ -3252,7 +3252,7 @@
       "name": "RAVI",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 6500
     },
     {
       "id": 1798316908913,
@@ -3271,7 +3271,7 @@
     {
       "id": 1798316962161,
       "name": "RISHI",
-      "buyIns": 1,
+      "buyIns": 8,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3280,24 +3280,80 @@
   "activeHost": {
     "deviceId": "dev_kwqdc5q1",
     "deviceName": "Rishi phone",
-    "heartbeatAt": "2026-12-26T20:29:38.056Z"
+    "heartbeatAt": "2026-12-26T20:30:38.651Z"
   },
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
     "buyInCoins": "1000",
-    "milestones": [
-      5,
-      7,
-      9,
-      10,
-      11,
-      12,
-      13,
-      15
-    ]
+    "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798317028508_af08",
+      "time": "2026-12-27 02:00:28",
+      "text": "Auto-push failed: data.json does not match 7cd80fc498c6440c37edb40e413000a9c82e3642 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317028242_88gv",
+      "time": "2026-12-27 02:00:28",
+      "text": "Auto-push failed: data.json does not match 7cd80fc498c6440c37edb40e413000a9c82e3642 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317016862_lo86",
+      "time": "2026-12-27 02:00:16",
+      "text": "Auto-push failed: data.json does not match 7cd80fc498c6440c37edb40e413000a9c82e3642 • by Rishi phone"
+    },
+    {
+      "id": "L_1798317011099_ao43",
+      "time": "2026-12-27 02:00:11",
+      "text": "Set final coins for KUNAL: 9500 coins. • by Rishi phone"
+    },
+    {
+      "id": "L_1798317004597_toxg",
+      "time": "2026-12-27 02:00:04",
+      "text": "Auto-push failed: data.json does not match 7cd80fc498c6440c37edb40e413000a9c82e3642 • by Rishi phone"
+    },
+    {
+      "id": "L_1798316987390_jh9h",
+      "time": "2026-12-27 01:59:47",
+      "text": "Buy-in increased for RISHI: count = 8. • by Rishi phone"
+    },
+    {
+      "id": "L_1798316986937_qxcf",
+      "time": "2026-12-27 01:59:46",
+      "text": "Buy-in increased for RISHI: count = 7. • by Rishi phone"
+    },
+    {
+      "id": "L_1798316986472_m50a",
+      "time": "2026-12-27 01:59:46",
+      "text": "Buy-in increased for RISHI: count = 6. • by Rishi phone"
+    },
+    {
+      "id": "L_1798316986025_eeay",
+      "time": "2026-12-27 01:59:46",
+      "text": "Buy-in increased for RISHI: count = 5. • by Rishi phone"
+    },
+    {
+      "id": "L_1798316985022_cuqk",
+      "time": "2026-12-27 01:59:45",
+      "text": "Buy-in increased for RISHI: count = 4. • by Rishi phone"
+    },
+    {
+      "id": "L_1798316983823_xdj4",
+      "time": "2026-12-27 01:59:43",
+      "text": "Buy-in increased for RISHI: count = 3. • by Rishi phone"
+    },
+    {
+      "id": "L_1798316983465_geh6",
+      "time": "2026-12-27 01:59:43",
+      "text": "Buy-in increased for RISHI: count = 2. • by Rishi phone"
+    },
+    {
+      "id": "L_1798316983441_6gq4",
+      "time": "2026-12-27 01:59:43",
+      "text": "Updated milestone thresholds to: none. • by Rishi phone"
+    },
     {
       "id": "L_1798316962161_x1d7",
       "time": "2026-12-27 01:59:22",
@@ -5232,71 +5288,6 @@
       "id": "L_1797615455351_w0yb",
       "time": "2026-12-18 23:07:35",
       "text": "Set final coins for RISHI: 8080 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615440868_v9f4",
-      "time": "2026-12-18 23:07:20",
-      "text": "Set final coins for HARI: 10500 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615431875_pkwj",
-      "time": "2026-12-18 23:07:11",
-      "text": "Set final coins for AKSHAY: 10400 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615425184_li77",
-      "time": "2026-12-18 23:07:05",
-      "text": "Set final coins for AKSHAY: 10000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615384438_2222",
-      "time": "2026-12-18 23:06:24",
-      "text": "Set final coins for GAGAN: 1000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615368867_zb1c",
-      "time": "2026-12-18 23:06:08",
-      "text": "Set final coins for SANDEEP: 1000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615363934_qkog",
-      "time": "2026-12-18 23:06:03",
-      "text": "Set final coins for MOHINI: 5500 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615361434_h3a5",
-      "time": "2026-12-18 23:06:01",
-      "text": "Set final coins for RAVI: 2510 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615352114_i47m",
-      "time": "2026-12-18 23:05:52",
-      "text": "Set final coins for RISHI: 8140 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797615326926_5w8j",
-      "time": "2026-12-18 23:05:26",
-      "text": "Set final coins for HARI: 11220 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797614581410_7bi7",
-      "time": "2026-12-18 22:53:01",
-      "text": "Buy-in increased for GAGAN: count = 15. • by Device-R065"
-    },
-    {
-      "id": "L_1797614205625_6odg",
-      "time": "2026-12-18 22:46:45",
-      "text": "Buy-in increased for GAGAN: count = 14. • by Device-R065"
-    },
-    {
-      "id": "L_1797612719752_ulv9",
-      "time": "2026-12-18 22:21:59",
-      "text": "Buy-in increased for SANDEEP: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1797612235821_y7i5",
-      "time": "2026-12-18 22:13:55",
-      "text": "Buy-in increased for RAVI: count = 6. • by Device-R065"
     }
   ],
   "knownRoster": [
