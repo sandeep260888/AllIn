@@ -1,6 +1,66 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_my4t3ft02xbcmw",
+      "date": "2026-12-27T05:46:37.964Z",
+      "entries": [
+        {
+          "name": "GAGAN",
+          "investedCoins": 11000,
+          "finalCoins": 0,
+          "netVal": -5500
+        },
+        {
+          "name": "ABHISHEK",
+          "investedCoins": 5000,
+          "finalCoins": 25560,
+          "netVal": 10280
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 4000,
+          "finalCoins": 9500,
+          "netVal": 2750
+        },
+        {
+          "name": "AMAN",
+          "investedCoins": 3000,
+          "finalCoins": 0,
+          "netVal": -1500
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 2000,
+          "finalCoins": 5000,
+          "netVal": 1500
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 2000,
+          "finalCoins": 6500,
+          "netVal": 2250
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 16000,
+          "finalCoins": 2030,
+          "netVal": -6985
+        },
+        {
+          "name": "ALOK",
+          "investedCoins": 13000,
+          "finalCoins": 12910,
+          "netVal": -45
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 8000,
+          "finalCoins": 2500,
+          "netVal": -2750
+        }
+      ]
+    },
+    {
       "sessionId": "S_my17q2fbbk9s59",
       "date": "2026-12-24T16:12:40.917Z",
       "entries": [
@@ -3280,7 +3340,7 @@
   "activeHost": {
     "deviceId": "dev_rjvk3w9d",
     "deviceName": "Device-3W9D",
-    "heartbeatAt": "2026-12-27T05:45:43.832Z"
+    "heartbeatAt": "2026-12-27T05:46:38.724Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3289,6 +3349,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798350397965_yubg",
+      "time": "2026-12-27 11:16:37",
+      "text": "Saved session to database. • by Device-3W9D"
+    },
     {
       "id": "L_1798350342367_7y5a",
       "time": "2026-12-27 11:15:42",
@@ -5283,11 +5348,6 @@
       "id": "L_1797869655714_6jv0",
       "time": "2026-12-21 21:44:15",
       "text": "Set final coins for GAGAN: 840 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869648265_ww3j",
-      "time": "2026-12-21 21:44:08",
-      "text": "Set final coins for HARI: 5000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
