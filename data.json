@@ -3278,9 +3278,9 @@
   ],
   "activeSessionId": "S_my4t3ft02xbcmw",
   "activeHost": {
-    "deviceId": "dev_kwqdc5q1",
-    "deviceName": "Rishi phone",
-    "heartbeatAt": "2026-12-26T20:35:56.376Z"
+    "deviceId": "dev_rjvk3w9d",
+    "deviceName": "Device-3W9D",
+    "heartbeatAt": "2026-12-27T05:45:43.832Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3289,6 +3289,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798350342367_7y5a",
+      "time": "2026-12-27 11:15:42",
+      "text": "Took over hosting from Rishi phone (inactive 8h+). • by Device-3W9D"
+    },
     {
       "id": "L_1798317345571_w688",
       "time": "2026-12-27 02:05:45",
@@ -3893,6 +3898,11 @@
       "id": "L_1798312035811_ivfe",
       "time": "2026-12-27 00:37:15",
       "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
+    },
+    {
+      "id": "L_1798128763613_k0y3",
+      "time": "2026-12-24 21:42:43",
+      "text": "Pushed live state to GitHub repo. • by Device-3W9D"
     },
     {
       "id": "L_1798128760918_l7p0",
@@ -5278,16 +5288,6 @@
       "id": "L_1797869648265_ww3j",
       "time": "2026-12-21 21:44:08",
       "text": "Set final coins for HARI: 5000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869062356_cpsx",
-      "time": "2026-12-21 21:34:22",
-      "text": "Buy-in increased for GAGAN: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1797867852635_zguj",
-      "time": "2026-12-21 21:14:12",
-      "text": "Buy-in increased for SANDEEP: count = 5. • by Device-R065"
     }
   ],
   "knownRoster": [
