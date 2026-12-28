@@ -3324,7 +3324,7 @@
     {
       "id": 1798462167737,
       "name": "RISHI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3333,7 +3333,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T12:49:43.790Z"
+    "heartbeatAt": "2026-12-28T12:53:19.903Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3342,6 +3342,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798462384196_xui9",
+      "time": "2026-12-28 18:23:04",
+      "text": "Buy-in increased for RISHI: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1798462167737_oea3",
       "time": "2026-12-28 18:19:27",
@@ -5336,11 +5341,6 @@
       "id": "L_1797869942299_muy1",
       "time": "2026-12-21 21:49:02",
       "text": "Settlement: MOHINI pays RISHI ₹2000.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797869942295_i76b",
-      "time": "2026-12-21 21:49:02",
-      "text": "Settlement calculated (7 transfers). • by Device-R065"
     }
   ],
   "knownRoster": [
