@@ -3326,7 +3326,7 @@
       "name": "RISHI",
       "buyIns": 4,
       "buyInCoins": 1000,
-      "cashOutCoins": 9000
+      "cashOutCoins": 8980
     },
     {
       "id": 1798462525691,
@@ -3352,6 +3352,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798477189997_vn33",
+      "time": "2026-12-28 22:29:49",
+      "text": "Set final coins for RISHI: 8980 coins. • by Device-R065"
+    },
     {
       "id": "L_1798477156243_e7ui",
       "time": "2026-12-28 22:29:16",
@@ -5346,11 +5351,6 @@
       "id": "L_1797949745889_ceuu",
       "time": "2026-12-22 19:59:05",
       "text": "Set final coins for AKSHAY: 3000 coins. • by kunal mac"
-    },
-    {
-      "id": "L_1797949731939_czn0",
-      "time": "2026-12-22 19:58:51",
-      "text": "Buy-in increased for RISHI: count = 7. • by kunal mac"
     }
   ],
   "knownRoster": [
