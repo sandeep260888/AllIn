@@ -3326,7 +3326,7 @@
       "name": "RISHI",
       "buyIns": 4,
       "buyInCoins": 1000,
-      "cashOutCoins": 8980
+      "cashOutCoins": 8600
     },
     {
       "id": 1798462525691,
@@ -3340,7 +3340,7 @@
       "name": "KUNAL",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 8500
+      "cashOutCoins": 8320
     }
   ],
   "activeSessionId": "S_my79vdrwjdbc1n",
@@ -3352,6 +3352,21 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798477214421_a0fu",
+      "time": "2026-12-28 22:30:14",
+      "text": "Set final coins for KUNAL: 8 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798477211064_0x8d",
+      "time": "2026-12-28 22:30:11",
+      "text": "Set final coins for RISHI: 8600 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798477207492_9u5z",
+      "time": "2026-12-28 22:30:07",
+      "text": "Set final coins for RISHI: 8 coins. • by Device-R065"
+    },
     {
       "id": "L_1798477189997_vn33",
       "time": "2026-12-28 22:29:49",
@@ -5336,21 +5351,6 @@
       "id": "L_1797950161707_k09z",
       "time": "2026-12-22 20:06:01",
       "text": "Buy-in increased for GAGAN: count = 2. • by kunal mac"
-    },
-    {
-      "id": "L_1797949900620_0ylb",
-      "time": "2026-12-22 20:01:40",
-      "text": "Buy-in increased for SANDEEP: count = 5. • by kunal mac"
-    },
-    {
-      "id": "L_1797949898427_ako5",
-      "time": "2026-12-22 20:01:38",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
-    },
-    {
-      "id": "L_1797949745889_ceuu",
-      "time": "2026-12-22 19:59:05",
-      "text": "Set final coins for AKSHAY: 3000 coins. • by kunal mac"
     }
   ],
   "knownRoster": [
