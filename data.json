@@ -3275,7 +3275,7 @@
     {
       "id": 1798462053502,
       "name": "SANDEEP",
-      "buyIns": 6,
+      "buyIns": 7,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T15:55:52.281Z"
+    "heartbeatAt": "2026-12-28T16:03:15.291Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798473779219_3hs9",
+      "time": "2026-12-28 21:32:59",
+      "text": "Buy-in increased for SANDEEP: count = 7. • by Device-R065"
+    },
     {
       "id": "L_1798473336223_qkso",
       "time": "2026-12-28 21:25:36",
@@ -5350,11 +5355,6 @@
       "id": "L_1797945774562_ulo2",
       "time": "2026-12-22 18:52:54",
       "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by kunal mac"
-    },
-    {
-      "id": "L_1797945770779_mgws",
-      "time": "2026-12-22 18:52:50",
-      "text": "Added \"HARI\" with 1 buy-in (1000c). • by kunal mac"
     }
   ],
   "knownRoster": [
