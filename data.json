@@ -3324,7 +3324,7 @@
     {
       "id": 1798462167737,
       "name": "RISHI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3340,7 +3340,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T12:55:41.314Z"
+    "heartbeatAt": "2026-12-28T13:00:01.899Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3349,6 +3349,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798462786229_43fu",
+      "time": "2026-12-28 18:29:46",
+      "text": "Buy-in increased for RISHI: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1798462525691_8g3a",
       "time": "2026-12-28 18:25:25",
@@ -5343,11 +5348,6 @@
       "id": "L_1797869942306_ojdl",
       "time": "2026-12-21 21:49:02",
       "text": "Settlement: GAGAN pays HARI ₹150.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797869942304_nv09",
-      "time": "2026-12-21 21:49:02",
-      "text": "Settlement: SANDEEP pays HARI ₹1350.00 • by Device-R065"
     }
   ],
   "knownRoster": [
