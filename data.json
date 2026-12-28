@@ -3303,7 +3303,7 @@
     {
       "id": 1798462127125,
       "name": "HARI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T14:49:50.622Z"
+    "heartbeatAt": "2026-12-28T14:57:05.407Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798469809744_8hfl",
+      "time": "2026-12-28 20:26:49",
+      "text": "Buy-in increased for HARI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1798469375002_lptj",
       "time": "2026-12-28 20:19:35",
@@ -5350,11 +5355,6 @@
       "id": "L_1797945717571_6w6u",
       "time": "2026-12-22 18:51:57",
       "text": "Manual refresh synchronized with GitHub. • by Device-UJK6"
-    },
-    {
-      "id": "L_1797870117047_urxv",
-      "time": "2026-12-21 21:51:57",
-      "text": "Random picker chose RAVI. • by Device-R065"
     }
   ],
   "knownRoster": [
