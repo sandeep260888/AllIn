@@ -3310,7 +3310,7 @@
     {
       "id": 1798462131466,
       "name": "YATNASH",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T13:39:31.479Z"
+    "heartbeatAt": "2026-12-28T13:54:24.505Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798466048921_b8a5",
+      "time": "2026-12-28 19:24:08",
+      "text": "Buy-in increased for YATNASH: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1798465155712_18kn",
       "time": "2026-12-28 19:09:15",
@@ -5350,11 +5355,6 @@
       "id": "L_1797870018768_wdw3",
       "time": "2026-12-21 21:50:18",
       "text": "Settlement: MOHINI pays RISHI ₹2000.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797870018760_gd73",
-      "time": "2026-12-21 21:50:18",
-      "text": "Settlement calculated (7 transfers). • by Device-R065"
     }
   ],
   "knownRoster": [
