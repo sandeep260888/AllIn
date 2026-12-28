@@ -3324,7 +3324,7 @@
     {
       "id": 1798462167737,
       "name": "RISHI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T15:28:37.606Z"
+    "heartbeatAt": "2026-12-28T15:39:58.900Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798472382949_qogp",
+      "time": "2026-12-28 21:09:42",
+      "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1798471702090_miag",
       "time": "2026-12-28 20:58:22",
@@ -5350,11 +5355,6 @@
       "id": "L_1797945755284_w895",
       "time": "2026-12-22 18:52:35",
       "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by kunal mac"
-    },
-    {
-      "id": "L_1797945752438_zeo8",
-      "time": "2026-12-22 18:52:32",
-      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by kunal mac"
     }
   ],
   "knownRoster": [
