@@ -3317,7 +3317,7 @@
     {
       "id": 1798462163654,
       "name": "GAGAN",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3340,7 +3340,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T13:00:01.899Z"
+    "heartbeatAt": "2026-12-28T13:05:20.624Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3349,6 +3349,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798463104529_vqbg",
+      "time": "2026-12-28 18:35:04",
+      "text": "Buy-in increased for GAGAN: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1798462786229_43fu",
       "time": "2026-12-28 18:29:46",
@@ -5343,11 +5348,6 @@
       "id": "L_1797869942308_opuv",
       "time": "2026-12-21 21:49:02",
       "text": "Settlement: GAGAN pays AKSHAY ₹930.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797869942306_ojdl",
-      "time": "2026-12-21 21:49:02",
-      "text": "Settlement: GAGAN pays HARI ₹150.00 • by Device-R065"
     }
   ],
   "knownRoster": [
