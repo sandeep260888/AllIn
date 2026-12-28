@@ -3344,11 +3344,7 @@
     }
   ],
   "activeSessionId": "S_my79vdrwjdbc1n",
-  "activeHost": {
-    "deviceId": "dev_19asr065",
-    "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T16:46:19.246Z"
-  },
+  "activeHost": null,
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -3356,6 +3352,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798476608112_xogz",
+      "time": "2026-12-28 22:20:08",
+      "text": "Stopped hosting. • by Device-R065"
+    },
     {
       "id": "L_1798476363757_xr1p",
       "time": "2026-12-28 22:16:03",
@@ -5350,11 +5351,6 @@
       "id": "L_1797947240026_9o45",
       "time": "2026-12-22 19:17:20",
       "text": "Buy-in increased for RISHI: count = 3. • by kunal mac"
-    },
-    {
-      "id": "L_1797946667768_54wh",
-      "time": "2026-12-22 19:07:47",
-      "text": "Buy-in increased for RISHI: count = 2. • by kunal mac"
     }
   ],
   "knownRoster": [
