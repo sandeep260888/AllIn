@@ -3326,7 +3326,7 @@
       "name": "RISHI",
       "buyIns": 4,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 9000
     },
     {
       "id": 1798462525691,
@@ -3352,6 +3352,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798477156243_e7ui",
+      "time": "2026-12-28 22:29:16",
+      "text": "Set final coins for RISHI: 9000 coins. • by Device-R065"
+    },
     {
       "id": "L_1798477130568_3h7j",
       "time": "2026-12-28 22:28:50",
@@ -5346,11 +5351,6 @@
       "id": "L_1797949731939_czn0",
       "time": "2026-12-22 19:58:51",
       "text": "Buy-in increased for RISHI: count = 7. • by kunal mac"
-    },
-    {
-      "id": "L_1797949447624_tehp",
-      "time": "2026-12-22 19:54:07",
-      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by kunal mac"
     }
   ],
   "knownRoster": [
