@@ -3277,7 +3277,7 @@
       "name": "SANDEEP",
       "buyIns": 8,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 4210
     },
     {
       "id": 1798462086179,
@@ -3298,7 +3298,7 @@
       "name": "MOHINI",
       "buyIns": 6,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2500
     },
     {
       "id": 1798462127125,
@@ -3312,14 +3312,14 @@
       "name": "YATNASH",
       "buyIns": 8,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 3020
     },
     {
       "id": 1798462163654,
       "name": "GAGAN",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 6600
     },
     {
       "id": 1798462167737,
@@ -3333,14 +3333,14 @@
       "name": "RAVI",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2000
     },
     {
       "id": 1798463509716,
       "name": "KUNAL",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 8500
     }
   ],
   "activeSessionId": "S_my79vdrwjdbc1n",
@@ -3352,6 +3352,41 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798477130568_3h7j",
+      "time": "2026-12-28 22:28:50",
+      "text": "Set final coins for MOHINI: 2500 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798477123951_a29f",
+      "time": "2026-12-28 22:28:43",
+      "text": "Set final coins for YATNASH: 3020 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798477119926_dqrk",
+      "time": "2026-12-28 22:28:39",
+      "text": "Set final coins for SANDEEP: 4210 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798477114417_nkpw",
+      "time": "2026-12-28 22:28:34",
+      "text": "Set final coins for KUNAL: 8500 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798477110509_0rkv",
+      "time": "2026-12-28 22:28:30",
+      "text": "Set final coins for GAGAN: 6600 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798477105313_ja28",
+      "time": "2026-12-28 22:28:25",
+      "text": "Set final coins for RAVI: 2000 coins. • by Device-R065"
+    },
+    {
+      "id": "L_1798477094296_fxvn",
+      "time": "2026-12-28 22:28:14",
+      "text": "Set final coins for HARI: 0 coins. • by Device-R065"
+    },
     {
       "id": "L_1798476777237_0wyy",
       "time": "2026-12-28 22:22:57",
@@ -5316,41 +5351,6 @@
       "id": "L_1797949447624_tehp",
       "time": "2026-12-22 19:54:07",
       "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by kunal mac"
-    },
-    {
-      "id": "L_1797948973942_y167",
-      "time": "2026-12-22 19:46:13",
-      "text": "Buy-in increased for HARI: count = 2. • by kunal mac"
-    },
-    {
-      "id": "L_1797948970719_xgsv",
-      "time": "2026-12-22 19:46:10",
-      "text": "Buy-in increased for RISHI: count = 6. • by kunal mac"
-    },
-    {
-      "id": "L_1797948654662_839w",
-      "time": "2026-12-22 19:40:54",
-      "text": "Buy-in increased for RISHI: count = 5. • by kunal mac"
-    },
-    {
-      "id": "L_1797948500546_sq3g",
-      "time": "2026-12-22 19:38:20",
-      "text": "Buy-in increased for SANDEEP: count = 4. • by kunal mac"
-    },
-    {
-      "id": "L_1797948358647_g0bx",
-      "time": "2026-12-22 19:35:58",
-      "text": "Buy-in increased for RISHI: count = 4. • by kunal mac"
-    },
-    {
-      "id": "L_1797948350491_m7bz",
-      "time": "2026-12-22 19:35:50",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
-    },
-    {
-      "id": "L_1797948131556_hvyl",
-      "time": "2026-12-22 19:32:11",
-      "text": "Buy-in increased for RAVI: count = 2. • by kunal mac"
     }
   ],
   "knownRoster": [
