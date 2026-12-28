@@ -3310,7 +3310,7 @@
     {
       "id": 1798462131466,
       "name": "YATNASH",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T14:34:47.205Z"
+    "heartbeatAt": "2026-12-28T14:38:23.884Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798468688057_gz7s",
+      "time": "2026-12-28 20:08:08",
+      "text": "Buy-in increased for YATNASH: count = 5. • by Device-R065"
+    },
     {
       "id": "L_1798468471608_1ejl",
       "time": "2026-12-28 20:04:31",
@@ -5350,11 +5355,6 @@
       "id": "L_1797870116486_gyt8",
       "time": "2026-12-21 21:51:56",
       "text": "Random picker chose AKSHAY. • by Device-R065"
-    },
-    {
-      "id": "L_1797870018784_729g",
-      "time": "2026-12-21 21:50:18",
-      "text": "Settlement: ABHISHEK pays RAVI ₹630.00 • by Device-R065"
     }
   ],
   "knownRoster": [
