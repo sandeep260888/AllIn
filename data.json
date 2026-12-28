@@ -3275,7 +3275,7 @@
     {
       "id": 1798462053502,
       "name": "SANDEEP",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3303,7 +3303,7 @@
     {
       "id": 1798462127125,
       "name": "HARI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T14:40:57.412Z"
+    "heartbeatAt": "2026-12-28T14:49:50.622Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,16 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798469375002_lptj",
+      "time": "2026-12-28 20:19:35",
+      "text": "Buy-in increased for SANDEEP: count = 4. • by Device-R065"
+    },
+    {
+      "id": "L_1798469372378_xvkj",
+      "time": "2026-12-28 20:19:32",
+      "text": "Buy-in increased for HARI: count = 3. • by Device-R065"
+    },
     {
       "id": "L_1798468841467_cqls",
       "time": "2026-12-28 20:10:41",
@@ -5345,16 +5355,6 @@
       "id": "L_1797870117047_urxv",
       "time": "2026-12-21 21:51:57",
       "text": "Random picker chose RAVI. • by Device-R065"
-    },
-    {
-      "id": "L_1797870116839_2uw2",
-      "time": "2026-12-21 21:51:56",
-      "text": "Random picker chose AKSHAY. • by Device-R065"
-    },
-    {
-      "id": "L_1797870116655_7fb7",
-      "time": "2026-12-21 21:51:56",
-      "text": "Random picker chose SANDEEP. • by Device-R065"
     }
   ],
   "knownRoster": [
