@@ -3273,74 +3273,18 @@
   ],
   "activePlayers": [
     {
-      "id": 1798312943562,
-      "name": "GAGAN",
-      "buyIns": 11,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    },
-    {
-      "id": 1798316861074,
-      "name": "ABHISHEK",
-      "buyIns": 5,
-      "buyInCoins": 1000,
-      "cashOutCoins": 25560
-    },
-    {
-      "id": 1798316870656,
-      "name": "KUNAL",
-      "buyIns": 4,
-      "buyInCoins": 1000,
-      "cashOutCoins": 9500
-    },
-    {
-      "id": 1798316888314,
-      "name": "AMAN",
-      "buyIns": 3,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    },
-    {
-      "id": 1798316896492,
+      "id": 1798462053502,
       "name": "SANDEEP",
-      "buyIns": 2,
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 5000
-    },
-    {
-      "id": 1798316902109,
-      "name": "RAVI",
-      "buyIns": 2,
-      "buyInCoins": 1000,
-      "cashOutCoins": 6500
-    },
-    {
-      "id": 1798316908913,
-      "name": "HARI",
-      "buyIns": 16,
-      "buyInCoins": 1000,
-      "cashOutCoins": 2030
-    },
-    {
-      "id": 1798316943282,
-      "name": "ALOK",
-      "buyIns": 13,
-      "buyInCoins": 1000,
-      "cashOutCoins": 12910
-    },
-    {
-      "id": 1798316962161,
-      "name": "RISHI",
-      "buyIns": 8,
-      "buyInCoins": 1000,
-      "cashOutCoins": 2500
+      "cashOutCoins": 0
     }
   ],
-  "activeSessionId": "S_my4t3ft02xbcmw",
+  "activeSessionId": "S_my79vdrwjdbc1n",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T12:47:15.914Z"
+    "heartbeatAt": "2026-12-28T12:47:49.565Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3349,6 +3293,21 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798462053502_e3x2",
+      "time": "2026-12-28 18:17:33",
+      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798462053500_7zo4",
+      "time": "2026-12-28 18:17:33",
+      "text": "Started new session and claimed host. • by Device-R065"
+    },
+    {
+      "id": "L_1798462042998_lsy4",
+      "time": "2026-12-28 18:17:22",
+      "text": "Cleared active session dashboard. • by Device-R065"
+    },
     {
       "id": "L_1798462034976_f9or",
       "time": "2026-12-28 18:17:14",
@@ -5333,21 +5292,6 @@
       "id": "L_1797869877143_8ue3",
       "time": "2026-12-21 21:47:57",
       "text": "Set final coins for HARI: 5000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869872810_lzom",
-      "time": "2026-12-21 21:47:52",
-      "text": "Set final coins for HARI: 4720 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869849047_clag",
-      "time": "2026-12-21 21:47:29",
-      "text": "Switched entry mode to ₹ Value. • by Device-R065"
-    },
-    {
-      "id": "L_1797869846347_w1l7",
-      "time": "2026-12-21 21:47:26",
-      "text": "Set final coins for RAVI: 4000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
