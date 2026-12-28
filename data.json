@@ -3284,7 +3284,7 @@
       "name": "ABHISHEK",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 6000
     },
     {
       "id": 1798462089520,
@@ -3331,7 +3331,7 @@
     {
       "id": 1798462525691,
       "name": "RAVI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T14:27:00.277Z"
+    "heartbeatAt": "2026-12-28T14:34:47.205Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,16 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798468471608_1ejl",
+      "time": "2026-12-28 20:04:31",
+      "text": "Buy-in increased for RAVI: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1798468467075_rtzz",
+      "time": "2026-12-28 20:04:27",
+      "text": "Set final coins for ABHISHEK: 6000 coins. • by Device-R065"
+    },
     {
       "id": "L_1798468004459_vl7z",
       "time": "2026-12-28 19:56:44",
@@ -5345,16 +5355,6 @@
       "id": "L_1797870018784_729g",
       "time": "2026-12-21 21:50:18",
       "text": "Settlement: ABHISHEK pays RAVI ₹630.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797870018782_48x3",
-      "time": "2026-12-21 21:50:18",
-      "text": "Settlement: ABHISHEK pays AKSHAY ₹370.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797870018779_f4wa",
-      "time": "2026-12-21 21:50:18",
-      "text": "Settlement: GAGAN pays AKSHAY ₹930.00 • by Device-R065"
     }
   ],
   "knownRoster": [
