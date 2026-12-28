@@ -3310,7 +3310,7 @@
     {
       "id": 1798462131466,
       "name": "YATNASH",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T14:16:29.098Z"
+    "heartbeatAt": "2026-12-28T14:27:00.277Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798468004459_vl7z",
+      "time": "2026-12-28 19:56:44",
+      "text": "Buy-in increased for YATNASH: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1798467373041_tftk",
       "time": "2026-12-28 19:46:13",
@@ -5350,11 +5355,6 @@
       "id": "L_1797870018779_f4wa",
       "time": "2026-12-21 21:50:18",
       "text": "Settlement: GAGAN pays AKSHAY ₹930.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797870018777_7acm",
-      "time": "2026-12-21 21:50:18",
-      "text": "Settlement: GAGAN pays HARI ₹150.00 • by Device-R065"
     }
   ],
   "knownRoster": [
