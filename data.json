@@ -3296,7 +3296,7 @@
     {
       "id": 1798462115067,
       "name": "MOHINI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T15:45:59.617Z"
+    "heartbeatAt": "2026-12-28T15:55:52.281Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798473336223_qkso",
+      "time": "2026-12-28 21:25:36",
+      "text": "Buy-in increased for MOHINI: count = 4. • by Device-R065"
+    },
     {
       "id": "L_1798472743987_38ut",
       "time": "2026-12-28 21:15:43",
@@ -5350,11 +5355,6 @@
       "id": "L_1797945770779_mgws",
       "time": "2026-12-22 18:52:50",
       "text": "Added \"HARI\" with 1 buy-in (1000c). • by kunal mac"
-    },
-    {
-      "id": "L_1797945764412_dgec",
-      "time": "2026-12-22 18:52:44",
-      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by kunal mac"
     }
   ],
   "knownRoster": [
