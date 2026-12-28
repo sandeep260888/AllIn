@@ -3292,13 +3292,34 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1798462115067,
+      "name": "MOHINI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798462127125,
+      "name": "HARI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798462131466,
+      "name": "YATNASH",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_my79vdrwjdbc1n",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T12:48:25.137Z"
+    "heartbeatAt": "2026-12-28T12:49:07.028Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3307,6 +3328,21 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798462131466_19fw",
+      "time": "2026-12-28 18:18:51",
+      "text": "Added \"YATNASH\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798462127125_hzhw",
+      "time": "2026-12-28 18:18:47",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798462115068_n52b",
+      "time": "2026-12-28 18:18:35",
+      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1798462089521_v83x",
       "time": "2026-12-28 18:18:09",
@@ -5291,21 +5327,6 @@
       "id": "L_1797869921684_30k3",
       "time": "2026-12-21 21:48:41",
       "text": "Set final coins for RAVI: 4260 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869918752_g9sq",
-      "time": "2026-12-21 21:48:38",
-      "text": "Set final coins for MOHINI: 0 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869913341_vncy",
-      "time": "2026-12-21 21:48:33",
-      "text": "Set final coins for MOHINI: 260 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869895527_n54f",
-      "time": "2026-12-21 21:48:15",
-      "text": "Set final coins for HARI: 5000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
