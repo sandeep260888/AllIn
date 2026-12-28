@@ -3353,6 +3353,11 @@
   },
   "logs": [
     {
+      "id": "L_1798477230756_m5ag",
+      "time": "2026-12-28 22:30:30",
+      "text": "Set final coins for KUNAL: 8320 coins. • by Device-R065"
+    },
+    {
       "id": "L_1798477214421_a0fu",
       "time": "2026-12-28 22:30:14",
       "text": "Set final coins for KUNAL: 8 coins. • by Device-R065"
@@ -5346,11 +5351,6 @@
       "id": "L_1797950620399_jizx",
       "time": "2026-12-22 20:13:40",
       "text": "Buy-in increased for MOHINI: count = 2. • by kunal mac"
-    },
-    {
-      "id": "L_1797950161707_k09z",
-      "time": "2026-12-22 20:06:01",
-      "text": "Buy-in increased for GAGAN: count = 2. • by kunal mac"
     }
   ],
   "knownRoster": [
