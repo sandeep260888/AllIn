@@ -3313,13 +3313,27 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1798462163654,
+      "name": "GAGAN",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798462167737,
+      "name": "RISHI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_my79vdrwjdbc1n",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T12:49:07.028Z"
+    "heartbeatAt": "2026-12-28T12:49:43.790Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3328,6 +3342,16 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798462167737_oea3",
+      "time": "2026-12-28 18:19:27",
+      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798462163654_8p5b",
+      "time": "2026-12-28 18:19:23",
+      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1798462131466_19fw",
       "time": "2026-12-28 18:18:51",
@@ -5317,16 +5341,6 @@
       "id": "L_1797869942295_i76b",
       "time": "2026-12-21 21:49:02",
       "text": "Settlement calculated (7 transfers). • by Device-R065"
-    },
-    {
-      "id": "L_1797869928901_eh13",
-      "time": "2026-12-21 21:48:48",
-      "text": "Switched entry mode to Coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869921684_30k3",
-      "time": "2026-12-21 21:48:41",
-      "text": "Set final coins for RAVI: 4260 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
