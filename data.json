@@ -3296,7 +3296,7 @@
     {
       "id": 1798462115067,
       "name": "MOHINI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3310,7 +3310,7 @@
     {
       "id": 1798462131466,
       "name": "YATNASH",
-      "buyIns": 6,
+      "buyIns": 7,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3338,7 +3338,7 @@
     {
       "id": 1798463509716,
       "name": "KUNAL",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T14:57:05.407Z"
+    "heartbeatAt": "2026-12-28T15:28:20.763Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,21 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798471110493_pibh",
+      "time": "2026-12-28 20:48:30",
+      "text": "Buy-in increased for KUNAL: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1798471108098_z8k7",
+      "time": "2026-12-28 20:48:28",
+      "text": "Buy-in increased for MOHINI: count = 3. • by Device-R065"
+    },
+    {
+      "id": "L_1798471105914_c9yf",
+      "time": "2026-12-28 20:48:25",
+      "text": "Buy-in increased for YATNASH: count = 7. • by Device-R065"
+    },
     {
       "id": "L_1798469809744_8hfl",
       "time": "2026-12-28 20:26:49",
@@ -5340,21 +5355,6 @@
       "id": "L_1797945746413_zcyc",
       "time": "2026-12-22 18:52:26",
       "text": "Added \"RISHI\" with 1 buy-in (1000c). • by kunal mac"
-    },
-    {
-      "id": "L_1797945746410_papt",
-      "time": "2026-12-22 18:52:26",
-      "text": "Started new session and claimed host. • by kunal mac"
-    },
-    {
-      "id": "L_1797945726278_4xa3",
-      "time": "2026-12-22 18:52:06",
-      "text": "Cleared active session dashboard. • by Device-UJK6"
-    },
-    {
-      "id": "L_1797945717571_6w6u",
-      "time": "2026-12-22 18:51:57",
-      "text": "Manual refresh synchronized with GitHub. • by Device-UJK6"
     }
   ],
   "knownRoster": [
