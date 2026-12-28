@@ -3303,7 +3303,7 @@
     {
       "id": 1798462127125,
       "name": "HARI",
-      "buyIns": 5,
+      "buyIns": 6,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T16:45:59.454Z"
+    "heartbeatAt": "2026-12-28T16:46:19.246Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798476363757_xr1p",
+      "time": "2026-12-28 22:16:03",
+      "text": "Buy-in increased for HARI: count = 6. • by Device-R065"
+    },
     {
       "id": "L_1798476343438_l9a4",
       "time": "2026-12-28 22:15:43",
@@ -5350,11 +5355,6 @@
       "id": "L_1797946667768_54wh",
       "time": "2026-12-22 19:07:47",
       "text": "Buy-in increased for RISHI: count = 2. • by kunal mac"
-    },
-    {
-      "id": "L_1797946560621_saat",
-      "time": "2026-12-22 19:06:00",
-      "text": "Buy-in increased for SANDEEP: count = 3. • by kunal mac"
     }
   ],
   "knownRoster": [
