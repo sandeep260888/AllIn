@@ -1,6 +1,72 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_my79vdrwjdbc1n",
+      "date": "2026-12-28T17:02:05.088Z",
+      "entries": [
+        {
+          "name": "SANDEEP",
+          "investedCoins": 8000,
+          "finalCoins": 4210,
+          "netVal": -1895
+        },
+        {
+          "name": "ABHISHEK",
+          "investedCoins": 2000,
+          "finalCoins": 6000,
+          "netVal": 2000
+        },
+        {
+          "name": "AKSHAY",
+          "investedCoins": 2000,
+          "finalCoins": 3750,
+          "netVal": 875
+        },
+        {
+          "name": "MOHINI",
+          "investedCoins": 6000,
+          "finalCoins": 2500,
+          "netVal": -1750
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 8000,
+          "finalCoins": 0,
+          "netVal": -4000
+        },
+        {
+          "name": "YATNASH",
+          "investedCoins": 8000,
+          "finalCoins": 3020,
+          "netVal": -2490
+        },
+        {
+          "name": "GAGAN",
+          "investedCoins": 2000,
+          "finalCoins": 6600,
+          "netVal": 2300
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 4000,
+          "finalCoins": 8600,
+          "netVal": 2300
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 2000,
+          "finalCoins": 2000,
+          "netVal": 0
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 3000,
+          "finalCoins": 8320,
+          "netVal": 2660
+        }
+      ]
+    },
+    {
       "sessionId": "S_my4t3ft02xbcmw",
       "date": "2026-12-27T05:46:37.964Z",
       "entries": [
@@ -3353,6 +3419,56 @@
   },
   "logs": [
     {
+      "id": "L_1798477325088_g4v0",
+      "time": "2026-12-28 22:32:05",
+      "text": "Saved session to database. • by Device-R065"
+    },
+    {
+      "id": "L_1798477250498_ctr9",
+      "time": "2026-12-28 22:30:50",
+      "text": "Settlement: MOHINI pays AKSHAY ₹875.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798477250496_kvs1",
+      "time": "2026-12-28 22:30:50",
+      "text": "Settlement: MOHINI pays ABHISHEK ₹875.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798477250495_0t4a",
+      "time": "2026-12-28 22:30:50",
+      "text": "Settlement: SANDEEP pays ABHISHEK ₹1125.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798477250493_7ntm",
+      "time": "2026-12-28 22:30:50",
+      "text": "Settlement: SANDEEP pays RISHI ₹770.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798477250492_xblr",
+      "time": "2026-12-28 22:30:50",
+      "text": "Settlement: YATNASH pays RISHI ₹1530.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798477250491_5uiq",
+      "time": "2026-12-28 22:30:50",
+      "text": "Settlement: YATNASH pays GAGAN ₹960.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798477250490_3ao0",
+      "time": "2026-12-28 22:30:50",
+      "text": "Settlement: HARI pays GAGAN ₹1340.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798477250486_01xy",
+      "time": "2026-12-28 22:30:50",
+      "text": "Settlement: HARI pays KUNAL ₹2660.00 • by Device-R065"
+    },
+    {
+      "id": "L_1798477250480_imma",
+      "time": "2026-12-28 22:30:50",
+      "text": "Settlement calculated (8 transfers). • by Device-R065"
+    },
+    {
       "id": "L_1798477230756_m5ag",
       "time": "2026-12-28 22:30:30",
       "text": "Set final coins for KUNAL: 8320 coins. • by Device-R065"
@@ -5301,56 +5417,6 @@
       "id": "L_1797953289453_xzf1",
       "time": "2026-12-22 20:58:09",
       "text": "Buy-in increased for GAGAN: count = 6. • by kunal mac"
-    },
-    {
-      "id": "L_1797953174717_4zgs",
-      "time": "2026-12-22 20:56:14",
-      "text": "Buy-in increased for GAGAN: count = 5. • by kunal mac"
-    },
-    {
-      "id": "L_1797953169272_pn1c",
-      "time": "2026-12-22 20:56:09",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
-    },
-    {
-      "id": "L_1797953065103_t724",
-      "time": "2026-12-22 20:54:25",
-      "text": "Buy-in increased for GAGAN: count = 4. • by kunal mac"
-    },
-    {
-      "id": "L_1797953064004_h84v",
-      "time": "2026-12-22 20:54:24",
-      "text": "Buy-in decreased for SANDEEP: count = 7. • by kunal mac"
-    },
-    {
-      "id": "L_1797953053285_j93d",
-      "time": "2026-12-22 20:54:13",
-      "text": "Buy-in increased for SANDEEP: count = 8. • by kunal mac"
-    },
-    {
-      "id": "L_1797952747397_x2fz",
-      "time": "2026-12-22 20:49:07",
-      "text": "Buy-in increased for GAGAN: count = 3. • by kunal mac"
-    },
-    {
-      "id": "L_1797952745527_avff",
-      "time": "2026-12-22 20:49:05",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
-    },
-    {
-      "id": "L_1797951983728_2egn",
-      "time": "2026-12-22 20:36:23",
-      "text": "Buy-in increased for SANDEEP: count = 7. • by kunal mac"
-    },
-    {
-      "id": "L_1797951151968_vndd",
-      "time": "2026-12-22 20:22:31",
-      "text": "Buy-in increased for SANDEEP: count = 6. • by kunal mac"
-    },
-    {
-      "id": "L_1797950620399_jizx",
-      "time": "2026-12-22 20:13:40",
-      "text": "Buy-in increased for MOHINI: count = 2. • by kunal mac"
     }
   ],
   "knownRoster": [
