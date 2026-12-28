@@ -3310,7 +3310,7 @@
     {
       "id": 1798462131466,
       "name": "YATNASH",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3327,13 +3327,20 @@
       "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1798462525691,
+      "name": "RAVI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_my79vdrwjdbc1n",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T12:53:19.903Z"
+    "heartbeatAt": "2026-12-28T12:55:41.314Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3342,6 +3349,16 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798462525691_8g3a",
+      "time": "2026-12-28 18:25:25",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798462521266_1n0e",
+      "time": "2026-12-28 18:25:21",
+      "text": "Buy-in increased for YATNASH: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1798462384196_xui9",
       "time": "2026-12-28 18:23:04",
@@ -5331,16 +5348,6 @@
       "id": "L_1797869942304_nv09",
       "time": "2026-12-21 21:49:02",
       "text": "Settlement: SANDEEP pays HARI ₹1350.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797869942302_5mq9",
-      "time": "2026-12-21 21:49:02",
-      "text": "Settlement: MOHINI pays HARI ₹500.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797869942299_muy1",
-      "time": "2026-12-21 21:49:02",
-      "text": "Settlement: MOHINI pays RISHI ₹2000.00 • by Device-R065"
     }
   ],
   "knownRoster": [
