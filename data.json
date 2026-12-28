@@ -3278,13 +3278,27 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1798462086179,
+      "name": "ABHISHEK",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798462089520,
+      "name": "AKSHAY",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_my79vdrwjdbc1n",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T12:47:49.565Z"
+    "heartbeatAt": "2026-12-28T12:48:25.137Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3293,6 +3307,16 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798462089521_v83x",
+      "time": "2026-12-28 18:18:09",
+      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798462086179_ajjo",
+      "time": "2026-12-28 18:18:06",
+      "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Device-R065"
+    },
     {
       "id": "L_1798462053502_e3x2",
       "time": "2026-12-28 18:17:33",
@@ -5281,16 +5305,6 @@
     {
       "id": "L_1797869895527_n54f",
       "time": "2026-12-21 21:48:15",
-      "text": "Set final coins for HARI: 5000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869891135_a7ss",
-      "time": "2026-12-21 21:48:11",
-      "text": "Set final coins for HARI: 4720 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869877143_8ue3",
-      "time": "2026-12-21 21:47:57",
       "text": "Set final coins for HARI: 5000 coins. • by Device-R065"
     }
   ],
