@@ -3303,7 +3303,7 @@
     {
       "id": 1798462127125,
       "name": "HARI",
-      "buyIns": 7,
+      "buyIns": 8,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3352,6 +3352,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798476777237_0wyy",
+      "time": "2026-12-28 22:22:57",
+      "text": "Buy-in increased for HARI: count = 8. • by Device-R065"
+    },
     {
       "id": "L_1798476628953_z84m",
       "time": "2026-12-28 22:20:28",
@@ -5346,11 +5351,6 @@
       "id": "L_1797948131556_hvyl",
       "time": "2026-12-22 19:32:11",
       "text": "Buy-in increased for RAVI: count = 2. • by kunal mac"
-    },
-    {
-      "id": "L_1797947473656_vnqz",
-      "time": "2026-12-22 19:21:13",
-      "text": "Pushed live state to GitHub repo. • by kunal mac"
     }
   ],
   "knownRoster": [
