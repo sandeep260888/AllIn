@@ -3282,14 +3282,14 @@
     {
       "id": 1798462086179,
       "name": "ABHISHEK",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
       "id": 1798462089520,
       "name": "AKSHAY",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3334,13 +3334,20 @@
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1798463509716,
+      "name": "KUNAL",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_my79vdrwjdbc1n",
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T13:05:20.624Z"
+    "heartbeatAt": "2026-12-28T13:12:05.296Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3349,6 +3356,21 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798463509716_4d2w",
+      "time": "2026-12-28 18:41:49",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Device-R065"
+    },
+    {
+      "id": "L_1798463498037_7dfz",
+      "time": "2026-12-28 18:41:38",
+      "text": "Buy-in increased for ABHISHEK: count = 2. • by Device-R065"
+    },
+    {
+      "id": "L_1798463494859_yleh",
+      "time": "2026-12-28 18:41:34",
+      "text": "Buy-in increased for AKSHAY: count = 2. • by Device-R065"
+    },
     {
       "id": "L_1798463104529_vqbg",
       "time": "2026-12-28 18:35:04",
@@ -5333,21 +5355,6 @@
       "id": "L_1797870003328_33w7",
       "time": "2026-12-21 21:50:03",
       "text": "Saved session to database. • by Device-R065"
-    },
-    {
-      "id": "L_1797869942310_n5b3",
-      "time": "2026-12-21 21:49:02",
-      "text": "Settlement: ABHISHEK pays RAVI ₹630.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797869942309_vbpx",
-      "time": "2026-12-21 21:49:02",
-      "text": "Settlement: ABHISHEK pays AKSHAY ₹370.00 • by Device-R065"
-    },
-    {
-      "id": "L_1797869942308_opuv",
-      "time": "2026-12-21 21:49:02",
-      "text": "Settlement: GAGAN pays AKSHAY ₹930.00 • by Device-R065"
     }
   ],
   "knownRoster": [
