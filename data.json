@@ -3338,9 +3338,9 @@
   ],
   "activeSessionId": "S_my4t3ft02xbcmw",
   "activeHost": {
-    "deviceId": "dev_rjvk3w9d",
-    "deviceName": "Device-3W9D",
-    "heartbeatAt": "2026-12-27T05:46:38.724Z"
+    "deviceId": "dev_19asr065",
+    "deviceName": "Device-R065",
+    "heartbeatAt": "2026-12-28T12:47:15.914Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3349,6 +3349,41 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798462034976_f9or",
+      "time": "2026-12-28 18:17:14",
+      "text": "Took over hosting from Device-3W9D (inactive 8h+). • by Device-R065"
+    },
+    {
+      "id": "L_1798462029458_4c83",
+      "time": "2026-12-28 18:17:09",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
+    {
+      "id": "L_1798383168813_pmuj",
+      "time": "2026-12-27 20:22:48",
+      "text": "Random picker chose ABHISHEK. • by Device-R065"
+    },
+    {
+      "id": "L_1798383168571_v8uq",
+      "time": "2026-12-27 20:22:48",
+      "text": "Random picker chose KUNAL. • by Device-R065"
+    },
+    {
+      "id": "L_1798383168318_d6vp",
+      "time": "2026-12-27 20:22:48",
+      "text": "Random picker chose GAGAN. • by Device-R065"
+    },
+    {
+      "id": "L_1798383168025_72bv",
+      "time": "2026-12-27 20:22:48",
+      "text": "Random picker chose HARI. • by Device-R065"
+    },
+    {
+      "id": "L_1798383155677_8y5j",
+      "time": "2026-12-27 20:22:35",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
+    },
     {
       "id": "L_1798350397965_yubg",
       "time": "2026-12-27 11:16:37",
@@ -4288,6 +4323,11 @@
       "id": "L_1798042540662_t34p",
       "time": "2026-12-23 21:45:40",
       "text": "Manual refresh synchronized with GitHub. • by Device-3W9D"
+    },
+    {
+      "id": "L_1798041830613_lthi",
+      "time": "2026-12-23 21:33:50",
+      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
     },
     {
       "id": "L_1798041823758_9z53",
@@ -5308,46 +5348,6 @@
       "id": "L_1797869846347_w1l7",
       "time": "2026-12-21 21:47:26",
       "text": "Set final coins for RAVI: 4000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869841241_3ffv",
-      "time": "2026-12-21 21:47:21",
-      "text": "Set final coins for RAVI: 4 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869823315_fax2",
-      "time": "2026-12-21 21:47:03",
-      "text": "Set final coins for RISHI: 6000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869676382_1fhv",
-      "time": "2026-12-21 21:44:36",
-      "text": "Set final coins for ABHISHEK: 0 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869671257_tqqa",
-      "time": "2026-12-21 21:44:31",
-      "text": "Set final coins for RAVI: 4750 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869666747_p7kv",
-      "time": "2026-12-21 21:44:26",
-      "text": "Set final coins for MOHINI: 0 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869665138_0hgb",
-      "time": "2026-12-21 21:44:25",
-      "text": "Set final coins for SANDEEP: 2300 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869657681_pj0i",
-      "time": "2026-12-21 21:44:17",
-      "text": "Set final coins for RISHI: 6500 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1797869655714_6jv0",
-      "time": "2026-12-21 21:44:15",
-      "text": "Set final coins for GAGAN: 840 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
