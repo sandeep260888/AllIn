@@ -3310,7 +3310,7 @@
     {
       "id": 1798462131466,
       "name": "YATNASH",
-      "buyIns": 7,
+      "buyIns": 8,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3347,7 +3347,7 @@
   "activeHost": {
     "deviceId": "dev_19asr065",
     "deviceName": "Device-R065",
-    "heartbeatAt": "2026-12-28T15:39:58.900Z"
+    "heartbeatAt": "2026-12-28T15:43:20.549Z"
   },
   "settings": {
     "coinCount": "2",
@@ -3356,6 +3356,11 @@
     "milestones": []
   },
   "logs": [
+    {
+      "id": "L_1798472584715_tr49",
+      "time": "2026-12-28 21:13:04",
+      "text": "Buy-in increased for YATNASH: count = 8. • by Device-R065"
+    },
     {
       "id": "L_1798472382949_qogp",
       "time": "2026-12-28 21:09:42",
@@ -5350,11 +5355,6 @@
       "id": "L_1797945758342_lmrv",
       "time": "2026-12-22 18:52:38",
       "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by kunal mac"
-    },
-    {
-      "id": "L_1797945755284_w895",
-      "time": "2026-12-22 18:52:35",
-      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by kunal mac"
     }
   ],
   "knownRoster": [
