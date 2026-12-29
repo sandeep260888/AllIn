@@ -3350,7 +3350,7 @@
       "name": "HARI",
       "buyIns": 10,
       "buyInCoins": 1000,
-      "cashOutCoins": 2000
+      "cashOutCoins": 0
     },
     {
       "id": 1798543601180,
@@ -3427,6 +3427,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798560324483_5e8t",
+      "time": "2026-12-29 21:35:24",
+      "text": "Set final coins for HARI: 0 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798560321131_nsyk",
+      "time": "2026-12-29 21:35:21",
+      "text": "Buy-in decreased for HARI: count = 10. • by Ravi"
+    },
+    {
+      "id": "L_1798560309399_yado",
+      "time": "2026-12-29 21:35:09",
+      "text": "Buy-in increased for HARI: count = 11. • by Ravi"
+    },
     {
       "id": "L_1798560076068_gp3k",
       "time": "2026-12-29 21:31:16",
@@ -5411,21 +5426,6 @@
       "id": "L_1798039100712_ah9l",
       "time": "2026-12-23 20:48:20",
       "text": "Buy-in increased for RISHI: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1798039089306_hd2q",
-      "time": "2026-12-23 20:48:09",
-      "text": "Buy-in increased for RISHI: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1798037807609_lyyy",
-      "time": "2026-12-23 20:26:47",
-      "text": "Buy-in increased for KUNAL: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1798036468845_p5mj",
-      "time": "2026-12-23 20:04:28",
-      "text": "Buy-in increased for YATNASH: count = 6. • by Device-R065"
     }
   ],
   "knownRoster": [
