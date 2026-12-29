@@ -3397,7 +3397,7 @@
     {
       "id": 1798544848489,
       "name": "SANDEEP",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3420,6 +3420,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798546530732_wz97",
+      "time": "2026-12-29 17:45:30",
+      "text": "Buy-in increased for SANDEEP: count = 4. • by Ravi"
+    },
     {
       "id": "L_1798546306977_lmav",
       "time": "2026-12-29 17:41:46",
@@ -5414,11 +5419,6 @@
       "id": "L_1798029547929_k6sn",
       "time": "2026-12-23 18:09:07",
       "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1798029544216_vipr",
-      "time": "2026-12-23 18:09:04",
-      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
