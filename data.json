@@ -1,6 +1,72 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_my8mf3ntx059r6",
+      "date": "2026-12-29T16:33:05.364Z",
+      "entries": [
+        {
+          "name": "RAVI",
+          "investedCoins": 3000,
+          "finalCoins": 11030,
+          "netVal": 4015
+        },
+        {
+          "name": "HARI",
+          "investedCoins": 10000,
+          "finalCoins": 510,
+          "netVal": -4745
+        },
+        {
+          "name": "RISHI",
+          "investedCoins": 3000,
+          "finalCoins": 1060,
+          "netVal": -970
+        },
+        {
+          "name": "ABHISHEK",
+          "investedCoins": 2000,
+          "finalCoins": 6000,
+          "netVal": 2000
+        },
+        {
+          "name": "GAGAN",
+          "investedCoins": 3000,
+          "finalCoins": 8280,
+          "netVal": 2640
+        },
+        {
+          "name": "MOHINI",
+          "investedCoins": 7000,
+          "finalCoins": 0,
+          "netVal": -3500
+        },
+        {
+          "name": "YATNASH",
+          "investedCoins": 3000,
+          "finalCoins": 370,
+          "netVal": -1315
+        },
+        {
+          "name": "AKSHAY",
+          "investedCoins": 1000,
+          "finalCoins": 4350,
+          "netVal": 1675
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 9000,
+          "finalCoins": 3700,
+          "netVal": -2650
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 1000,
+          "finalCoins": 6700,
+          "netVal": 2850
+        }
+      ]
+    },
+    {
       "sessionId": "S_my79vdrwjdbc1n",
       "date": "2026-12-28T17:02:05.088Z",
       "entries": [
@@ -3428,6 +3494,11 @@
   },
   "logs": [
     {
+      "id": "L_1798561985364_fx0m",
+      "time": "2026-12-29 22:03:05",
+      "text": "Saved session to database. • by Ravi"
+    },
+    {
       "id": "L_1798561805764_7hg3",
       "time": "2026-12-29 22:00:05",
       "text": "Settlement: RISHI pays AKSHAY ₹970.00 • by Ravi"
@@ -5421,11 +5492,6 @@
       "id": "L_1798041674451_088s",
       "time": "2026-12-23 21:31:14",
       "text": "Settlement: KUNAL pays RAVI ₹255.00 • by Device-R065"
-    },
-    {
-      "id": "L_1798041674450_ibgv",
-      "time": "2026-12-23 21:31:14",
-      "text": "Settlement: KUNAL pays AKSHAY ₹445.00 • by Device-R065"
     }
   ],
   "knownRoster": [
