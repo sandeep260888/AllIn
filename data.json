@@ -3428,6 +3428,16 @@
   },
   "logs": [
     {
+      "id": "L_1798558870007_usjw",
+      "time": "2026-12-29 21:11:10",
+      "text": "Buy-in decreased for MOHINI: count = 7. • by Ravi"
+    },
+    {
+      "id": "L_1798558856457_gqcm",
+      "time": "2026-12-29 21:10:56",
+      "text": "Buy-in increased for MOHINI: count = 8. • by Ravi"
+    },
+    {
       "id": "L_1798558734597_bsde",
       "time": "2026-12-29 21:08:54",
       "text": "Buy-in increased for YATNASH: count = 3. • by Ravi"
@@ -5416,16 +5426,6 @@
       "id": "L_1798036275014_ec1x",
       "time": "2026-12-23 20:01:15",
       "text": "Buy-in increased for HARI: count = 8. • by Device-R065"
-    },
-    {
-      "id": "L_1798036181530_mdf1",
-      "time": "2026-12-23 19:59:41",
-      "text": "Buy-in increased for HARI: count = 7. • by Device-R065"
-    },
-    {
-      "id": "L_1798035877433_ohsn",
-      "time": "2026-12-23 19:54:37",
-      "text": "Buy-in increased for KUNAL: count = 4. • by Device-R065"
     }
   ],
   "knownRoster": [
