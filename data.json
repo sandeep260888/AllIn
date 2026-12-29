@@ -3343,7 +3343,7 @@
       "name": "RAVI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 10900
+      "cashOutCoins": 10
     },
     {
       "id": 1798543598314,
@@ -3371,7 +3371,7 @@
       "name": "GAGAN",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 809
+      "cashOutCoins": 8280
     },
     {
       "id": 1798543610114,
@@ -3427,6 +3427,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798561751760_61i3",
+      "time": "2026-12-29 21:59:11",
+      "text": "Set final coins for GAGAN: 8280 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798561742538_rfc6",
+      "time": "2026-12-29 21:59:02",
+      "text": "Set final coins for GAGAN: 80 coins. • by Ravi"
+    },
     {
       "id": "L_1798561724578_ra8m",
       "time": "2026-12-29 21:58:44",
@@ -5416,16 +5426,6 @@
       "id": "L_1798041559960_j3qr",
       "time": "2026-12-23 21:29:19",
       "text": "Set final coins for RAVI: 2440 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041555047_e3lp",
-      "time": "2026-12-23 21:29:15",
-      "text": "Set final coins for ABHISHEK: 5390 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041549251_xepx",
-      "time": "2026-12-23 21:29:09",
-      "text": "Set final coins for RISHI: 2000 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
