@@ -3348,7 +3348,7 @@
     {
       "id": 1798543598314,
       "name": "HARI",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3420,6 +3420,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798547177061_51pa",
+      "time": "2026-12-29 17:56:17",
+      "text": "Buy-in increased for HARI: count = 5. • by Ravi"
+    },
     {
       "id": "L_1798547159695_nn1p",
       "time": "2026-12-29 17:55:59",
@@ -5414,11 +5419,6 @@
       "id": "L_1798029554529_u21g",
       "time": "2026-12-23 18:09:14",
       "text": "Added \"HARI\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1798029551488_ow1b",
-      "time": "2026-12-23 18:09:11",
-      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Device-R065"
     }
   ],
   "knownRoster": [
