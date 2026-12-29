@@ -3385,7 +3385,7 @@
       "name": "YATNASH",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 1460
+      "cashOutCoins": 0
     },
     {
       "id": 1798543624228,
@@ -3427,6 +3427,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798553207280_pagt",
+      "time": "2026-12-29 19:36:47",
+      "text": "Set final coins for YATNASH: 0 coins. • by Ravi"
+    },
     {
       "id": "L_1798550254917_asc2",
       "time": "2026-12-29 18:47:34",
@@ -5421,11 +5426,6 @@
       "id": "L_1798032149716_63zh",
       "time": "2026-12-23 18:52:29",
       "text": "Buy-in increased for YATNASH: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1798031802160_yz43",
-      "time": "2026-12-23 18:46:42",
-      "text": "Buy-in increased for ABHISHEK: count = 4. • by Device-R065"
     }
   ],
   "knownRoster": [
