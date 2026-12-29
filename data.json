@@ -3357,7 +3357,7 @@
       "name": "RISHI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 1060
     },
     {
       "id": 1798543603864,
@@ -3371,7 +3371,7 @@
       "name": "GAGAN",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 8280
     },
     {
       "id": 1798543610114,
@@ -3427,6 +3427,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798561651651_k3xz",
+      "time": "2026-12-29 21:57:31",
+      "text": "Set final coins for RISHI: 1060 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798561636302_t5od",
+      "time": "2026-12-29 21:57:16",
+      "text": "Set final coins for GAGAN: 8280 coins. • by Ravi"
+    },
     {
       "id": "L_1798560324483_5e8t",
       "time": "2026-12-29 21:35:24",
@@ -5416,16 +5426,6 @@
       "id": "L_1798039819947_c19k",
       "time": "2026-12-23 21:00:19",
       "text": "Buy-in increased for ABHISHEK: count = 5. • by Device-R065"
-    },
-    {
-      "id": "L_1798039101812_478j",
-      "time": "2026-12-23 20:48:21",
-      "text": "Buy-in increased for YATNASH: count = 7. • by Device-R065"
-    },
-    {
-      "id": "L_1798039100712_ah9l",
-      "time": "2026-12-23 20:48:20",
-      "text": "Buy-in increased for RISHI: count = 5. • by Device-R065"
     }
   ],
   "knownRoster": [
