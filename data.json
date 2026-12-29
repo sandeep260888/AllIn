@@ -3428,6 +3428,61 @@
   },
   "logs": [
     {
+      "id": "L_1798561805764_7hg3",
+      "time": "2026-12-29 22:00:05",
+      "text": "Settlement: RISHI pays AKSHAY ₹970.00 • by Ravi"
+    },
+    {
+      "id": "L_1798561805763_hmxa",
+      "time": "2026-12-29 22:00:05",
+      "text": "Settlement: YATNASH pays AKSHAY ₹705.00 • by Ravi"
+    },
+    {
+      "id": "L_1798561805762_vmg7",
+      "time": "2026-12-29 22:00:05",
+      "text": "Settlement: YATNASH pays ABHISHEK ₹610.00 • by Ravi"
+    },
+    {
+      "id": "L_1798561805761_gkzl",
+      "time": "2026-12-29 22:00:05",
+      "text": "Settlement: SANDEEP pays ABHISHEK ₹1390.00 • by Ravi"
+    },
+    {
+      "id": "L_1798561805760_5yop",
+      "time": "2026-12-29 22:00:05",
+      "text": "Settlement: SANDEEP pays GAGAN ₹1260.00 • by Ravi"
+    },
+    {
+      "id": "L_1798561805759_l7x8",
+      "time": "2026-12-29 22:00:05",
+      "text": "Settlement: MOHINI pays GAGAN ₹1380.00 • by Ravi"
+    },
+    {
+      "id": "L_1798561805757_go9a",
+      "time": "2026-12-29 22:00:05",
+      "text": "Settlement: MOHINI pays KUNAL ₹2120.00 • by Ravi"
+    },
+    {
+      "id": "L_1798561805755_82gx",
+      "time": "2026-12-29 22:00:05",
+      "text": "Settlement: HARI pays KUNAL ₹730.00 • by Ravi"
+    },
+    {
+      "id": "L_1798561805753_l08y",
+      "time": "2026-12-29 22:00:05",
+      "text": "Settlement: HARI pays RAVI ₹4015.00 • by Ravi"
+    },
+    {
+      "id": "L_1798561805748_ph0m",
+      "time": "2026-12-29 22:00:05",
+      "text": "Settlement calculated (9 transfers). • by Ravi"
+    },
+    {
+      "id": "L_1798561800380_2bsq",
+      "time": "2026-12-29 22:00:00",
+      "text": "Set final coins for HARI: 510 coins. • by Ravi"
+    },
+    {
       "id": "L_1798561782461_8dep",
       "time": "2026-12-29 21:59:42",
       "text": "Set final coins for RAVI: 11030 coins. • by Ravi"
@@ -5371,61 +5426,6 @@
       "id": "L_1798041674450_ibgv",
       "time": "2026-12-23 21:31:14",
       "text": "Settlement: KUNAL pays AKSHAY ₹445.00 • by Device-R065"
-    },
-    {
-      "id": "L_1798041674448_f21n",
-      "time": "2026-12-23 21:31:14",
-      "text": "Settlement: RISHI pays AKSHAY ₹1155.00 • by Device-R065"
-    },
-    {
-      "id": "L_1798041674446_3x2n",
-      "time": "2026-12-23 21:31:14",
-      "text": "Settlement: RISHI pays HARI ₹2845.00 • by Device-R065"
-    },
-    {
-      "id": "L_1798041674443_stjy",
-      "time": "2026-12-23 21:31:14",
-      "text": "Settlement calculated (5 transfers). • by Device-R065"
-    },
-    {
-      "id": "L_1798041664349_qmpt",
-      "time": "2026-12-23 21:31:04",
-      "text": "Set final coins for HARI: 13690 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041656118_astb",
-      "time": "2026-12-23 21:30:56",
-      "text": "Set final coins for HARI: 13600 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041649267_rovm",
-      "time": "2026-12-23 21:30:49",
-      "text": "Set final coins for HARI: 13530 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041644609_neh1",
-      "time": "2026-12-23 21:30:44",
-      "text": "Switched entry mode to ₹ Value. • by Device-R065"
-    },
-    {
-      "id": "L_1798041633663_uo2z",
-      "time": "2026-12-23 21:30:33",
-      "text": "Set final coins for ABHISHEK: 5000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041624334_ku6r",
-      "time": "2026-12-23 21:30:24",
-      "text": "Set final coins for RAVI: 2340 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041617184_jl7d",
-      "time": "2026-12-23 21:30:17",
-      "text": "Set final coins for AKSHAY: 6200 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041609325_79qa",
-      "time": "2026-12-23 21:30:09",
-      "text": "Set final coins for HARI: 13600 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
