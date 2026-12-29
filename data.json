@@ -3376,7 +3376,7 @@
     {
       "id": 1798543610114,
       "name": "MOHINI",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3427,6 +3427,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798549711280_ihip",
+      "time": "2026-12-29 18:38:31",
+      "text": "Buy-in increased for MOHINI: count = 5. • by Ravi"
+    },
     {
       "id": "L_1798549482297_69fj",
       "time": "2026-12-29 18:34:42",
@@ -5421,11 +5426,6 @@
       "id": "L_1798031794519_xxkl",
       "time": "2026-12-23 18:46:34",
       "text": "Buy-in increased for HARI: count = 2. • by Device-R065"
-    },
-    {
-      "id": "L_1798031644160_suac",
-      "time": "2026-12-23 18:44:04",
-      "text": "Buy-in increased for ABHISHEK: count = 3. • by Device-R065"
     }
   ],
   "knownRoster": [
