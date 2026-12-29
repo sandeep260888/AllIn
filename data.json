@@ -3397,7 +3397,7 @@
     {
       "id": 1798544848489,
       "name": "SANDEEP",
-      "buyIns": 6,
+      "buyIns": 7,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3427,6 +3427,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798555673639_vgqt",
+      "time": "2026-12-29 20:17:53",
+      "text": "Buy-in increased for SANDEEP: count = 7. • by Ravi"
+    },
     {
       "id": "L_1798555071397_ps73",
       "time": "2026-12-29 20:07:51",
@@ -5421,11 +5426,6 @@
       "id": "L_1798035072787_tuv3",
       "time": "2026-12-23 19:41:12",
       "text": "Buy-in increased for KUNAL: count = 3. • by Device-R065"
-    },
-    {
-      "id": "L_1798034898578_njto",
-      "time": "2026-12-23 19:38:18",
-      "text": "Buy-in increased for HARI: count = 5. • by Device-R065"
     }
   ],
   "knownRoster": [
