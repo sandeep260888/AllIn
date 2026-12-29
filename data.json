@@ -3343,7 +3343,7 @@
       "name": "RAVI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 11030
     },
     {
       "id": 1798543598314,
@@ -3385,7 +3385,7 @@
       "name": "YATNASH",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 370
     },
     {
       "id": 1798543624228,
@@ -3427,6 +3427,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798561677584_g6h9",
+      "time": "2026-12-29 21:57:57",
+      "text": "Set final coins for RAVI: 11030 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798561669037_moix",
+      "time": "2026-12-29 21:57:49",
+      "text": "Set final coins for RAVI: 110 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798561667143_0vcr",
+      "time": "2026-12-29 21:57:47",
+      "text": "Set final coins for ABHISHEK: 6000 coins. • by Ravi"
+    },
     {
       "id": "L_1798561651651_k3xz",
       "time": "2026-12-29 21:57:31",
@@ -5411,21 +5426,6 @@
       "id": "L_1798040481637_ifgp",
       "time": "2026-12-23 21:11:21",
       "text": "Buy-in increased for RISHI: count = 8. • by Device-R065"
-    },
-    {
-      "id": "L_1798040455912_vkj5",
-      "time": "2026-12-23 21:10:55",
-      "text": "Buy-in increased for RISHI: count = 7. • by Device-R065"
-    },
-    {
-      "id": "L_1798040140651_m9md",
-      "time": "2026-12-23 21:05:40",
-      "text": "Buy-in increased for RISHI: count = 6. • by Device-R065"
-    },
-    {
-      "id": "L_1798039819947_c19k",
-      "time": "2026-12-23 21:00:19",
-      "text": "Buy-in increased for ABHISHEK: count = 5. • by Device-R065"
     }
   ],
   "knownRoster": [
