@@ -3348,7 +3348,7 @@
     {
       "id": 1798543598314,
       "name": "HARI",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3420,6 +3420,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798546306977_lmav",
+      "time": "2026-12-29 17:41:46",
+      "text": "Buy-in increased for HARI: count = 4. • by Ravi"
+    },
     {
       "id": "L_1798546181381_srq1",
       "time": "2026-12-29 17:39:41",
@@ -5414,11 +5419,6 @@
       "id": "L_1798029544216_vipr",
       "time": "2026-12-23 18:09:04",
       "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Device-R065"
-    },
-    {
-      "id": "L_1798029544215_1xx0",
-      "time": "2026-12-23 18:09:04",
-      "text": "Started new session and claimed host. • by Device-R065"
     }
   ],
   "knownRoster": [
