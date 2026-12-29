@@ -3341,7 +3341,7 @@
     {
       "id": 1798543595085,
       "name": "RAVI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3413,6 +3413,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798544509873_958a",
+      "time": "2026-12-29 17:11:49",
+      "text": "Buy-in increased for RAVI: count = 3. • by Ravi"
+    },
     {
       "id": "L_1798543852673_9wz6",
       "time": "2026-12-29 17:00:52",
@@ -5407,11 +5412,6 @@
       "id": "L_1797957281383_gswj",
       "time": "2026-12-22 22:04:41",
       "text": "Random picker chose HARI. • by kunal mac"
-    },
-    {
-      "id": "L_1797957277424_7dk3",
-      "time": "2026-12-22 22:04:37",
-      "text": "Pushed live state to GitHub repo. • by kunal mac"
     }
   ],
   "knownRoster": [
