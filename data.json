@@ -3362,7 +3362,7 @@
     {
       "id": 1798543603864,
       "name": "ABHISHEK",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3427,6 +3427,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798550254917_asc2",
+      "time": "2026-12-29 18:47:34",
+      "text": "Buy-in increased for ABHISHEK: count = 2. • by Ravi"
+    },
     {
       "id": "L_1798549711280_ihip",
       "time": "2026-12-29 18:38:31",
@@ -5421,11 +5426,6 @@
       "id": "L_1798031802160_yz43",
       "time": "2026-12-23 18:46:42",
       "text": "Buy-in increased for ABHISHEK: count = 4. • by Device-R065"
-    },
-    {
-      "id": "L_1798031794519_xxkl",
-      "time": "2026-12-23 18:46:34",
-      "text": "Buy-in increased for HARI: count = 2. • by Device-R065"
     }
   ],
   "knownRoster": [
