@@ -3428,6 +3428,11 @@
   },
   "logs": [
     {
+      "id": "L_1798561702170_13e8",
+      "time": "2026-12-29 21:58:22",
+      "text": "Set final coins for SANDEEP: 3700 coins. • by Ravi"
+    },
+    {
       "id": "L_1798561695437_0k4f",
       "time": "2026-12-29 21:58:15",
       "text": "Set final coins for KUNAL: 6700 coins. • by Ravi"
@@ -5421,11 +5426,6 @@
       "id": "L_1798041538513_v94v",
       "time": "2026-12-23 21:28:58",
       "text": "Set final coins for HARI: 14000 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798040482813_3eux",
-      "time": "2026-12-23 21:11:22",
-      "text": "Buy-in increased for RISHI: count = 10. • by Device-R065"
     }
   ],
   "knownRoster": [
