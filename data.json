@@ -3350,7 +3350,7 @@
       "name": "HARI",
       "buyIns": 10,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2000
     },
     {
       "id": 1798543601180,
@@ -3427,6 +3427,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798560076068_gp3k",
+      "time": "2026-12-29 21:31:16",
+      "text": "Set final coins for HARI: 2000 coins. • by Ravi"
+    },
     {
       "id": "L_1798558870007_usjw",
       "time": "2026-12-29 21:11:10",
@@ -5421,11 +5426,6 @@
       "id": "L_1798036468845_p5mj",
       "time": "2026-12-23 20:04:28",
       "text": "Buy-in increased for YATNASH: count = 6. • by Device-R065"
-    },
-    {
-      "id": "L_1798036275014_ec1x",
-      "time": "2026-12-23 20:01:15",
-      "text": "Buy-in increased for HARI: count = 8. • by Device-R065"
     }
   ],
   "knownRoster": [
