@@ -3343,14 +3343,14 @@
       "name": "RAVI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 10
+      "cashOutCoins": 11030
     },
     {
       "id": 1798543598314,
       "name": "HARI",
       "buyIns": 10,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 510
     },
     {
       "id": 1798543601180,
@@ -3427,6 +3427,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798561782461_8dep",
+      "time": "2026-12-29 21:59:42",
+      "text": "Set final coins for RAVI: 11030 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798561775977_4753",
+      "time": "2026-12-29 21:59:35",
+      "text": "Set final coins for RAVI: 10 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798561769113_ef5i",
+      "time": "2026-12-29 21:59:29",
+      "text": "Set final coins for RAVI: 10700 coins. • by Ravi"
+    },
     {
       "id": "L_1798561751760_61i3",
       "time": "2026-12-29 21:59:11",
@@ -5411,21 +5426,6 @@
       "id": "L_1798041609325_79qa",
       "time": "2026-12-23 21:30:09",
       "text": "Set final coins for HARI: 13600 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041602609_w9td",
-      "time": "2026-12-23 21:30:02",
-      "text": "Set final coins for HARI: 13800 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041579103_5sxf",
-      "time": "2026-12-23 21:29:39",
-      "text": "Set final coins for KUNAL: 3600 coins. • by Device-R065"
-    },
-    {
-      "id": "L_1798041559960_j3qr",
-      "time": "2026-12-23 21:29:19",
-      "text": "Set final coins for RAVI: 2440 coins. • by Device-R065"
     }
   ],
   "knownRoster": [
