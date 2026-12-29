@@ -3406,7 +3406,7 @@
       "name": "KUNAL",
       "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 6700
     }
   ],
   "activeSessionId": "S_my8mf3ntx059r6",
@@ -3427,6 +3427,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798561684734_6qpi",
+      "time": "2026-12-29 21:58:04",
+      "text": "Set final coins for YATNASH: 370 coins. • by Ravi"
+    },
     {
       "id": "L_1798561677584_g6h9",
       "time": "2026-12-29 21:57:57",
@@ -5421,11 +5426,6 @@
       "id": "L_1798040482162_rtv8",
       "time": "2026-12-23 21:11:22",
       "text": "Buy-in increased for RISHI: count = 9. • by Device-R065"
-    },
-    {
-      "id": "L_1798040481637_ifgp",
-      "time": "2026-12-23 21:11:21",
-      "text": "Buy-in increased for RISHI: count = 8. • by Device-R065"
     }
   ],
   "knownRoster": [
