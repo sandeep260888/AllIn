@@ -3339,85 +3339,138 @@
   ],
   "activePlayers": [
     {
-      "id": 1798462053502,
-      "name": "SANDEEP",
-      "buyIns": 8,
-      "buyInCoins": 1000,
-      "cashOutCoins": 4210
-    },
-    {
-      "id": 1798462086179,
-      "name": "ABHISHEK",
-      "buyIns": 2,
-      "buyInCoins": 1000,
-      "cashOutCoins": 6000
-    },
-    {
-      "id": 1798462089520,
-      "name": "AKSHAY",
-      "buyIns": 2,
-      "buyInCoins": 1000,
-      "cashOutCoins": 3750
-    },
-    {
-      "id": 1798462115067,
+      "id": 1798542787985,
       "name": "MOHINI",
-      "buyIns": 6,
-      "buyInCoins": 1000,
-      "cashOutCoins": 2500
-    },
-    {
-      "id": 1798462127125,
-      "name": "HARI",
-      "buyIns": 8,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
-      "id": 1798462131466,
-      "name": "YATNASH",
-      "buyIns": 8,
+      "id": 1798542791930,
+      "name": "RISHI",
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 3020
+      "cashOutCoins": 0
     },
     {
-      "id": 1798462163654,
+      "id": 1798542795681,
       "name": "GAGAN",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 6600
+      "cashOutCoins": 0
     },
     {
-      "id": 1798462167737,
-      "name": "RISHI",
-      "buyIns": 4,
+      "id": 1798542800494,
+      "name": "ABHISHEK",
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 8600
+      "cashOutCoins": 0
     },
     {
-      "id": 1798462525691,
+      "id": 1798542804181,
+      "name": "YATNASH",
+      "buyIns": 2,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798542811530,
+      "name": "HARI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798542816597,
       "name": "RAVI",
       "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 2000
-    },
-    {
-      "id": 1798463509716,
-      "name": "KUNAL",
-      "buyIns": 3,
-      "buyInCoins": 1000,
-      "cashOutCoins": 8320
+      "cashOutCoins": 0
     }
   ],
-  "activeSessionId": "S_my79vdrwjdbc1n",
+  "activeSessionId": "S_my8lxswce0bzs7",
   "activeHost": null,
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
     "buyInCoins": "1000",
-    "milestones": []
+    "milestones": [
+      5,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15
+    ]
   },
   "logs": [
+    {
+      "id": "L_1798543463276_4csi",
+      "time": "2026-12-29 16:54:23",
+      "text": "Buy-in increased for YATNASH: count = 2. • by Ravi"
+    },
+    {
+      "id": "L_1798543456284_jk36",
+      "time": "2026-12-29 16:54:16",
+      "text": "Buy-in increased for GAGAN: count = 2. • by Ravi"
+    },
+    {
+      "id": "L_1798543349244_vqlk",
+      "time": "2026-12-29 16:52:29",
+      "text": "Buy-in increased for RAVI: count = 2. • by Ravi"
+    },
+    {
+      "id": "L_1798542985594_5bmo",
+      "time": "2026-12-29 16:46:25",
+      "text": "Buy-in increased for MOHINI: count = 2. • by Ravi"
+    },
+    {
+      "id": "L_1798542816597_rsz0",
+      "time": "2026-12-29 16:43:36",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798542811530_rknv",
+      "time": "2026-12-29 16:43:31",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798542804181_6pao",
+      "time": "2026-12-29 16:43:24",
+      "text": "Added \"YATNASH\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798542800494_fabx",
+      "time": "2026-12-29 16:43:20",
+      "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798542795681_si4m",
+      "time": "2026-12-29 16:43:15",
+      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798542791930_50tk",
+      "time": "2026-12-29 16:43:11",
+      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798542787985_r8a5",
+      "time": "2026-12-29 16:43:07",
+      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798542787982_zcqf",
+      "time": "2026-12-29 16:43:07",
+      "text": "Started new session and claimed host. • by Ravi"
+    },
+    {
+      "id": "L_1798542778145_d2r7",
+      "time": "2026-12-29 16:42:58",
+      "text": "Cleared active session dashboard. • by Ravi"
+    },
     {
       "id": "L_1798477328011_ul0h",
       "time": "2026-12-28 22:32:08",
@@ -5352,71 +5405,6 @@
       "id": "L_1797956449999_aw5a",
       "time": "2026-12-22 21:50:49",
       "text": "Buy-in increased for GAGAN: count = 13. • by kunal mac"
-    },
-    {
-      "id": "L_1797956187610_jxtu",
-      "time": "2026-12-22 21:46:27",
-      "text": "Buy-in increased for GAGAN: count = 12. • by kunal mac"
-    },
-    {
-      "id": "L_1797956187292_z40x",
-      "time": "2026-12-22 21:46:27",
-      "text": "Buy-in increased for GAGAN: count = 11. • by kunal mac"
-    },
-    {
-      "id": "L_1797956170083_f8rm",
-      "time": "2026-12-22 21:46:10",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
-    },
-    {
-      "id": "L_1797956037369_sqkl",
-      "time": "2026-12-22 21:43:57",
-      "text": "Buy-in increased for MOHINI: count = 3. • by kunal mac"
-    },
-    {
-      "id": "L_1797955725061_icra",
-      "time": "2026-12-22 21:38:45",
-      "text": "Buy-in increased for RISHI: count = 10. • by kunal mac"
-    },
-    {
-      "id": "L_1797955724719_o71k",
-      "time": "2026-12-22 21:38:44",
-      "text": "Buy-in increased for RISHI: count = 9. • by kunal mac"
-    },
-    {
-      "id": "L_1797955724329_irak",
-      "time": "2026-12-22 21:38:44",
-      "text": "Buy-in increased for RISHI: count = 8. • by kunal mac"
-    },
-    {
-      "id": "L_1797955721923_6517",
-      "time": "2026-12-22 21:38:41",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
-    },
-    {
-      "id": "L_1797953954629_0gzo",
-      "time": "2026-12-22 21:09:14",
-      "text": "Buy-in increased for GAGAN: count = 10. • by kunal mac"
-    },
-    {
-      "id": "L_1797953920957_v95j",
-      "time": "2026-12-22 21:08:40",
-      "text": "Buy-in increased for GAGAN: count = 9. • by kunal mac"
-    },
-    {
-      "id": "L_1797953802606_o4q3",
-      "time": "2026-12-22 21:06:42",
-      "text": "Buy-in increased for GAGAN: count = 8. • by kunal mac"
-    },
-    {
-      "id": "L_1797953680753_ge67",
-      "time": "2026-12-22 21:04:40",
-      "text": "Buy-in increased for GAGAN: count = 7. • by kunal mac"
-    },
-    {
-      "id": "L_1797953680520_u9ny",
-      "time": "2026-12-22 21:04:40",
-      "text": "Auto-push failed: Invalid request.\n\n\"sha\" wasn't supplied. • by kunal mac"
     }
   ],
   "knownRoster": [
