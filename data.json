@@ -3355,7 +3355,7 @@
     {
       "id": 1798543601180,
       "name": "RISHI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3397,7 +3397,7 @@
     {
       "id": 1798544848489,
       "name": "SANDEEP",
-      "buyIns": 1,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3420,6 +3420,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798546181381_srq1",
+      "time": "2026-12-29 17:39:41",
+      "text": "Buy-in increased for RISHI: count = 2. • by Ravi"
+    },
+    {
+      "id": "L_1798546170531_5eq1",
+      "time": "2026-12-29 17:39:30",
+      "text": "Buy-in increased for SANDEEP: count = 3. • by Ravi"
+    },
+    {
+      "id": "L_1798546167350_fq5j",
+      "time": "2026-12-29 17:39:27",
+      "text": "Buy-in increased for SANDEEP: count = 2. • by Ravi"
+    },
     {
       "id": "L_1798545283064_vtj3",
       "time": "2026-12-29 17:24:43",
@@ -5404,21 +5419,6 @@
       "id": "L_1798029544215_1xx0",
       "time": "2026-12-23 18:09:04",
       "text": "Started new session and claimed host. • by Device-R065"
-    },
-    {
-      "id": "L_1798029482045_kf59",
-      "time": "2026-12-23 18:08:02",
-      "text": "Cleared active session dashboard. • by Device-R065"
-    },
-    {
-      "id": "L_1798029470305_e6sb",
-      "time": "2026-12-23 18:07:50",
-      "text": "Manual refresh synchronized with GitHub. • by Device-R065"
-    },
-    {
-      "id": "L_1797957314341_qqax",
-      "time": "2026-12-22 22:05:14",
-      "text": "Saved session to database. • by kunal mac"
     }
   ],
   "knownRoster": [
