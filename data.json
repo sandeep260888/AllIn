@@ -3449,7 +3449,7 @@
     {
       "id": 1798623685388,
       "name": "YATNASH",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3472,6 +3472,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798625368746_u0vg",
+      "time": "2026-12-30 15:39:28",
+      "text": "Buy-in increased for YATNASH: count = 2. • by Ravi"
+    },
     {
       "id": "L_1798624777228_dhvn",
       "time": "2026-12-30 15:29:37",
@@ -5466,11 +5471,6 @@
       "id": "L_1798128538634_hs96",
       "time": "2026-12-24 21:38:58",
       "text": "Set final coins for RISHI: 1500 coins. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798128528436_on82",
-      "time": "2026-12-24 21:38:48",
-      "text": "Set final coins for RAVI: 7470 coins. • by Device-3W9D"
     }
   ],
   "knownRoster": [
