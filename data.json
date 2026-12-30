@@ -3437,7 +3437,7 @@
       "name": "MOHINI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 8400
     },
     {
       "id": 1798623679959,
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798635397217_zs9w",
+      "time": "2026-12-30 18:26:37",
+      "text": "Set final coins for MOHINI: 8400 coins. • by Ravi"
+    },
     {
       "id": "L_1798635146384_rbx4",
       "time": "2026-12-30 18:22:26",
@@ -5473,11 +5478,6 @@
       "id": "L_1798313729095_x8dp",
       "time": "2026-12-27 01:05:29",
       "text": "Buy-in increased for GAGAN: count = 3. • by Rishi phone"
-    },
-    {
-      "id": "L_1798313715303_v6b6",
-      "time": "2026-12-27 01:05:15",
-      "text": "Buy-in increased for GAGAN: count = 2. • by Rishi phone"
     }
   ],
   "knownRoster": [
