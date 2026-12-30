@@ -3456,7 +3456,7 @@
     {
       "id": 1798628389665,
       "name": "SANDEEP",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798629654646_zhgn",
+      "time": "2026-12-30 16:50:54",
+      "text": "Buy-in increased for SANDEEP: count = 2. • by Ravi"
+    },
     {
       "id": "L_1798628610758_mxil",
       "time": "2026-12-30 16:33:30",
@@ -5473,11 +5478,6 @@
       "id": "L_1798128645953_gdj5",
       "time": "2026-12-24 21:40:45",
       "text": "Random picker chose HARI. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798128604886_u8uv",
-      "time": "2026-12-24 21:40:04",
-      "text": "Settlement: RISHI pays RAVI ₹235.00 • by Device-3W9D"
     }
   ],
   "knownRoster": [
