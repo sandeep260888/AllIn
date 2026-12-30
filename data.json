@@ -3428,7 +3428,7 @@
     {
       "id": 1798623670617,
       "name": "RAVI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3472,6 +3472,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798628089698_2orf",
+      "time": "2026-12-30 16:24:49",
+      "text": "Buy-in increased for RAVI: count = 2. • by Ravi"
+    },
     {
       "id": "L_1798627911321_mhyc",
       "time": "2026-12-30 16:21:51",
@@ -5466,11 +5471,6 @@
       "id": "L_1798128604880_jcgu",
       "time": "2026-12-24 21:40:04",
       "text": "Settlement: RISHI pays SANDEEP ₹5515.00 • by Device-3W9D"
-    },
-    {
-      "id": "L_1798128604877_encq",
-      "time": "2026-12-24 21:40:04",
-      "text": "Settlement: KUNAL pays HARI ₹3000.00 • by Device-3W9D"
     }
   ],
   "knownRoster": [
