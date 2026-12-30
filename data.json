@@ -3423,7 +3423,7 @@
       "name": "KUNAL",
       "buyIns": 8,
       "buyInCoins": 1000,
-      "cashOutCoins": 10
+      "cashOutCoins": 10580
     },
     {
       "id": 1798623670617,
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798647111346_4zfg",
+      "time": "2026-12-30 21:41:51",
+      "text": "Set final coins for KUNAL: 10580 coins. • by Ravi"
+    },
     {
       "id": "L_1798647093609_3dyp",
       "time": "2026-12-30 21:41:33",
@@ -5473,11 +5478,6 @@
       "id": "L_1798316873721_zv2l",
       "time": "2026-12-27 01:57:53",
       "text": "Buy-in increased for KUNAL: count = 3. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316873373_zkdv",
-      "time": "2026-12-27 01:57:53",
-      "text": "Buy-in increased for KUNAL: count = 2. • by Rishi phone"
     }
   ],
   "knownRoster": [
