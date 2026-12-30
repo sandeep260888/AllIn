@@ -3407,7 +3407,7 @@
     {
       "id": 1798623661736,
       "name": "ABHISHEK",
-      "buyIns": 6,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798637537443_gp8h",
+      "time": "2026-12-30 19:02:17",
+      "text": "Buy-in decreased for ABHISHEK: count = 5. • by Ravi"
+    },
     {
       "id": "L_1798637323527_wdvf",
       "time": "2026-12-30 18:58:43",
@@ -5473,11 +5478,6 @@
       "id": "L_1798316843115_3x13",
       "time": "2026-12-27 01:57:23",
       "text": "Buy-in increased for GAGAN: count = 6. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316842982_7pj9",
-      "time": "2026-12-27 01:57:22",
-      "text": "Buy-in increased for GAGAN: count = 5. • by Rishi phone"
     }
   ],
   "knownRoster": [
