@@ -3416,7 +3416,7 @@
       "name": "AKSHAY",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 9100
     },
     {
       "id": 1798623668043,
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798634276741_i2tq",
+      "time": "2026-12-30 18:07:56",
+      "text": "Set final coins for AKSHAY: 9100 coins. • by Ravi"
+    },
     {
       "id": "L_1798633803440_0dij",
       "time": "2026-12-30 18:00:03",
@@ -5472,11 +5477,6 @@
     {
       "id": "L_1798312298138_fajp",
       "time": "2026-12-27 00:41:38",
-      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
-    },
-    {
-      "id": "L_1798312104910_ystn",
-      "time": "2026-12-27 00:38:24",
       "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
     }
   ],
