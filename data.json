@@ -3421,7 +3421,7 @@
     {
       "id": 1798623668043,
       "name": "KUNAL",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3472,6 +3472,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798627569333_75ry",
+      "time": "2026-12-30 16:16:09",
+      "text": "Buy-in increased for KUNAL: count = 3. • by Ravi"
+    },
     {
       "id": "L_1798626070879_3y01",
       "time": "2026-12-30 15:51:10",
@@ -5466,11 +5471,6 @@
       "id": "L_1798128604869_yso7",
       "time": "2026-12-24 21:40:04",
       "text": "Settlement calculated (4 transfers). • by Device-3W9D"
-    },
-    {
-      "id": "L_1798128590183_kbaa",
-      "time": "2026-12-24 21:39:50",
-      "text": "Set final coins for SANDEEP: 12030 coins. • by Device-3W9D"
     }
   ],
   "knownRoster": [
