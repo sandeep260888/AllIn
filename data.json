@@ -3421,7 +3421,7 @@
     {
       "id": 1798623668043,
       "name": "KUNAL",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798630069311_1uz9",
+      "time": "2026-12-30 16:57:49",
+      "text": "Buy-in increased for KUNAL: count = 5. • by Ravi"
+    },
     {
       "id": "L_1798629819683_4bfb",
       "time": "2026-12-30 16:53:39",
@@ -5473,11 +5478,6 @@
       "id": "L_1798128646789_6rq1",
       "time": "2026-12-24 21:40:46",
       "text": "Random picker chose HARI. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798128646417_n3zy",
-      "time": "2026-12-24 21:40:46",
-      "text": "Random picker chose RISHI. • by Device-3W9D"
     }
   ],
   "knownRoster": [
