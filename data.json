@@ -3442,7 +3442,7 @@
     {
       "id": 1798623679959,
       "name": "RISHI",
-      "buyIns": 6,
+      "buyIns": 7,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798645067620_8mub",
+      "time": "2026-12-30 21:07:47",
+      "text": "Buy-in increased for RISHI: count = 7. • by Ravi"
+    },
     {
       "id": "L_1798644774268_6k1j",
       "time": "2026-12-30 21:02:54",
@@ -5473,11 +5478,6 @@
       "id": "L_1798316866571_wa6k",
       "time": "2026-12-27 01:57:46",
       "text": "Buy-in increased for ABHISHEK: count = 4. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316866303_e4l4",
-      "time": "2026-12-27 01:57:46",
-      "text": "Buy-in increased for ABHISHEK: count = 3. • by Rishi phone"
     }
   ],
   "knownRoster": [
