@@ -3407,7 +3407,7 @@
     {
       "id": 1798623661736,
       "name": "ABHISHEK",
-      "buyIns": 3,
+      "buyIns": 4,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3421,7 +3421,7 @@
     {
       "id": 1798623668043,
       "name": "KUNAL",
-      "buyIns": 6,
+      "buyIns": 7,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3479,6 +3479,16 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798633803440_0dij",
+      "time": "2026-12-30 18:00:03",
+      "text": "Buy-in increased for ABHISHEK: count = 4. • by Ravi"
+    },
+    {
+      "id": "L_1798633801592_ivi7",
+      "time": "2026-12-30 18:00:01",
+      "text": "Buy-in increased for KUNAL: count = 7. • by Ravi"
+    },
     {
       "id": "L_1798633632754_xuzw",
       "time": "2026-12-30 17:57:12",
@@ -5468,16 +5478,6 @@
       "id": "L_1798312104910_ystn",
       "time": "2026-12-27 00:38:24",
       "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
-    },
-    {
-      "id": "L_1798312070170_yqdl",
-      "time": "2026-12-27 00:37:50",
-      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
-    },
-    {
-      "id": "L_1798312048564_tumt",
-      "time": "2026-12-27 00:37:28",
-      "text": "Cleared active session dashboard. • by Rishi phone"
     }
   ],
   "knownRoster": [
