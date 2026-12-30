@@ -3405,43 +3405,122 @@
   ],
   "activePlayers": [
     {
-      "id": 1798621888816,
+      "id": 1798623661736,
+      "name": "ABHISHEK",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798623665726,
       "name": "AKSHAY",
-      "buyIns": 2,
+      "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
-      "id": 1798621891811,
+      "id": 1798623668043,
+      "name": "KUNAL",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798623670617,
+      "name": "RAVI",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798623672926,
       "name": "MOHINI",
-      "buyIns": 2,
+      "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
-      "id": 1798621923492,
+      "id": 1798623679959,
       "name": "RISHI",
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
-      "id": 1798621940645,
+      "id": 1798623685388,
       "name": "YATNASH",
       "buyIns": 1,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
   ],
-  "activeSessionId": "S_my9x17hniz7tn3",
-  "activeHost": null,
+  "activeSessionId": "S_my9y37hi2h5838",
+  "activeHost": {
+    "deviceId": "dev_oz4aoq87",
+    "deviceName": "Ravi",
+    "heartbeatAt": "2026-12-30T09:41:42.644Z"
+  },
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
     "buyInCoins": "1000",
-    "milestones": []
+    "milestones": [
+      5,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15
+    ]
   },
   "logs": [
+    {
+      "id": "L_1798623685388_pjl2",
+      "time": "2026-12-30 15:11:25",
+      "text": "Added \"YATNASH\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798623679960_0spv",
+      "time": "2026-12-30 15:11:19",
+      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798623672926_asav",
+      "time": "2026-12-30 15:11:12",
+      "text": "Added \"MOHINI\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798623670617_xywp",
+      "time": "2026-12-30 15:11:10",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798623668043_90qo",
+      "time": "2026-12-30 15:11:08",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798623665726_pokr",
+      "time": "2026-12-30 15:11:05",
+      "text": "Added \"AKSHAY\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798623661736_n2ty",
+      "time": "2026-12-30 15:11:01",
+      "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by Ravi"
+    },
+    {
+      "id": "L_1798623661735_v9mb",
+      "time": "2026-12-30 15:11:01",
+      "text": "Started new session and claimed host. • by Ravi"
+    },
+    {
+      "id": "L_1798623654576_9aw8",
+      "time": "2026-12-30 15:10:54",
+      "text": "Cleared active session dashboard. • by Ravi"
+    },
     {
       "id": "L_1798621940645_joee",
       "time": "2026-12-30 14:42:20",
@@ -3541,6 +3620,11 @@
       "id": "L_1798562678811_17bj",
       "time": "2026-12-29 22:14:38",
       "text": "Random picker chose AKSHAY. • by Rishi phone"
+    },
+    {
+      "id": "L_1798561990430_mipv",
+      "time": "2026-12-29 22:03:10",
+      "text": "Pushed live state to GitHub repo. • by Ravi"
     },
     {
       "id": "L_1798561985364_fx0m",
@@ -5391,56 +5475,6 @@
       "id": "L_1798119012031_lltk",
       "time": "2026-12-24 19:00:12",
       "text": "Buy-in increased for RISHI: count = 14. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798118461527_g5wq",
-      "time": "2026-12-24 18:51:01",
-      "text": "Buy-in increased for RISHI: count = 13. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798117831114_ee8u",
-      "time": "2026-12-24 18:40:31",
-      "text": "Buy-in increased for RAVI: count = 7. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798116850041_m6yx",
-      "time": "2026-12-24 18:24:10",
-      "text": "Buy-in increased for RISHI: count = 12. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798115970653_xi7j",
-      "time": "2026-12-24 18:09:30",
-      "text": "Set final coins for AKSHAY: 8000 coins. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798115699641_cubk",
-      "time": "2026-12-24 18:04:59",
-      "text": "Buy-in increased for RISHI: count = 11. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798113072062_6ehf",
-      "time": "2026-12-24 17:21:12",
-      "text": "Buy-in increased for RISHI: count = 10. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798112316280_z0hl",
-      "time": "2026-12-24 17:08:36",
-      "text": "Buy-in increased for RISHI: count = 9. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798111942928_1k2s",
-      "time": "2026-12-24 17:02:22",
-      "text": "Buy-in increased for RAVI: count = 6. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798111804244_u0dk",
-      "time": "2026-12-24 17:00:04",
-      "text": "Set final coins for HARI: 9000 coins. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798111271959_i1p3",
-      "time": "2026-12-24 16:51:11",
-      "text": "Buy-in increased for RAVI: count = 5. • by Device-3W9D"
     }
   ],
   "knownRoster": [
