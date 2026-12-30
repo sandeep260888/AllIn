@@ -3452,6 +3452,13 @@
       "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
+    },
+    {
+      "id": 1798628389665,
+      "name": "SANDEEP",
+      "buyIns": 1,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
     }
   ],
   "activeSessionId": "S_my9y37hi2h5838",
@@ -3472,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798628389665_n7ow",
+      "time": "2026-12-30 16:29:49",
+      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Ravi"
+    },
     {
       "id": "L_1798628089698_2orf",
       "time": "2026-12-30 16:24:49",
@@ -5466,11 +5478,6 @@
       "id": "L_1798128604884_vvck",
       "time": "2026-12-24 21:40:04",
       "text": "Settlement: RISHI pays AKSHAY ₹1500.00 • by Device-3W9D"
-    },
-    {
-      "id": "L_1798128604880_jcgu",
-      "time": "2026-12-24 21:40:04",
-      "text": "Settlement: RISHI pays SANDEEP ₹5515.00 • by Device-3W9D"
     }
   ],
   "knownRoster": [
