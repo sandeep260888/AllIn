@@ -3456,7 +3456,7 @@
     {
       "id": 1798628389665,
       "name": "SANDEEP",
-      "buyIns": 5,
+      "buyIns": 6,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     }
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798632519386_hf7q",
+      "time": "2026-12-30 17:38:39",
+      "text": "Buy-in increased for SANDEEP: count = 6. • by Ravi"
+    },
     {
       "id": "L_1798631670151_084x",
       "time": "2026-12-30 17:24:30",
@@ -5473,11 +5478,6 @@
       "id": "L_1798128763613_k0y3",
       "time": "2026-12-24 21:42:43",
       "text": "Pushed live state to GitHub repo. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798128760918_l7p0",
-      "time": "2026-12-24 21:42:40",
-      "text": "Saved session to database. • by Device-3W9D"
     }
   ],
   "knownRoster": [
