@@ -3416,7 +3416,7 @@
       "name": "AKSHAY",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 8800
+      "cashOutCoins": 8500
     },
     {
       "id": 1798623668043,
@@ -3437,7 +3437,7 @@
       "name": "MOHINI",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 8400
+      "cashOutCoins": 8100
     },
     {
       "id": 1798623679959,
@@ -3451,7 +3451,7 @@
       "name": "YATNASH",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 10900
+      "cashOutCoins": 10400
     },
     {
       "id": 1798628389665,
@@ -3479,6 +3479,71 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798647203650_uxo3",
+      "time": "2026-12-30 21:43:23",
+      "text": "Settlement: SANDEEP pays KUNAL ₹1290.00 • by Ravi"
+    },
+    {
+      "id": "L_1798647203648_9483",
+      "time": "2026-12-30 21:43:23",
+      "text": "Settlement: SANDEEP pays MOHINI ₹280.00 • by Ravi"
+    },
+    {
+      "id": "L_1798647203647_ygbw",
+      "time": "2026-12-30 21:43:23",
+      "text": "Settlement: ABHISHEK pays MOHINI ₹2270.00 • by Ravi"
+    },
+    {
+      "id": "L_1798647203646_efj4",
+      "time": "2026-12-30 21:43:23",
+      "text": "Settlement: ABHISHEK pays AKSHAY ₹230.00 • by Ravi"
+    },
+    {
+      "id": "L_1798647203645_6mmu",
+      "time": "2026-12-30 21:43:23",
+      "text": "Settlement: RISHI pays AKSHAY ₹2520.00 • by Ravi"
+    },
+    {
+      "id": "L_1798647203642_9bqa",
+      "time": "2026-12-30 21:43:23",
+      "text": "Settlement: RISHI pays YATNASH ₹200.00 • by Ravi"
+    },
+    {
+      "id": "L_1798647203641_xxfs",
+      "time": "2026-12-30 21:43:23",
+      "text": "Settlement: RAVI pays YATNASH ₹3500.00 • by Ravi"
+    },
+    {
+      "id": "L_1798647203639_abj5",
+      "time": "2026-12-30 21:43:23",
+      "text": "Settlement calculated (7 transfers). • by Ravi"
+    },
+    {
+      "id": "L_1798647201873_xxvo",
+      "time": "2026-12-30 21:43:21",
+      "text": "Set final coins for AKSHAY: 8500 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798647198465_vqlh",
+      "time": "2026-12-30 21:43:18",
+      "text": "Set final coins for MOHINI: 8100 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798647192254_eeg7",
+      "time": "2026-12-30 21:43:12",
+      "text": "Set final coins for AKSHAY: 8600 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798647185059_ukjz",
+      "time": "2026-12-30 21:43:05",
+      "text": "Set final coins for MOHINI: 8200 coins. • by Ravi"
+    },
+    {
+      "id": "L_1798647180052_3lh8",
+      "time": "2026-12-30 21:43:00",
+      "text": "Set final coins for YATNASH: 10400 coins. • by Ravi"
+    },
     {
       "id": "L_1798647111346_4zfg",
       "time": "2026-12-30 21:41:51",
@@ -5413,71 +5478,6 @@
       "id": "L_1798316921344_xs35",
       "time": "2026-12-27 01:58:41",
       "text": "Buy-in increased for HARI: count = 5. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316920861_3j79",
-      "time": "2026-12-27 01:58:40",
-      "text": "Buy-in increased for HARI: count = 4. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316919493_rx7p",
-      "time": "2026-12-27 01:58:39",
-      "text": "Buy-in increased for HARI: count = 3. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316919231_dod0",
-      "time": "2026-12-27 01:58:39",
-      "text": "Buy-in increased for HARI: count = 2. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316908913_9te8",
-      "time": "2026-12-27 01:58:28",
-      "text": "Added \"HARI\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1798316903858_xkmb",
-      "time": "2026-12-27 01:58:23",
-      "text": "Buy-in increased for RAVI: count = 2. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316902109_elrc",
-      "time": "2026-12-27 01:58:22",
-      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1798316898258_h4zf",
-      "time": "2026-12-27 01:58:18",
-      "text": "Buy-in increased for SANDEEP: count = 2. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316896492_ajgp",
-      "time": "2026-12-27 01:58:16",
-      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1798316890520_xqvj",
-      "time": "2026-12-27 01:58:10",
-      "text": "Buy-in increased for AMAN: count = 3. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316890374_2pyv",
-      "time": "2026-12-27 01:58:10",
-      "text": "Buy-in increased for AMAN: count = 2. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316888314_84sg",
-      "time": "2026-12-27 01:58:08",
-      "text": "Added \"AMAN\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1798316874387_aajt",
-      "time": "2026-12-27 01:57:54",
-      "text": "Buy-in increased for KUNAL: count = 4. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316873721_zv2l",
-      "time": "2026-12-27 01:57:53",
-      "text": "Buy-in increased for KUNAL: count = 3. • by Rishi phone"
     }
   ],
   "knownRoster": [
