@@ -3423,7 +3423,7 @@
       "name": "KUNAL",
       "buyIns": 8,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 10
     },
     {
       "id": 1798623670617,
@@ -3458,7 +3458,7 @@
       "name": "SANDEEP",
       "buyIns": 6,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 2860
     }
   ],
   "activeSessionId": "S_my9y37hi2h5838",
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798647093609_3dyp",
+      "time": "2026-12-30 21:41:33",
+      "text": "Set final coins for SANDEEP: 2860 coins. • by Ravi"
+    },
     {
       "id": "L_1798647039509_5932",
       "time": "2026-12-30 21:40:39",
@@ -5473,11 +5478,6 @@
       "id": "L_1798316873373_zkdv",
       "time": "2026-12-27 01:57:53",
       "text": "Buy-in increased for KUNAL: count = 2. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316870656_mk9x",
-      "time": "2026-12-27 01:57:50",
-      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by Rishi phone"
     }
   ],
   "knownRoster": [
