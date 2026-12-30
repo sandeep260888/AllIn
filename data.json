@@ -3451,7 +3451,7 @@
       "name": "YATNASH",
       "buyIns": 3,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 3610
     },
     {
       "id": 1798628389665,
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798633632754_xuzw",
+      "time": "2026-12-30 17:57:12",
+      "text": "Set final coins for YATNASH: 3610 coins. • by Ravi"
+    },
     {
       "id": "L_1798633316183_eg2s",
       "time": "2026-12-30 17:51:56",
@@ -5473,11 +5478,6 @@
       "id": "L_1798312048564_tumt",
       "time": "2026-12-27 00:37:28",
       "text": "Cleared active session dashboard. • by Rishi phone"
-    },
-    {
-      "id": "L_1798312035811_ivfe",
-      "time": "2026-12-27 00:37:15",
-      "text": "Manual refresh synchronized with GitHub. • by Rishi phone"
     }
   ],
   "knownRoster": [
