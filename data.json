@@ -3442,7 +3442,7 @@
     {
       "id": 1798623679959,
       "name": "RISHI",
-      "buyIns": 2,
+      "buyIns": 3,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798636661730_kyl9",
+      "time": "2026-12-30 18:47:41",
+      "text": "Buy-in increased for RISHI: count = 3. • by Ravi"
+    },
     {
       "id": "L_1798635397217_zs9w",
       "time": "2026-12-30 18:26:37",
@@ -5473,11 +5478,6 @@
       "id": "L_1798315833465_a714",
       "time": "2026-12-27 01:40:33",
       "text": "Buy-in increased for GAGAN: count = 4. • by Rishi phone"
-    },
-    {
-      "id": "L_1798313729095_x8dp",
-      "time": "2026-12-27 01:05:29",
-      "text": "Buy-in increased for GAGAN: count = 3. • by Rishi phone"
     }
   ],
   "knownRoster": [
