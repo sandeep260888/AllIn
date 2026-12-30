@@ -3414,7 +3414,7 @@
     {
       "id": 1798623665726,
       "name": "AKSHAY",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3435,14 +3435,14 @@
     {
       "id": 1798623672926,
       "name": "MOHINI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
     {
       "id": 1798623679959,
       "name": "RISHI",
-      "buyIns": 1,
+      "buyIns": 2,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3455,11 +3455,7 @@
     }
   ],
   "activeSessionId": "S_my9y37hi2h5838",
-  "activeHost": {
-    "deviceId": "dev_oz4aoq87",
-    "deviceName": "Ravi",
-    "heartbeatAt": "2026-12-30T09:41:42.644Z"
-  },
+  "activeHost": null,
   "settings": {
     "coinCount": "2",
     "currencyVal": "1",
@@ -3476,6 +3472,21 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798623718836_w4wo",
+      "time": "2026-12-30 15:11:58",
+      "text": "Buy-in increased for AKSHAY: count = 2. • by Ravi"
+    },
+    {
+      "id": "L_1798623711514_pufp",
+      "time": "2026-12-30 15:11:51",
+      "text": "Buy-in increased for MOHINI: count = 2. • by Ravi"
+    },
+    {
+      "id": "L_1798623704856_kw5l",
+      "time": "2026-12-30 15:11:44",
+      "text": "Buy-in increased for RISHI: count = 2. • by Ravi"
+    },
     {
       "id": "L_1798623685388_pjl2",
       "time": "2026-12-30 15:11:25",
@@ -5460,21 +5471,6 @@
       "id": "L_1798126940881_bubx",
       "time": "2026-12-24 21:12:20",
       "text": "Buy-in increased for KUNAL: count = 6. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798124354510_f090",
-      "time": "2026-12-24 20:29:14",
-      "text": "Buy-in increased for KUNAL: count = 5. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798119253461_hy9t",
-      "time": "2026-12-24 19:04:13",
-      "text": "Buy-in increased for RISHI: count = 15. • by Device-3W9D"
-    },
-    {
-      "id": "L_1798119012031_lltk",
-      "time": "2026-12-24 19:00:12",
-      "text": "Buy-in increased for RISHI: count = 14. • by Device-3W9D"
     }
   ],
   "knownRoster": [
