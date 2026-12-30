@@ -3407,7 +3407,7 @@
     {
       "id": 1798623661736,
       "name": "ABHISHEK",
-      "buyIns": 4,
+      "buyIns": 5,
       "buyInCoins": 1000,
       "cashOutCoins": 0
     },
@@ -3479,6 +3479,11 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798634682042_ue2a",
+      "time": "2026-12-30 18:14:42",
+      "text": "Buy-in increased for ABHISHEK: count = 5. • by Ravi"
+    },
     {
       "id": "L_1798634315762_jopv",
       "time": "2026-12-30 18:08:35",
@@ -5473,11 +5478,6 @@
       "id": "L_1798312943562_wxzc",
       "time": "2026-12-27 00:52:23",
       "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1798312943556_jgl4",
-      "time": "2026-12-27 00:52:23",
-      "text": "Started new session and claimed host. • by Rishi phone"
     }
   ],
   "knownRoster": [
