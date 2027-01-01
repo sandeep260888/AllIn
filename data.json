@@ -1,6 +1,54 @@
 {
   "savedSessions": [
     {
+      "sessionId": "S_myctpemkwt36ma",
+      "date": "2027-01-01T16:18:20.156Z",
+      "entries": [
+        {
+          "name": "HARI",
+          "investedCoins": 10000,
+          "finalCoins": 11500,
+          "netVal": 750
+        },
+        {
+          "name": "GAGAN",
+          "investedCoins": 2000,
+          "finalCoins": 12000,
+          "netVal": 5000
+        },
+        {
+          "name": "SANDEEP",
+          "investedCoins": 1000,
+          "finalCoins": 1500,
+          "netVal": 250
+        },
+        {
+          "name": "ALOK",
+          "investedCoins": 12000,
+          "finalCoins": 4000,
+          "netVal": -4000
+        },
+        {
+          "name": "ABHISHEK",
+          "investedCoins": 4000,
+          "finalCoins": 4000,
+          "netVal": 0
+        },
+        {
+          "name": "KUNAL",
+          "investedCoins": 4000,
+          "finalCoins": 0,
+          "netVal": -2000
+        },
+        {
+          "name": "RAVI",
+          "investedCoins": 2000,
+          "finalCoins": 2000,
+          "netVal": 0
+        }
+      ]
+    },
+    {
       "sessionId": "S_my9y37hi2h5838",
       "date": "2026-12-30T16:14:11.923Z",
       "entries": [
@@ -3459,63 +3507,56 @@
   ],
   "activePlayers": [
     {
-      "id": 1798623661736,
-      "name": "ABHISHEK",
-      "buyIns": 5,
+      "id": 1798797703030,
+      "name": "HARI",
+      "buyIns": 10,
       "buyInCoins": 1000,
-      "cashOutCoins": 0
+      "cashOutCoins": 11500
     },
     {
-      "id": 1798623665726,
-      "name": "AKSHAY",
-      "buyIns": 3,
+      "id": 1798797708089,
+      "name": "GAGAN",
+      "buyIns": 2,
       "buyInCoins": 1000,
-      "cashOutCoins": 8500
+      "cashOutCoins": 12000
     },
     {
-      "id": 1798623668043,
-      "name": "KUNAL",
-      "buyIns": 8,
-      "buyInCoins": 1000,
-      "cashOutCoins": 10580
-    },
-    {
-      "id": 1798623670617,
-      "name": "RAVI",
-      "buyIns": 7,
-      "buyInCoins": 1000,
-      "cashOutCoins": 0
-    },
-    {
-      "id": 1798623672926,
-      "name": "MOHINI",
-      "buyIns": 3,
-      "buyInCoins": 1000,
-      "cashOutCoins": 8100
-    },
-    {
-      "id": 1798623679959,
-      "name": "RISHI",
-      "buyIns": 7,
-      "buyInCoins": 1000,
-      "cashOutCoins": 1560
-    },
-    {
-      "id": 1798623685388,
-      "name": "YATNASH",
-      "buyIns": 3,
-      "buyInCoins": 1000,
-      "cashOutCoins": 10400
-    },
-    {
-      "id": 1798628389665,
+      "id": 1798797711701,
       "name": "SANDEEP",
-      "buyIns": 6,
+      "buyIns": 1,
       "buyInCoins": 1000,
-      "cashOutCoins": 2860
+      "cashOutCoins": 1500
+    },
+    {
+      "id": 1798797715495,
+      "name": "ALOK",
+      "buyIns": 12,
+      "buyInCoins": 1000,
+      "cashOutCoins": 4000
+    },
+    {
+      "id": 1798799612867,
+      "name": "ABHISHEK",
+      "buyIns": 4,
+      "buyInCoins": 1000,
+      "cashOutCoins": 4000
+    },
+    {
+      "id": 1798800251160,
+      "name": "KUNAL",
+      "buyIns": 4,
+      "buyInCoins": 1000,
+      "cashOutCoins": 0
+    },
+    {
+      "id": 1798800542941,
+      "name": "RAVI",
+      "buyIns": 2,
+      "buyInCoins": 1000,
+      "cashOutCoins": 2000
     }
   ],
-  "activeSessionId": "S_my9y37hi2h5838",
+  "activeSessionId": "S_myctpemkwt36ma",
   "activeHost": null,
   "settings": {
     "coinCount": "2",
@@ -3533,6 +3574,316 @@
     ]
   },
   "logs": [
+    {
+      "id": "L_1798820300157_5j9q",
+      "time": "2027-01-01 21:48:20",
+      "text": "Saved session to database. • by alok"
+    },
+    {
+      "id": "L_1798819883684_6b70",
+      "time": "2027-01-01 21:41:23",
+      "text": "Settlement: KUNAL pays SANDEEP ₹250.00 • by alok"
+    },
+    {
+      "id": "L_1798819883683_nk8z",
+      "time": "2027-01-01 21:41:23",
+      "text": "Settlement: KUNAL pays HARI ₹750.00 • by alok"
+    },
+    {
+      "id": "L_1798819883681_ytgh",
+      "time": "2027-01-01 21:41:23",
+      "text": "Settlement: KUNAL pays GAGAN ₹1000.00 • by alok"
+    },
+    {
+      "id": "L_1798819883680_e88c",
+      "time": "2027-01-01 21:41:23",
+      "text": "Settlement: ALOK pays GAGAN ₹4000.00 • by alok"
+    },
+    {
+      "id": "L_1798819883677_yowa",
+      "time": "2027-01-01 21:41:23",
+      "text": "Settlement calculated (4 transfers). • by alok"
+    },
+    {
+      "id": "L_1798819883655_imy4",
+      "time": "2027-01-01 21:41:23",
+      "text": "Set final coins for SANDEEP: 1500 coins. • by alok"
+    },
+    {
+      "id": "L_1798819872697_zo75",
+      "time": "2027-01-01 21:41:12",
+      "text": "Set final coins for ALOK: 4000 coins. • by alok"
+    },
+    {
+      "id": "L_1798819860241_6pxv",
+      "time": "2027-01-01 21:41:00",
+      "text": "Set final coins for RAVI: 2000 coins. • by alok"
+    },
+    {
+      "id": "L_1798819844599_2w4t",
+      "time": "2027-01-01 21:40:44",
+      "text": "Set final coins for GAGAN: 12000 coins. • by alok"
+    },
+    {
+      "id": "L_1798819824097_xbjr",
+      "time": "2027-01-01 21:40:24",
+      "text": "Set final coins for SANDEEP: 1520 coins. • by alok"
+    },
+    {
+      "id": "L_1798819818675_cybm",
+      "time": "2027-01-01 21:40:18",
+      "text": "Set final coins for HARI: 11500 coins. • by alok"
+    },
+    {
+      "id": "L_1798817339392_pyvo",
+      "time": "2027-01-01 20:58:59",
+      "text": "Buy-in increased for ALOK: count = 12. • by alok"
+    },
+    {
+      "id": "L_1798817339147_sqsp",
+      "time": "2027-01-01 20:58:59",
+      "text": "Buy-in increased for ALOK: count = 11. • by alok"
+    },
+    {
+      "id": "L_1798816436279_xa44",
+      "time": "2027-01-01 20:43:56",
+      "text": "Set final coins for ALOK: 0 coins. • by alok"
+    },
+    {
+      "id": "L_1798816428350_x0g5",
+      "time": "2027-01-01 20:43:48",
+      "text": "Buy-in increased for ALOK: count = 10. • by alok"
+    },
+    {
+      "id": "L_1798816427160_y691",
+      "time": "2027-01-01 20:43:47",
+      "text": "Buy-in increased for ALOK: count = 9. • by alok"
+    },
+    {
+      "id": "L_1798814042893_e7l2",
+      "time": "2027-01-01 20:04:02",
+      "text": "Set final coins for KUNAL: 0 coins. • by alok"
+    },
+    {
+      "id": "L_1798814037695_gj96",
+      "time": "2027-01-01 20:03:57",
+      "text": "Set final coins for ALOK: 0 coins. • by alok"
+    },
+    {
+      "id": "L_1798813858221_x8fv",
+      "time": "2027-01-01 20:00:58",
+      "text": "Set final coins for KUNAL: 0 coins. • by alok"
+    },
+    {
+      "id": "L_1798813852685_4dme",
+      "time": "2027-01-01 20:00:52",
+      "text": "Set final coins for ABHISHEK: 4000 coins. • by alok"
+    },
+    {
+      "id": "L_1798812201393_ygwg",
+      "time": "2027-01-01 19:33:21",
+      "text": "Buy-in increased for ALOK: count = 8. • by alok"
+    },
+    {
+      "id": "L_1798812201028_cmn3",
+      "time": "2027-01-01 19:33:21",
+      "text": "Buy-in increased for ALOK: count = 7. • by alok"
+    },
+    {
+      "id": "L_1798812156335_se7v",
+      "time": "2027-01-01 19:32:36",
+      "text": "Set final coins for KUNAL: 0 coins. • by alok"
+    },
+    {
+      "id": "L_1798808665717_0vxq",
+      "time": "2027-01-01 18:34:25",
+      "text": "Buy-in increased for KUNAL: count = 4. • by alok"
+    },
+    {
+      "id": "L_1798808345893_zohg",
+      "time": "2027-01-01 18:29:05",
+      "text": "Buy-in increased for KUNAL: count = 3. • by alok"
+    },
+    {
+      "id": "L_1798807121515_m3pn",
+      "time": "2027-01-01 18:08:41",
+      "text": "Buy-in increased for ABHISHEK: count = 4. • by alok"
+    },
+    {
+      "id": "L_1798806384379_xrrk",
+      "time": "2027-01-01 17:56:24",
+      "text": "Buy-in increased for HARI: count = 10. • by alok"
+    },
+    {
+      "id": "L_1798806384083_3nxh",
+      "time": "2027-01-01 17:56:24",
+      "text": "Buy-in increased for HARI: count = 9. • by alok"
+    },
+    {
+      "id": "L_1798806378146_d0xf",
+      "time": "2027-01-01 17:56:18",
+      "text": "Buy-in increased for HARI: count = 8. • by alok"
+    },
+    {
+      "id": "L_1798805144934_mgjp",
+      "time": "2027-01-01 17:35:44",
+      "text": "Buy-in increased for ALOK: count = 6. • by alok"
+    },
+    {
+      "id": "L_1798805143666_8nau",
+      "time": "2027-01-01 17:35:43",
+      "text": "Buy-in increased for HARI: count = 7. • by alok"
+    },
+    {
+      "id": "L_1798804571585_xozb",
+      "time": "2027-01-01 17:26:11",
+      "text": "Buy-in increased for ALOK: count = 5. • by alok"
+    },
+    {
+      "id": "L_1798804440489_3pfr",
+      "time": "2027-01-01 17:24:00",
+      "text": "Buy-in increased for KUNAL: count = 2. • by alok"
+    },
+    {
+      "id": "L_1798804234266_h4ps",
+      "time": "2027-01-01 17:20:34",
+      "text": "Buy-in increased for HARI: count = 6. • by alok"
+    },
+    {
+      "id": "L_1798803485489_nt4l",
+      "time": "2027-01-01 17:08:05",
+      "text": "Buy-in increased for ALOK: count = 4. • by alok"
+    },
+    {
+      "id": "L_1798803484578_g575",
+      "time": "2027-01-01 17:08:04",
+      "text": "Buy-in increased for HARI: count = 5. • by alok"
+    },
+    {
+      "id": "L_1798803225531_ab1r",
+      "time": "2027-01-01 17:03:45",
+      "text": "Buy-in increased for ABHISHEK: count = 3. • by alok"
+    },
+    {
+      "id": "L_1798802481281_bgcj",
+      "time": "2027-01-01 16:51:21",
+      "text": "Buy-in increased for ABHISHEK: count = 2. • by alok"
+    },
+    {
+      "id": "L_1798802373698_2fzl",
+      "time": "2027-01-01 16:49:33",
+      "text": "Buy-in increased for HARI: count = 4. • by alok"
+    },
+    {
+      "id": "L_1798801395489_a4db",
+      "time": "2027-01-01 16:33:15",
+      "text": "Buy-in increased for RAVI: count = 2. • by alok"
+    },
+    {
+      "id": "L_1798800542942_8nlj",
+      "time": "2027-01-01 16:19:02",
+      "text": "Added \"RAVI\" with 1 buy-in (1000c). • by alok"
+    },
+    {
+      "id": "L_1798800260412_6c9g",
+      "time": "2027-01-01 16:14:20",
+      "text": "Buy-in increased for GAGAN: count = 2. • by alok"
+    },
+    {
+      "id": "L_1798800258195_93jr",
+      "time": "2027-01-01 16:14:18",
+      "text": "Buy-in increased for ALOK: count = 3. • by alok"
+    },
+    {
+      "id": "L_1798800251160_e0qu",
+      "time": "2027-01-01 16:14:11",
+      "text": "Added \"KUNAL\" with 1 buy-in (1000c). • by alok"
+    },
+    {
+      "id": "L_1798799612867_yl5h",
+      "time": "2027-01-01 16:03:32",
+      "text": "Added \"ABHISHEK\" with 1 buy-in (1000c). • by alok"
+    },
+    {
+      "id": "L_1798799072660_sgjv",
+      "time": "2027-01-01 15:54:32",
+      "text": "Buy-in increased for ALOK: count = 2. • by alok"
+    },
+    {
+      "id": "L_1798798061389_08qh",
+      "time": "2027-01-01 15:37:41",
+      "text": "Buy-in increased for HARI: count = 3. • by alok"
+    },
+    {
+      "id": "L_1798797717788_f11l",
+      "time": "2027-01-01 15:31:57",
+      "text": "Buy-in increased for HARI: count = 2. • by alok"
+    },
+    {
+      "id": "L_1798797715495_9gz2",
+      "time": "2027-01-01 15:31:55",
+      "text": "Added \"ALOK\" with 1 buy-in (1000c). • by alok"
+    },
+    {
+      "id": "L_1798797711701_i7hr",
+      "time": "2027-01-01 15:31:51",
+      "text": "Added \"SANDEEP\" with 1 buy-in (1000c). • by alok"
+    },
+    {
+      "id": "L_1798797708090_qjyq",
+      "time": "2027-01-01 15:31:48",
+      "text": "Added \"GAGAN\" with 1 buy-in (1000c). • by alok"
+    },
+    {
+      "id": "L_1798797703030_n1g9",
+      "time": "2027-01-01 15:31:43",
+      "text": "Added \"HARI\" with 1 buy-in (1000c). • by alok"
+    },
+    {
+      "id": "L_1798797703027_hqsq",
+      "time": "2027-01-01 15:31:43",
+      "text": "Started new session and claimed host. • by alok"
+    },
+    {
+      "id": "L_1798797691580_35d1",
+      "time": "2027-01-01 15:31:31",
+      "text": "Cleared active session dashboard. • by Device-ECWJ"
+    },
+    {
+      "id": "L_1798797683748_7hyk",
+      "time": "2027-01-01 15:31:23",
+      "text": "Manual refresh synchronized with GitHub. • by Device-ECWJ"
+    },
+    {
+      "id": "L_1798797681619_wtqu",
+      "time": "2027-01-01 15:31:21",
+      "text": "Cleared active session dashboard. • by Device-ECWJ"
+    },
+    {
+      "id": "L_1798764599386_sjdm",
+      "time": "2027-01-01 06:19:59",
+      "text": "Random picker chose KUNAL. • by Device-ECWJ"
+    },
+    {
+      "id": "L_1798764599140_e5r0",
+      "time": "2027-01-01 06:19:59",
+      "text": "Random picker chose RISHI. • by Device-ECWJ"
+    },
+    {
+      "id": "L_1798764598894_mee1",
+      "time": "2027-01-01 06:19:58",
+      "text": "Random picker chose RAVI. • by Device-ECWJ"
+    },
+    {
+      "id": "L_1798764598607_s3kn",
+      "time": "2027-01-01 06:19:58",
+      "text": "Random picker chose YATNASH. • by Device-ECWJ"
+    },
+    {
+      "id": "L_1798764587166_b09z",
+      "time": "2027-01-01 06:19:47",
+      "text": "Manual refresh synchronized with GitHub. • by Device-ECWJ"
+    },
     {
       "id": "L_1798647251924_hkyy",
       "time": "2026-12-30 21:44:11",
@@ -3632,6 +3983,11 @@
       "id": "L_1798644774268_6k1j",
       "time": "2026-12-30 21:02:54",
       "text": "Buy-in increased for RISHI: count = 6. • by Ravi"
+    },
+    {
+      "id": "L_1798643357496_q0sd",
+      "time": "2026-12-30 20:39:17",
+      "text": "Manual refresh synchronized with GitHub. • by Device-ECWJ"
     },
     {
       "id": "L_1798643208748_icaf",
@@ -5217,321 +5573,6 @@
       "id": "L_1798317246295_qezp",
       "time": "2026-12-27 02:04:06",
       "text": "Auto-push failed: data.json does not match b3cb77d9b005752ab5935712378f12b38b6b3a61 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317235077_mzhn",
-      "time": "2026-12-27 02:03:55",
-      "text": "Auto-push failed: data.json does not match b3cb77d9b005752ab5935712378f12b38b6b3a61 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317223404_55j1",
-      "time": "2026-12-27 02:03:43",
-      "text": "Auto-push failed: data.json does not match 08aef706ac9c5ce8a9bef1a6576a2b6c85a1aa13 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317215468_xdsx",
-      "time": "2026-12-27 02:03:35",
-      "text": "Set final coins for ALOK: 13000 coins. • by Rishi phone"
-    },
-    {
-      "id": "L_1798317211218_mfra",
-      "time": "2026-12-27 02:03:31",
-      "text": "Auto-push failed: data.json does not match 08aef706ac9c5ce8a9bef1a6576a2b6c85a1aa13 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317199580_9ml3",
-      "time": "2026-12-27 02:03:19",
-      "text": "Auto-push failed: data.json does not match 08aef706ac9c5ce8a9bef1a6576a2b6c85a1aa13 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317187466_x6x4",
-      "time": "2026-12-27 02:03:07",
-      "text": "Auto-push failed: data.json does not match 08aef706ac9c5ce8a9bef1a6576a2b6c85a1aa13 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317175172_f84s",
-      "time": "2026-12-27 02:02:55",
-      "text": "Auto-push failed: data.json does not match 08aef706ac9c5ce8a9bef1a6576a2b6c85a1aa13 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317157849_2a95",
-      "time": "2026-12-27 02:02:37",
-      "text": "Set final coins for SANDEEP: 5000 coins. • by Rishi phone"
-    },
-    {
-      "id": "L_1798317157293_7z1i",
-      "time": "2026-12-27 02:02:37",
-      "text": "Auto-push failed: data.json does not match 2981eb15b189f88e61f441bb10c4309713252cc9 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317145145_hskl",
-      "time": "2026-12-27 02:02:25",
-      "text": "Auto-push failed: data.json does not match 2981eb15b189f88e61f441bb10c4309713252cc9 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317132434_ibon",
-      "time": "2026-12-27 02:02:12",
-      "text": "Auto-push failed: data.json does not match 2981eb15b189f88e61f441bb10c4309713252cc9 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317120245_j4ma",
-      "time": "2026-12-27 02:02:00",
-      "text": "Auto-push failed: data.json does not match 2981eb15b189f88e61f441bb10c4309713252cc9 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317108617_xjb7",
-      "time": "2026-12-27 02:01:48",
-      "text": "Auto-push failed: data.json does not match 2981eb15b189f88e61f441bb10c4309713252cc9 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317096939_4y8v",
-      "time": "2026-12-27 02:01:36",
-      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
-    },
-    {
-      "id": "L_1798317090590_btsz",
-      "time": "2026-12-27 02:01:30",
-      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
-    },
-    {
-      "id": "L_1798317085276_98ed",
-      "time": "2026-12-27 02:01:25",
-      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
-    },
-    {
-      "id": "L_1798317078814_gboj",
-      "time": "2026-12-27 02:01:18",
-      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
-    },
-    {
-      "id": "L_1798317068042_ubhg",
-      "time": "2026-12-27 02:01:08",
-      "text": "Set final coins for RISHI: 2500 coins. • by Rishi phone"
-    },
-    {
-      "id": "L_1798317066527_dflg",
-      "time": "2026-12-27 02:01:06",
-      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
-    },
-    {
-      "id": "L_1798317054268_moby",
-      "time": "2026-12-27 02:00:54",
-      "text": "Set final coins for ALOK: 12300 coins. • by Rishi phone"
-    },
-    {
-      "id": "L_1798317054240_s7wq",
-      "time": "2026-12-27 02:00:54",
-      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
-    },
-    {
-      "id": "L_1798317041951_iugs",
-      "time": "2026-12-27 02:00:41",
-      "text": "Auto-push failed: data.json does not match 4936127df6d026c82fc686fd41e82d5fc963265e • by Rishi phone"
-    },
-    {
-      "id": "L_1798317028508_af08",
-      "time": "2026-12-27 02:00:28",
-      "text": "Auto-push failed: data.json does not match 7cd80fc498c6440c37edb40e413000a9c82e3642 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317028242_88gv",
-      "time": "2026-12-27 02:00:28",
-      "text": "Auto-push failed: data.json does not match 7cd80fc498c6440c37edb40e413000a9c82e3642 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317016862_lo86",
-      "time": "2026-12-27 02:00:16",
-      "text": "Auto-push failed: data.json does not match 7cd80fc498c6440c37edb40e413000a9c82e3642 • by Rishi phone"
-    },
-    {
-      "id": "L_1798317011099_ao43",
-      "time": "2026-12-27 02:00:11",
-      "text": "Set final coins for KUNAL: 9500 coins. • by Rishi phone"
-    },
-    {
-      "id": "L_1798317004597_toxg",
-      "time": "2026-12-27 02:00:04",
-      "text": "Auto-push failed: data.json does not match 7cd80fc498c6440c37edb40e413000a9c82e3642 • by Rishi phone"
-    },
-    {
-      "id": "L_1798316987390_jh9h",
-      "time": "2026-12-27 01:59:47",
-      "text": "Buy-in increased for RISHI: count = 8. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316986937_qxcf",
-      "time": "2026-12-27 01:59:46",
-      "text": "Buy-in increased for RISHI: count = 7. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316986472_m50a",
-      "time": "2026-12-27 01:59:46",
-      "text": "Buy-in increased for RISHI: count = 6. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316986025_eeay",
-      "time": "2026-12-27 01:59:46",
-      "text": "Buy-in increased for RISHI: count = 5. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316985022_cuqk",
-      "time": "2026-12-27 01:59:45",
-      "text": "Buy-in increased for RISHI: count = 4. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316983823_xdj4",
-      "time": "2026-12-27 01:59:43",
-      "text": "Buy-in increased for RISHI: count = 3. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316983465_geh6",
-      "time": "2026-12-27 01:59:43",
-      "text": "Buy-in increased for RISHI: count = 2. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316983441_6gq4",
-      "time": "2026-12-27 01:59:43",
-      "text": "Updated milestone thresholds to: none. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316962161_x1d7",
-      "time": "2026-12-27 01:59:22",
-      "text": "Added \"RISHI\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1798316954939_nbgw",
-      "time": "2026-12-27 01:59:14",
-      "text": "Buy-in decreased for ALOK: count = 13. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316953956_9xb0",
-      "time": "2026-12-27 01:59:13",
-      "text": "Buy-in increased for ALOK: count = 14. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316953470_jj5k",
-      "time": "2026-12-27 01:59:13",
-      "text": "Buy-in increased for ALOK: count = 13. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316953054_eq37",
-      "time": "2026-12-27 01:59:13",
-      "text": "Buy-in increased for ALOK: count = 12. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316952570_1x41",
-      "time": "2026-12-27 01:59:12",
-      "text": "Buy-in increased for ALOK: count = 11. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316951540_swfb",
-      "time": "2026-12-27 01:59:11",
-      "text": "Buy-in increased for ALOK: count = 10. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316951121_r4dr",
-      "time": "2026-12-27 01:59:11",
-      "text": "Buy-in increased for ALOK: count = 9. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316950656_9g5u",
-      "time": "2026-12-27 01:59:10",
-      "text": "Buy-in increased for ALOK: count = 8. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316950072_7j5i",
-      "time": "2026-12-27 01:59:10",
-      "text": "Buy-in increased for ALOK: count = 7. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316949554_4i7h",
-      "time": "2026-12-27 01:59:09",
-      "text": "Buy-in increased for ALOK: count = 6. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316947820_m62c",
-      "time": "2026-12-27 01:59:07",
-      "text": "Buy-in increased for ALOK: count = 5. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316947455_68k0",
-      "time": "2026-12-27 01:59:07",
-      "text": "Buy-in increased for ALOK: count = 4. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316945750_z2k6",
-      "time": "2026-12-27 01:59:05",
-      "text": "Buy-in increased for ALOK: count = 3. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316945550_3g1l",
-      "time": "2026-12-27 01:59:05",
-      "text": "Buy-in increased for ALOK: count = 2. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316943282_54hl",
-      "time": "2026-12-27 01:59:03",
-      "text": "Added \"ALOK\" with 1 buy-in (1000c). • by Rishi phone"
-    },
-    {
-      "id": "L_1798316935139_ouhh",
-      "time": "2026-12-27 01:58:55",
-      "text": "Set final coins for HARI: 2030 coins. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316928863_akny",
-      "time": "2026-12-27 01:58:48",
-      "text": "Buy-in increased for HARI: count = 16. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316928162_vbor",
-      "time": "2026-12-27 01:58:48",
-      "text": "Buy-in increased for HARI: count = 15. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316927631_wrzy",
-      "time": "2026-12-27 01:58:47",
-      "text": "Buy-in increased for HARI: count = 14. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316927146_d6nh",
-      "time": "2026-12-27 01:58:47",
-      "text": "Buy-in increased for HARI: count = 13. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316926662_cm4j",
-      "time": "2026-12-27 01:58:46",
-      "text": "Buy-in increased for HARI: count = 12. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316926195_jjdi",
-      "time": "2026-12-27 01:58:46",
-      "text": "Buy-in increased for HARI: count = 11. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316925579_q6k1",
-      "time": "2026-12-27 01:58:45",
-      "text": "Buy-in increased for HARI: count = 10. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316924111_0irt",
-      "time": "2026-12-27 01:58:44",
-      "text": "Buy-in increased for HARI: count = 9. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316923713_ncnl",
-      "time": "2026-12-27 01:58:43",
-      "text": "Buy-in increased for HARI: count = 8. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316923113_qyqn",
-      "time": "2026-12-27 01:58:43",
-      "text": "Buy-in increased for HARI: count = 7. • by Rishi phone"
-    },
-    {
-      "id": "L_1798316922631_jjv8",
-      "time": "2026-12-27 01:58:42",
-      "text": "Buy-in increased for HARI: count = 6. • by Rishi phone"
     }
   ],
   "knownRoster": [
